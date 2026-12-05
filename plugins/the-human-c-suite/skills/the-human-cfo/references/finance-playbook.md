@@ -21,7 +21,7 @@ A layoff looks cheap because only one side of it is on the slide. Model both sid
 | Line | What to include | Where it comes from |
 |---|---|---|
 | Gross saving | Fully loaded cost of the roles (salary, employer charges, benefits, equipment), from the date each person actually leaves | Payroll in aggregate, HR system |
-| Delay | Consultation and information duties, notice periods and any notification period before the first exit; in much of Europe these push savings back by months | [european-and-nordic-practice.md](european-and-nordic-practice.md), counsel |
+| Delay | Consultation and information duties, notice periods and any notification period before the first exit; in much of Europe these push savings back by months | [european-and-nordic-practice.md](../../the-human-c-suite-library/references/european-and-nordic-practice.md), counsel |
 | One-off costs | Severance or statutory payments, a social plan, paid notice, outplacement and transition support, legal and advisory fees | Law, collective agreements, quotes |
 | Lost work and revenue | Work that still has to be done (overtime, contractors, delays), customer accounts at risk, slower sales or delivery | CRM, account owners, delivery plans |
 | Rehiring | Roles refilled within 12–24 months, recruiting fees and ramp-up time; replacing an employee can cost one-half to two times their annual salary (Gallup) | Hiring history, recruiters |
@@ -94,7 +94,7 @@ Make the case in their own terms:
 - **A fund owner:** value at exit; a buyer pays for retained customers, recurring revenue and capable teams, and due diligence finds cuts that cost customers.
 - **Listed shareholders:** long-term returns, honest guidance, and investment that clears the hurdle rate.
 - **A family owner:** the next generation and the firm's name in its region.
-- **Funders of a non-profit or public body:** full-cost budgets; underfunded overhead weakens the mission ([company-types.md](company-types.md)).
+- **Funders of a non-profit or public body:** full-cost budgets; underfunded overhead weakens the mission ([company-types.md](../../the-human-c-suite-library/references/company-types.md)).
 
 ## 8. AI business cases
 

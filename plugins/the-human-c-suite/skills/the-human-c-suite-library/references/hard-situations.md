@@ -65,7 +65,7 @@ Typical case: several options are compared, such as platforms, vendors or tools,
 **What to do**
 - Redesign junior roles around AI instead of removing them: pairing, reviewing and testing AI output, owning small systems end to end, structured apprenticeships
 - Keep a deliberate share of entry-level roles in workforce planning, and track time to productivity
-- Evidence for the conversation is in [evidence.md](evidence.md): the entry-level employment trend and why industry leaders call this a mistake
+- Evidence for the conversation is in your seat's `references/evidence.md`: the entry-level employment trend and why industry leaders call this a mistake
 
 ## 4. AI spend that nobody tracks
 
@@ -139,4 +139,4 @@ Most people who spot these problems are not the CEO. When the user is an employe
 - Be honest about the personal risk, and respect their choice. Speaking up is brave; it is not an obligation to sacrifice their career
 - When the problem is how leaders decide (surprise changes, no reasons given, challenge treated as disloyalty) rather than one rigged decision, see [good-leadership.md](good-leadership.md)
 
-Sources for the facts in this file are listed in [evidence.md](evidence.md).
+Sources for the facts in this file are listed in your seat's `references/evidence.md`.

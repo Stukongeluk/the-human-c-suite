@@ -11,16 +11,21 @@ Pushback is the point. Every seat ends with *"what am I missing?"* — and the s
 
 ## Working with shared files
 
-Each folder under `plugins/the-human-c-suite/skills/` is designed to work on its own (for single-skill zip installs). Files shared across multiple seats live once in `shared/` (and marked blocks in `shared/blocks/`), then get copied into each skill.
+Files shared across several seats live once in `shared/`, and marked blocks in `shared/blocks/` (evidence and templates that every seat uses). They have two forms, both built by `scripts/layout.py` from the same files:
 
-Always edit the canonical copy in `shared/`, then run:
+- **Inside the plugin**, they live once, in the `the-human-c-suite-library` skill, and each seat links to them there (`../the-human-c-suite-library/references/...`). A seat's `evidence.md` and `templates.md` hold a short pointer where a shared block goes. This keeps the plugin under the Claude plugin directory's limit of 500 KiB of text.
+- **In the release zips**, each seat is standalone: the shared files it uses (per `shared/manifest.json`) sit in its own `references/`, and the shared blocks are written out in full.
+
+Always edit the canonical copy in `shared/`, never the library, then run:
 
 ```bash
-python3 scripts/sync_shared.py     # copy shared files into every skill
-python3 scripts/validate.py        # check sync, JSON, and skill frontmatter
+python3 scripts/sync_shared.py     # rebuild the library and the seats' block pointers
+python3 scripts/validate.py        # check sync, links in both forms, size, JSON and frontmatter
 ```
 
-CI runs `python3 scripts/validate.py` on every pull request and fails if any skill has drifted from `shared/` or if versions disagree across `SKILL.md` and `.claude-plugin/marketplace.json`.
+When a seat starts using another shared file, add the seat to that file's list in `shared/manifest.json` and link it from the seat as `../the-human-c-suite-library/references/<file>`.
+
+CI runs `python3 scripts/validate.py` on every pull request and fails if the library or a seat has drifted from `shared/`, a link breaks in either form, the plugin grows past 500 KiB of text, or versions disagree across `SKILL.md`, `plugin.json` and `.claude-plugin/marketplace.json`.
 
 ## Evidence & writing standards
 
@@ -49,7 +54,7 @@ python3 scripts/package_skills.py
 ```
 
 To cut a new release:
-1. Bump `"version"` in `.claude-plugin/marketplace.json`, in `plugins/the-human-c-suite/.claude-plugin/plugin.json` and `metadata.version` in every `plugins/the-human-c-suite/skills/*/SKILL.md`.
+1. Bump `"version"` in `.claude-plugin/marketplace.json`, in `plugins/the-human-c-suite/.claude-plugin/plugin.json` and `metadata.version` in each seat's `SKILL.md`, then run `python3 scripts/sync_shared.py` (it writes the library's version).
 2. Add a matching `## [X.Y.Z] - YYYY-MM-DD` section to [CHANGELOG.md](CHANGELOG.md).
 3. Run `python3 scripts/validate.py --tag vX.Y.Z`.
 4. Commit, tag `vX.Y.Z`, and push the tag — GitHub Actions automatically builds the clean `.zip` archives and publishes the GitHub Release.

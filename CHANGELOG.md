@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-05
+
+### Changed
+- The plugin is now 416 KiB instead of 962 KiB, under the Claude plugin directory's limit of 500 KiB of text for organisations that aren't verified. The reference files the seats share, and the evidence and template sections every seat repeated, now live once, in a new library skill (`the-human-c-suite-library`) that each seat links to. A seat's `evidence.md` and `templates.md` point to the shared sections there.
+- The release zips still hold standalone seats, each with its own copy of the shared files it uses: apart from the version number, their content is identical to 1.7.0. `scripts/layout.py` builds both forms from the same files, and `scripts/validate.py` checks the size limit and that every link resolves in both.
+- To install one seat by copying folders, copy the library with it, or use the seat's zip from the release.
+- The publisher name on the plugin is now Jimmy Nguyen Development.
+
 ### Removed
 - The Microsoft 365 entry in the plugin's `.mcp.json`. Its address is hosted by Anthropic, and the Claude plugin directory only accepts Anthropic-hosted addresses from verified organisations. Use Claude's own Microsoft 365 connector instead. `scripts/validate.py` now rejects Anthropic-hosted addresses and custom sign-in settings in `.mcp.json`.
 

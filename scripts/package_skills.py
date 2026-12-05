@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Package each skill and the full C-Suite into clean, upload-ready zip archives.
 
-Excludes test cases and OS/Python clutter so the archives can be uploaded directly
-to Claude apps (Customize > Skills) or unzipped into an agent's skills folder
-(such as .agents/skills/ in Antigravity or ~/.claude/skills/ in Claude Code).
+Each seat is packaged standalone: inside the plugin the seats share one library
+skill, but a zip holds a full copy of the shared files the seat uses (see
+scripts/layout.py), so it can be uploaded directly to Claude apps
+(Customize > Skills) or unzipped into an agent's skills folder (such as
+.agents/skills/ in Antigravity or ~/.claude/skills/ in Claude Code).
 
 Usage:
     python3 scripts/package_skills.py                # writes into dist/
@@ -16,37 +18,30 @@ import sys
 import zipfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import layout  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 MARKETPLACE = ROOT / ".claude-plugin" / "marketplace.json"
 SKILLS_DIR = ROOT / "plugins" / "the-human-c-suite" / "skills"
 
-EXCLUDED_DIRS = {"evals", "__pycache__"}
-EXCLUDED_FILES = {".DS_Store", "Thumbs.db"}
-
-
 def read_version() -> str:
-    data = json.loads(MARKETPLACE.read_text(encoding="utf-8"))
-    return str(data["plugins"][0]["version"])
+    return str(layout.plugin_version())
 
 
-def iter_skill_files(skill_dir: Path):
-    """Yield (disk_path, archive_path) pairs in sorted order, excluding evals/."""
-    for path in sorted(skill_dir.rglob("*")):
-        if path.is_dir():
-            continue
-        rel_parts = path.relative_to(skill_dir).parts
-        if any(part in EXCLUDED_DIRS for part in rel_parts):
-            continue
-        if path.name in EXCLUDED_FILES or path.suffix in {".pyc", ".pyo"}:
-            continue
-        arcname = Path(skill_dir.name, *rel_parts).as_posix()
-        yield path, arcname
+def seat_entries(seat: str) -> list[tuple[str, str]]:
+    """(archive path, text) pairs for a standalone seat, in sorted order."""
+    files = layout.standalone_seat(seat)
+    return [(f"{seat}/{rel}", files[rel]) for rel in sorted(files)]
 
 
-def write_zip(zip_path: Path, entries: list[tuple[Path, str]]) -> None:
+def write_zip(zip_path: Path, entries: list[tuple[str, str]]) -> None:
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        for disk_path, arcname in entries:
-            zf.write(disk_path, arcname)
+        for arcname, text in entries:
+            info = zipfile.ZipInfo(arcname, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            zf.writestr(info, text.encode("utf-8"), compresslevel=9)
 
 
 def sha256_file(path: Path) -> str:
@@ -69,17 +64,21 @@ def main() -> int:
         out_dir = ROOT / out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    skill_dirs = sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir())
-    if not skill_dirs:
-        print(f"No skill directories found under {SKILLS_DIR.relative_to(ROOT)}/", file=sys.stderr)
+    seats = layout.seats()
+    if not seats:
+        print(f"No seats found under {layout.SKILLS.relative_to(ROOT)}/", file=sys.stderr)
         return 1
 
     created: list[Path] = []
-    bundle_entries: list[tuple[Path, str]] = []
+    bundle_entries: list[tuple[str, str]] = []
 
-    for skill_dir in skill_dirs:
-        entries = list(iter_skill_files(skill_dir))
-        zip_path = out_dir / f"{skill_dir.name}-v{version}.zip"
+    for seat in seats:
+        entries = seat_entries(seat)
+        broken = layout.broken_links(dict((a.split("/", 1)[1], x) for a, x in entries))
+        if broken:
+            print(f"{seat}: broken links in the standalone copy:\n  " + "\n  ".join(broken), file=sys.stderr)
+            return 1
+        zip_path = out_dir / f"{seat}-v{version}.zip"
         write_zip(zip_path, entries)
         created.append(zip_path)
         bundle_entries.extend(entries)

@@ -2,12 +2,14 @@
 """Validate plugin metadata, shared references, and skill manifests.
 
 Checks:
-  1. Shared files and blocks are in sync (same check as sync_shared.py --check).
+  1. The shared library and the seats' block pointers are in sync with shared/
+     (same check as sync_shared.py --check).
   2. .claude-plugin/marketplace.json, the plugin's .claude-plugin/plugin.json and
      shared/manifest.json are valid JSON; the marketplace points at the plugin
      folder and both carry the same name and version.
   3. The plugin folder meets the Claude plugin directory's file rules: a README
-     of at least 40 words outside code blocks, a LICENSE, at most 512 files,
+     of at least 40 words outside code blocks, a LICENSE, at most 512 files and
+     500 KiB of text, every relative link resolving (also in each standalone seat),
      only text or image files, nothing but images over 256 KiB, no OS clutter
      and no test cases (those live in evals/ at the repository root); every
      MCP server in .mcp.json is a remote https server without credentials.
@@ -40,6 +42,10 @@ EVALS_DIR = ROOT / "evals"
 # folder breaks these limits (see the plugin pre-submission checklist).
 MAX_PLUGIN_FILES = 512
 MAX_FILE_BYTES = 256 * 1024
+# The directory refuses a plugin whose files other than images hold more than
+# 500 KiB together, unless the organisation is verified. Warn well before that.
+MAX_PLUGIN_TEXT_BYTES = 500 * 1024
+WARN_PLUGIN_TEXT_BYTES = 470 * 1024
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp"}
 TEXT_SUFFIXES = {".md", ".json", ".yaml", ".yml", ".txt", ".csv", ".svg"}
 CLUTTER = {".DS_Store", "Thumbs.db", "desktop.ini", "__MACOSX"}
@@ -162,6 +168,30 @@ def main() -> int:
             f"{PLUGIN_DIR.relative_to(ROOT)}: {len(plugin_files)} files; "
             f"the plugin directory holds more than {MAX_PLUGIN_FILES} for a reviewer"
         )
+    text_bytes = sum(p.stat().st_size for p in plugin_files if p.suffix not in IMAGE_SUFFIXES)
+    if text_bytes > MAX_PLUGIN_TEXT_BYTES:
+        errors.append(
+            f"{PLUGIN_DIR.relative_to(ROOT)}: {text_bytes / 1024:.0f} KiB of text; the plugin directory "
+            "refuses more than 500 KiB from an organisation that isn't verified. Put shared text in "
+            "shared/ (one copy in the library skill) or shorten files."
+        )
+    elif text_bytes > WARN_PLUGIN_TEXT_BYTES:
+        print(f"warning: {text_bytes / 1024:.0f} KiB of text in the plugin, close to the 500 KiB limit")
+
+    # Every relative link must resolve, inside the plugin and in each standalone seat.
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import layout
+
+    plugin_md = {
+        p.relative_to(PLUGIN_DIR).as_posix(): p.read_text(encoding="utf-8")
+        for p in plugin_files if p.suffix == ".md"
+    }
+    for link in layout.broken_links(plugin_md, PLUGIN_DIR):
+        errors.append(f"{PLUGIN_DIR.relative_to(ROOT)}/{link}: broken link")
+    for seat in layout.seats():
+        for link in layout.broken_links(layout.standalone_seat(seat)):
+            errors.append(f"standalone {seat}/{link}: broken link")
+
     for path in plugin_files:
         rel_path = path.relative_to(ROOT)
         parts = path.relative_to(PLUGIN_DIR).parts
@@ -261,7 +291,8 @@ def main() -> int:
 
     print(
         f"Validation passed: {len(skill_dirs)} skills at v{plugin_version}, "
-        f"{len(plugin_files)} files in the plugin, shared references in sync."
+        f"{len(plugin_files)} files and {text_bytes / 1024:.0f} KiB of text in the plugin "
+        "(limit 500 KiB), shared references in sync."
     )
     return 0
 

@@ -6,7 +6,7 @@ Read this when a decision changes people's roles, teams or ways of working: to k
 
 You can't steer people in the right direction if you don't know where they want to go.
 
-- Learn what people are good at, what gives them energy, what they want to grow into and what constraints they live with. Use 1:1s, skip-levels and career conversations (guide in [templates.md](templates.md)).
+- Learn what people are good at, what gives them energy, what they want to grow into and what constraints they live with. Use 1:1s, skip-levels and career conversations (guide in your seat's `references/templates.md`).
 - Match people to where the company is heading: new services, growth areas, open roles, unmet demand. Ask "who here could grow into this?" before "who should we hire?"
 - Not everyone wants to become a manager. Depth is a valid ambition.
 - Treat life constraints such as care duties, health or family as context to work with, not as a performance problem.

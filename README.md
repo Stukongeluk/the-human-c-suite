@@ -37,10 +37,12 @@ Copy the seats you want into your personal or project skills directory:
 
 ```bash
 git clone https://github.com/Stukongeluk/the-human-c-suite.git
-cp -r the-human-c-suite/plugins/the-human-c-suite/skills/the-human-* ~/.claude/skills/      # all seats, for you, in every project
-# or one seat, for one project:
-cp -r the-human-c-suite/plugins/the-human-c-suite/skills/the-human-cto .claude/skills/
+cp -r the-human-c-suite/plugins/the-human-c-suite/skills/the-human-* ~/.claude/skills/      # all seats and their shared library, for you, in every project
+# or one seat, for one project (with the shared library it reads from):
+cp -r the-human-c-suite/plugins/the-human-c-suite/skills/the-human-cto the-human-c-suite/plugins/the-human-c-suite/skills/the-human-c-suite-library .claude/skills/
 ```
+
+A seat on its own, without the library, is in the release: unzip `the-human-cto-v*.zip` from the [Latest Release](https://github.com/Stukongeluk/the-human-c-suite/releases/latest) into `.claude/skills/`.
 
 ### Claude apps (web, desktop, mobile)
 
@@ -52,7 +54,7 @@ Download `the-human-c-suite-v*.zip` from the [Latest Release](https://github.com
 
 ### Other agents
 
-Copy the folders in `plugins/the-human-c-suite/skills/` into your agent's skills folder. Any agent that supports the Agent Skills format can load them.
+Unzip `the-human-c-suite-v*.zip` from the [Latest Release](https://github.com/Stukongeluk/the-human-c-suite/releases/latest) into your agent's skills folder, or copy all the folders in `plugins/the-human-c-suite/skills/` (the seats and their shared library). Any agent that supports the Agent Skills format can load them.
 
 ## Why we built it
 
@@ -138,7 +140,8 @@ the-human-c-suite/
 │       ├── the-human-cfo/
 │       ├── the-human-cto/
 │       ├── the-human-cpto/
-│       └── the-human-chro/
+│       ├── the-human-chro/
+│       └── the-human-c-suite-library/  # the reference files the seats share, once (built from shared/)
 ├── evals/                              # test cases per seat (prompt plus graders), kept out of the plugin
 ├── shared/                             # canonical copies of the reference files the seats share
 │   ├── manifest.json                   # which shared file or block goes into which skill
@@ -148,7 +151,7 @@ the-human-c-suite/
 └── examples/test-prompts.md            # more prompts to check behaviour by hand
 ```
 
-Every skill is self-contained, so you can install one seat on its own. The files the seats share live once in `shared/`. Examples are coaching, people and change, good leadership, company types, the leadership toolkit, European and Nordic practice, company context, data sources, hard situations, AI in engineering and tech evaluations. `scripts/sync_shared.py` copies them into each skill, so a fix lands everywhere.
+The files the seats share live once in `shared/`: coaching, people and change, good leadership, company types, the leadership toolkit, European and Nordic practice, company context, data sources, hard situations, AI in engineering, tech evaluations, and evidence and templates that every seat uses. Inside the plugin they sit once, in the `the-human-c-suite-library` skill, and each seat links to them there. That keeps the plugin under the Claude plugin directory's 500 KiB limit. `scripts/sync_shared.py` builds the library from `shared/`, so a fix lands everywhere. The release zips hold standalone seats instead, each with its own copy of the shared files it uses, so you can still install one seat on its own (`scripts/layout.py` builds both forms from the same files).
 
 Each skill folder holds:
 - `SKILL.md`: the skill itself, with non-negotiables, a way of working, coaching, and a routing table for its reference files;

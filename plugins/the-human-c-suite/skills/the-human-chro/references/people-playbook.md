@@ -31,7 +31,7 @@ Use this when a decision touches how people are judged, selected, paid, hired, w
 
 ## 2. Who is affected when cuts are unavoidable
 
-First prove the cut is unavoidable ([when-cuts-are-unavoidable.md](when-cuts-are-unavoidable.md)). Then the selection must follow the country's rules, and HR's job is to make sure it does.
+First prove the cut is unavoidable ([when-cuts-are-unavoidable.md](../../the-human-c-suite-library/references/when-cuts-are-unavoidable.md)). Then the selection must follow the country's rules, and HR's job is to make sure it does.
 
 - **Netherlands:** the reflection principle (afspiegelingsbeginsel) per group of interchangeable jobs at each location, across five age bands, shortest service first within each band; agency workers and similar first. Performance ratings and manager preference are not criteria. Exceptions are narrow and need justification.
 - **Germany:** social selection (Sozialauswahl) among comparable employees, weighing length of service, age, maintenance obligations and severe disability; specific employees can be kept out only for a justified operational interest (§1(3) KSchG). Selection guidelines need the works council's consent (§95 BetrVG).

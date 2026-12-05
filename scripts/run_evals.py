@@ -2,8 +2,10 @@
 """Run a seat's test cases with Claude Code's `claude plugin eval`.
 
 The test cases live in evals/<seat>/ at the repository root, so the published
-plugin holds only the skills. This script copies a seat and its cases into
-dist/eval-runs/<seat>/ (gitignored) and runs `claude plugin eval` on that copy.
+plugin holds only the skills. This script writes a standalone copy of the seat
+(with its own copy of the shared files, as in the release zips; see
+scripts/layout.py) and its cases into dist/eval-runs/<seat>/ (gitignored), and
+runs `claude plugin eval` on that copy.
 Results from earlier runs in dist/eval-runs/<seat>/evals/results/ are kept.
 
 These are real, billed model runs.
@@ -19,6 +21,9 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import layout  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_DIR = ROOT / "plugins" / "the-human-c-suite" / "skills"
@@ -38,7 +43,10 @@ def build(seat: str) -> Path:
             else:
                 shutil.rmtree(child) if child.is_dir() else child.unlink()
     target.mkdir(parents=True, exist_ok=True)
-    shutil.copytree(SKILLS_DIR / seat, target, dirs_exist_ok=True)
+    for rel, text in layout.standalone_seat(seat).items():
+        path = target / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
     shutil.copytree(EVALS_DIR / seat, target / "evals", dirs_exist_ok=True)
     return target
 
@@ -50,7 +58,7 @@ def main() -> int:
         split = argv.index("--")
         argv, extra = argv[:split], argv[split + 1:]
 
-    seats = sorted(p.name for p in EVALS_DIR.iterdir() if p.is_dir() and (SKILLS_DIR / p.name).is_dir())
+    seats = sorted(p.name for p in EVALS_DIR.iterdir() if p.is_dir() and p.name in layout.seats())
     parser = argparse.ArgumentParser(description="Run a seat's test cases with `claude plugin eval`.")
     parser.add_argument("seat", nargs="*", metavar="SEAT", help=f"one or more of: {', '.join(seats)}")
     parser.add_argument("--all", action="store_true", help="run every seat")
