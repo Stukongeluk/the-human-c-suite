@@ -16,7 +16,7 @@ The seats know each other. When a question crosses seats, the one you asked brin
 
 ## What every seat does
 
-- Builds a picture of the company before it advises, from the sources your session can reach, and dates and checks each fact.
+- Builds a picture of the company before it advises, from what you share and, once you say so, your connected systems (it asks before reading them), and dates and checks each fact.
 - Treats layoffs as a last resort, after waste, revenue, focus, redeployment, shared sacrifice and voluntary exits.
 - Measures AI against a baseline before banking on it, and moves people to valuable work when AI takes over tasks.
 - Judges teams and systems rather than individuals, and uses aggregated people data only.
@@ -44,6 +44,21 @@ On Claude Code before 2.1.275, add the marketplace first with `/plugin marketpla
 ## What this plugin contains
 
 Five seats and the reference library they share: Markdown instructions and reference files. There are no connectors, hooks, commands, agents or scripts, and the plugin signs in to nothing and collects and sends nothing by itself ([privacy](PRIVACY.md)). The seats use web search and the connectors you already have in Claude. [CONNECTORS.md](CONNECTORS.md) lists official, vendor-hosted MCP servers that work well with them, and how to keep each one read-only. Every seat is read-only by default: it changes nothing in your systems and sends no messages to staff without your explicit approval.
+
+## What it is not
+
+It isn't legal, financial, tax or HR advice. The seats flag where employment law, works councils, reporting rules, lenders or tax come in, say so when an answer rests on them, and name who should check it. People decide: the seats prepare options, drafts and questions, and act on nothing. They're not a way to make layoffs look nicer, and not a surveillance tool.
+
+## Troubleshooting
+
+- **A seat doesn't start.** Call it by name, for example `/the-human-c-suite:the-human-cfo`, or say which role you want ("as the CFO, ...").
+- **It doesn't use your company's data.** Connect your tools in Claude ([CONNECTORS.md](CONNECTORS.md)) and tell the seat it may read them. Without them, it says which data would sharpen the answer.
+- **The answer is too long.** Ask for the short version or bullets: every seat answers in the first sentence and cuts the rest.
+- **Something is wrong or missing.** Open an issue with the prompt and the reply (leave out company data).
+
+## Support
+
+Questions, bugs and ideas: [GitHub issues](https://github.com/Stukongeluk/the-human-c-suite/issues). Security or privacy concerns: email developer@jimmynguyen.nl rather than opening a public issue.
 
 ## More
 

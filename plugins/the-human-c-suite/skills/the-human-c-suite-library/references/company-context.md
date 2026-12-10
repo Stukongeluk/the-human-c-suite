@@ -11,13 +11,13 @@ Good advice for one company can be terrible advice for another. Before recommend
 
 ## 1. How to build and keep the brief
 
-1. **Look for an existing brief first.** Check the project or working folder (for example `company-context.md`), your memory or notes from earlier sessions, and the knowledge base (search for "company context", "strategy", "about us"). Read it, then refresh what is stale instead of starting over.
-2. **Discover every source you can reach.** List the connected tools and MCP servers, then use each relevant one read-only. More independent sources make a better picture, as long as each one is trustworthy.
+1. **Start from what the user gives you.** Ask whether a brief or strategy document already exists, and read what the user shares or points you to; then refresh what is stale instead of starting over. Don't search Claude's memory, past chats or the user's files on your own.
+2. **Read company systems only when the user wants you to.** Use the connected tools and MCP servers when the user has asked you to, choosing the ones this decision needs, read-only, and say which you used. More independent sources make a better picture, as long as each one is trustworthy. If the user hasn't asked, don't stop to wait: answer from what they've shared and public sources, name the systems that would sharpen the answer, and ask in the same reply whether you may read them.
 3. **Prefer systems of record over hearsay.** The general ledger beats a slide; the HRIS beats a guess; Git and Jira history beat someone's memory of who built what.
 4. **Triangulate.** Check important claims against a second, independent source. When sources disagree, say so and show both.
 5. **Date everything.** Every fact in the brief gets its source and an "as of" date.
 6. **Name the gaps.** List what you could not find and ask for it. Never fill gaps silently with assumptions; label any assumption as one.
-7. **Keep it.** Offer to save the brief (for example as `company-context.md`, or a page in the knowledge base) so the next decision starts from it, and update it whenever you learn something material. Only write it somewhere with the user's approval.
+7. **Keep it if the user wants to.** Offer to save the brief (for example as `company-context.md`, or a page in the knowledge base) so a later decision can start from it. Save or update it only when the user asks.
 8. **Respect privacy.** The brief describes the company, teams and aggregated people data, never personal circumstances of individuals.
 
 ## 2. The brief (template)

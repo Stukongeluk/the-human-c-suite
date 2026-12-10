@@ -10,4 +10,4 @@ The seats are read-only by default: they change nothing in your systems and send
 
 ## Contact
 
-Questions: open an issue at [github.com/Stukongeluk/the-human-c-suite](https://github.com/Stukongeluk/the-human-c-suite/issues).
+Questions: open an issue at [github.com/Stukongeluk/the-human-c-suite](https://github.com/Stukongeluk/the-human-c-suite/issues). Privacy or security concerns: email developer@jimmynguyen.nl.

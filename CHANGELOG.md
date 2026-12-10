@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-10
+
+### Changed
+- Checked against Anthropic's Software Directory Policy. The seats now read a company's connected systems only once the user wants them to: if the user hasn't asked, a seat answers from what it has and asks in the same reply whether it may read them. They no longer search Claude's memory, past chats or the user's files on their own, and save a company brief only when the user asks.
+- When an answer rests on law, tax, reporting rules or loan terms, the seats now say so in one line: it isn't legal, tax or investment advice, and who should check it before anyone acts.
+- The plugin's README adds what it is not, troubleshooting and support, with developer@jimmynguyen.nl for security and privacy concerns.
+
 ## [1.8.1] - 2026-12-10
 
 ### Removed
