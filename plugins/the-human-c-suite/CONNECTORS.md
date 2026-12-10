@@ -1,19 +1,42 @@
 # Connectors
 
-The seats work best when they can read the company's real systems. The plugin's `.mcp.json` lists official, vendor-hosted MCP servers, the same ones Anthropic's own plugins use. Nothing connects until you sign in to a server yourself, and you only need the ones your company uses. The skills name the kind of system ("the work tracker", "the data warehouse"), so any server of that kind works, including ones you add yourself.
+The seats work best when they can read the company's real systems. The plugin connects to nothing itself: the seats use whichever connectors you have in Claude. These official, vendor-hosted MCP servers work well with them, and they're the same ones Anthropic's own plugins use. Connect only the ones your company uses. The skills name the kind of system ("the work tracker", "the data warehouse"), so any server of that kind works.
 
-| Kind of system | Included servers | Other options |
+| Kind of system | Official servers | Other options |
 |---|---|---|
 | Work tracking and wiki | Atlassian (Jira, Confluence), Linear, Asana, monday.com, ClickUp, Notion | Azure DevOps |
 | Code and pipelines | GitHub (read-only URL) | GitLab |
 | Incidents and observability | PagerDuty, Datadog | Grafana, Sentry |
-| Data warehouse | BigQuery, Snowflake\*, Databricks\* | Power BI and Fabric, dbt |
+| Data warehouse | BigQuery, Snowflake, Databricks | Power BI and Fabric, dbt |
 | Product analytics and customers | Amplitude (US and EU), Pendo, Intercom, HubSpot | Mixpanel, PostHog, Salesforce, Stripe |
 | Documents and mail | Google Drive | Claude's Microsoft 365 and Google Workspace connectors |
-| Chat | none included | Slack, through Claude's Slack connector |
+| Chat | | Slack, through Claude's Slack connector |
 
-\* Snowflake and Databricks servers live at an address of your own account, so the entry has no URL. Add yours with `claude mcp add --transport http <name> <url>`, using the URL from the vendor's documentation.
+## Connect them
 
+- **In the Claude apps**, add them under Customize > Connectors. Most are in Claude's connector directory.
+- **In Claude Code**, add a server with its address, for example `claude mcp add --transport http github https://api.githubcopilot.com/mcp/readonly`, then sign in with `/mcp`.
+
+| Server | Address |
+|---|---|
+| Atlassian (Jira, Confluence) | `https://mcp.atlassian.com/v1/mcp` |
+| Linear | `https://mcp.linear.app/mcp` |
+| Asana | `https://mcp.asana.com/v2/mcp` |
+| monday.com | `https://mcp.monday.com/mcp` |
+| ClickUp | `https://mcp.clickup.com/mcp` |
+| Notion | `https://mcp.notion.com/mcp` |
+| GitHub (read-only) | `https://api.githubcopilot.com/mcp/readonly` |
+| PagerDuty | `https://mcp.pagerduty.com/mcp` |
+| Datadog | `https://mcp.datadoghq.com/api/unstable/mcp-server/mcp` |
+| BigQuery | `https://bigquery.googleapis.com/mcp` |
+| Amplitude (US) | `https://mcp.amplitude.com/mcp` |
+| Amplitude (EU) | `https://mcp.eu.amplitude.com/mcp` |
+| Pendo | `https://app.pendo.io/mcp/v0/shttp` |
+| Intercom | `https://mcp.intercom.com/mcp` |
+| HubSpot | `https://mcp.hubspot.com/anthropic` |
+| Google Drive | `https://drivemcp.googleapis.com/mcp/v1` |
+
+Snowflake and Databricks servers live at an address of your own account: take it from the vendor's documentation.
 
 ## Keep it read-only
 

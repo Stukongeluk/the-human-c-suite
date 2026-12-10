@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-10
+
+### Removed
+- The plugin's `.mcp.json` with 18 connectors. The Claude plugin directory sends a plugin that signs in to other services to a person for review, so it held the plugin. The seats work with whichever connectors you have in Claude, and `CONNECTORS.md` now lists the same official servers with their addresses, so you can connect the ones your company uses.
+
 ## [1.8.0] - 2026-12-05
 
 ### Changed
