@@ -145,8 +145,8 @@ the-human-c-suite/
 ├── shared/                             # canonical copies of the reference files the seats share
 │   ├── manifest.json                   # which shared file or block goes into which skill
 │   └── blocks/                         # shared sections inside evidence.md and templates.md
-├── scripts/                            # sync_shared.py, validate.py, package_skills.py, run_evals.py
-├── media/                              # the animated preview used in this README
+├── scripts/                            # sync_shared.py, validate.py, package_skills.py, run_evals.py, check_directory_report.py
+├── media/                              # the animated preview used in this README, and the plugin's listing icon (plugin-icon.png)
 └── examples/test-prompts.md            # more prompts to check behaviour by hand
 ```
 

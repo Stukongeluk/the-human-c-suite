@@ -37,4 +37,8 @@ jobs:
           CLAUDE_CODE_VERSION: "2.1.331"
         run: |
           npx --yes "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" plugin validate . --strict
-          npx --yes "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" plugin validate plugins/the-human-c-suite --profile directory --strict
+          npx --yes "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" plugin validate plugins/the-human-c-suite --profile directory
+          # Strict, except for ICON_MISSING: the listing icon is managed in the developer portal,
+          # so the plugin carries no image (the directory refused one it didn't need).
+          npx --yes "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" plugin validate plugins/the-human-c-suite --profile directory --strict --json > directory-report.json || true
+          python3 scripts/check_directory_report.py directory-report.json

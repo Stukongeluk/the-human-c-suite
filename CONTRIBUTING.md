@@ -25,7 +25,7 @@ python3 scripts/validate.py        # check sync, links in both forms, size, JSON
 
 When a seat starts using another shared file, add the seat to that file's list in `shared/manifest.json` and link it from the seat as `../the-human-c-suite-library/references/<file>`.
 
-CI runs `python3 scripts/validate.py` on every pull request and fails if the library or a seat has drifted from `shared/`, a link breaks in either form, the plugin grows past 500 KiB of text, or versions disagree across `SKILL.md`, `plugin.json` and `.claude-plugin/marketplace.json`.
+CI runs `python3 scripts/validate.py` on every pull request and fails if the library or a seat has drifted from `shared/`, a link breaks in either form, the plugin grows past 500 KiB of text, or versions disagree across `SKILL.md`, `plugin.json` and `.claude-plugin/marketplace.json`. It also runs Claude Code's plugin directory check in strict mode; `scripts/check_directory_report.py` lets only one warning through, ICON_MISSING. The plugin carries no image: its listing icon is set in the developer portal, and `media/plugin-icon.png` is the file to upload there if it ever needs replacing.
 
 ## Evidence & writing standards
 

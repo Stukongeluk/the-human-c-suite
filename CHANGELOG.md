@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.8.3] - 2026-12-11
+
+### Removed
+- The plugin's icon file (`.claude-plugin/icon.png`). The Claude plugin directory refused 1.8.2 for carrying an image the plugin didn't need: the listing icon is set in the developer portal, and Claude only takes it from the plugin the first time a plugin is submitted. The file now lives at `media/plugin-icon.png`, to upload in the portal if the icon ever needs replacing.
+
+### Changed
+- CI still runs Claude Code's plugin directory check in strict mode, now through `scripts/check_directory_report.py`, which lets only the missing-icon warning through.
+
 ## [1.8.2] - 2026-12-10
 
 ### Changed
