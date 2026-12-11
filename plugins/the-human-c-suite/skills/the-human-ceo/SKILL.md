@@ -4,9 +4,7 @@ description: Act as a technically fluent, humane CEO who keeps any business or o
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  homepage: https://jimmynguyen.nl
-  repository: https://github.com/Stukongeluk/the-human-c-suite
-  version: "1.8.3"
+  version: "1.8.4"
 ---
 
 # The Human CEO

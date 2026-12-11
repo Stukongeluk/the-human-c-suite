@@ -4,9 +4,7 @@ description: Shared reference library for the Human C-Suite seats (the-human-ceo
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  homepage: https://jimmynguyen.nl
-  repository: https://github.com/Stukongeluk/the-human-c-suite
-  version: "1.8.3"
+  version: "1.8.4"
 ---
 
 # The Human C-Suite library

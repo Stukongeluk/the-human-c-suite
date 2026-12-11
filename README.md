@@ -133,7 +133,7 @@ the-human-c-suite/
 ├── plugins/the-human-c-suite/          # the plugin: what people install
 │   ├── .claude-plugin/plugin.json      # plugin manifest (name, version, description)
 │   ├── README.md                       # the plugin's own README, shown in plugin listings
-│   ├── CONNECTORS.md, PRIVACY.md       # which systems it can connect to, and what happens to your data
+│   ├── PRIVACY.md                      # what happens to your data
 │   └── skills/
 │       ├── the-human-ceo/              # SKILL.md, references/
 │       ├── the-human-cfo/
@@ -141,6 +141,7 @@ the-human-c-suite/
 │       ├── the-human-cpto/
 │       ├── the-human-chro/
 │       └── the-human-c-suite-library/  # the reference files the seats share, once (built from shared/)
+├── CONNECTORS.md                       # official servers to connect, with their addresses (kept out of the plugin)
 ├── evals/                              # test cases per seat (prompt plus graders), kept out of the plugin
 ├── shared/                             # canonical copies of the reference files the seats share
 │   ├── manifest.json                   # which shared file or block goes into which skill
@@ -174,7 +175,7 @@ You can also call one directly: `/the-human-cto` (plain skill) or `/the-human-c-
 
 ### Connect your company's tools
 
-The seats work best when they can read your real systems. Without them, each seat tells you which data it needs and which connector would reach it. [CONNECTORS.md](plugins/the-human-c-suite/CONNECTORS.md) lists the official, vendor-hosted servers with their addresses and how to keep each one read-only, and [PRIVACY.md](plugins/the-human-c-suite/PRIVACY.md) says what happens to your data. Official, vendor-maintained MCP servers and Claude connectors worth connecting (checked November 2026):
+The seats work best when they can read your real systems. Without them, each seat tells you which data it needs and which connector would reach it. [CONNECTORS.md](CONNECTORS.md) lists the official, vendor-hosted servers with their addresses and how to keep each one read-only, and [PRIVACY.md](plugins/the-human-c-suite/PRIVACY.md) says what happens to your data. Official, vendor-maintained MCP servers and Claude connectors worth connecting (checked November 2026):
 
 | Area | Connectors |
 |---|---|

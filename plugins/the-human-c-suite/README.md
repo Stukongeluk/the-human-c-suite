@@ -43,7 +43,7 @@ On Claude Code before 2.1.275, add the marketplace first with `/plugin marketpla
 
 ## What this plugin contains
 
-Five seats and the reference library they share: Markdown instructions and reference files. There are no connectors, hooks, commands, agents or scripts, and the plugin signs in to nothing and collects and sends nothing by itself ([privacy](PRIVACY.md)). The seats use web search and the connectors you already have in Claude. [CONNECTORS.md](CONNECTORS.md) lists official, vendor-hosted MCP servers that work well with them, and how to keep each one read-only. Every seat is read-only by default: it changes nothing in your systems and sends no messages to staff without your explicit approval.
+Five seats and the reference library they share: Markdown instructions and reference files. There are no connectors, hooks, commands, agents or scripts, and the plugin signs in to nothing and collects and sends nothing by itself ([privacy](PRIVACY.md)). The seats use web search and the connectors you already have in Claude. The repository's [connector guide](https://github.com/Stukongeluk/the-human-c-suite/blob/main/CONNECTORS.md) lists official, vendor-hosted MCP servers that work well with them, and how to keep each one read-only. Every seat is read-only by default: it changes nothing in your systems and sends no messages to staff without your explicit approval.
 
 ## What it is not
 
@@ -52,7 +52,7 @@ It isn't legal, financial, tax or HR advice. The seats flag where employment law
 ## Troubleshooting
 
 - **A seat doesn't start.** Call it by name, for example `/the-human-c-suite:the-human-cfo`, or say which role you want ("as the CFO, ...").
-- **It doesn't use your company's data.** Connect your tools in Claude ([CONNECTORS.md](CONNECTORS.md)) and tell the seat it may read them. Without them, it says which data would sharpen the answer.
+- **It doesn't use your company's data.** Connect your tools in Claude (see the [connector guide](https://github.com/Stukongeluk/the-human-c-suite/blob/main/CONNECTORS.md)) and tell the seat it may read them. Without them, it says which data would sharpen the answer.
 - **The answer is too long.** Ask for the short version or bullets: every seat answers in the first sentence and cuts the rest.
 - **Something is wrong or missing.** Open an issue with the prompt and the reply (leave out company data).
 

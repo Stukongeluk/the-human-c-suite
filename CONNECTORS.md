@@ -50,4 +50,4 @@ Snowflake and Databricks servers live at an address of your own account: take it
 
 No HR system is included on purpose. For leadership questions, the seats work from an aggregated, anonymised view in the warehouse with small groups suppressed. In Germany and the Netherlands, connecting tools to employee data can need the works council's agreement.
 
-What the plugin does with your data: see [PRIVACY.md](PRIVACY.md).
+What the plugin does with your data: see [PRIVACY.md](plugins/the-human-c-suite/PRIVACY.md).

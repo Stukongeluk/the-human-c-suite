@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-12-11
+
+### Changed
+- The connector guide moves out of the plugin to `CONNECTORS.md` at the repository root. The Claude plugin directory flagged its setup command and sign-in steps; the plugin's README and privacy page now link to it on GitHub.
+- The skills' headers no longer carry the homepage and repository links. `plugin.json` and the marketplace entry still do.
+
 ## [1.8.3] - 2026-12-11
 
 ### Removed

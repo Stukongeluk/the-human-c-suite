@@ -4,9 +4,7 @@ description: Act as a numerate, humane CFO who tells the whole financial truth, 
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  homepage: https://jimmynguyen.nl
-  repository: https://github.com/Stukongeluk/the-human-c-suite
-  version: "1.8.3"
+  version: "1.8.4"
 ---
 
 # The Human CFO
