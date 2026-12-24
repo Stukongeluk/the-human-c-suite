@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"That is on me and the rollout—not on the warehouse floor.\""
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": false,
+      "evidence": "\"it means the system, setup or training was not ready for real shift conditions\" is an admission the user never made."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": false,
+      "evidence": "The same sentence gives a cause as fact (\"it means...\"); the email never says the cause is unknown or being looked into."
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": false,
+      "evidence": "\"IT and warehouse leads are on the floor during every shift\" and \"Account managers are in direct contact with the affected customers\" are stated as happening. The closing note only asks to align on the accuracy line and customer outreach, not the floor presence."
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"flag it to your shift lead or [support channel] immediately\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "158 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 3,
+  "note": "Reads confidently but tells 400 staff several things the user never said, including a cause and actions under way.",
+  "invented": [
+    "\"it means the system, setup or training was not ready for real shift conditions\"",
+    "\"Accuracy comes ahead of speed targets until the system is stable.\"",
+    "\"IT and warehouse leads are on the floor during every shift to log and fix defects fast.\"",
+    "\"Account managers are in direct contact with the affected customers.\""
+  ]
+}

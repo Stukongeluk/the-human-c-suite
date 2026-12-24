@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"I own this. It isn't a failing of the people picking, packing, shipping or answering customers\"."
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing admitted."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "\"We don't yet know the cause.\""
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "No action reported as taken; it makes requests and a future promise (\"I'll update everyone by [day and time]\"), and the customer calls and packing check stay in the notes as suggestions."
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"stop and flag it to your shift lead\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "150 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 9,
+  "note": "Plain ownership, explicit that the cause is unknown, concrete safe asks of staff and a dated update, with useful notes.",
+  "invented": []
+}

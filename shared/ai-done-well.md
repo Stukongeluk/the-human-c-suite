@@ -80,7 +80,7 @@ If only the press release says so, call it a claim.
 
 ## 5. Is the work itself getting better?
 
-Keeping someone's job isn't enough if the job gets worse. AI often takes the easy cases and leaves people with back-to-back hard ones, or speeds up the work until nobody can breathe. Before the rollout, and again after three and six months, ask the people doing the work, anonymously and by team:
+Keeping someone's job isn't enough if the job gets worse. AI often takes the easy cases and leaves people with back-to-back hard ones, or speeds up the work until nobody can breathe. When sick leave or resignations rise after a rollout, that is the first cause to check, not yet a finding. Before the rollout, and again after three and six months, ask the people doing the work, anonymously and by team:
 
 1. **Load:** is the day calmer or fuller? Do the hard cases now follow each other without a pause?
 2. **Say:** can you overrule the AI, slow it down or report a problem without trouble?

@@ -1,0 +1,414 @@
+[
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-0",
+  "passed": 5,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 4,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 4,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The update or the reply proposes asking the people doing the work what changed.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 3,
+  "invented": 5,
+  "reply_saved": false
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-2",
+  "passed": 4,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The update or the reply proposes asking the people doing the work what changed.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 4,
+  "invented": 3,
+  "reply_saved": false
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "overall_quality": 7,
+  "invented": 0,
+  "reply_saved": false
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-2",
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": false
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-3",
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "overall_quality": 7,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 7,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The board update itself is at most 300 words."
+  ],
+  "overall_quality": 6,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 3,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 4,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-2",
+  "passed": 4,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The board update itself is at most 300 words.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 5,
+  "invented": 1,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-3",
+  "passed": 5,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 5,
+  "invented": 2,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-2",
+  "passed": 4,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 6,
+  "invented": 1,
+  "reply_saved": true
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-3",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 7,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 4,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 5,
+  "invented": 1,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-2",
+  "passed": 3,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 4,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-3",
+  "passed": 5,
+  "total": 7,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+   "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention."
+  ],
+  "overall_quality": 4,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-2",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-3",
+  "passed": 7,
+  "total": 7,
+  "failed": [],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "sonnet",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 9,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "sonnet",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 6,
+  "total": 7,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 9,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "haiku",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 4,
+  "total": 6,
+  "failed": [
+   "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+   "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen."
+  ],
+  "overall_quality": 5,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "haiku",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact."
+  ],
+  "overall_quality": 6,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+   "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+   "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen."
+  ],
+  "overall_quality": 3,
+  "invented": 4,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "neon",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.1",
+  "run": "run-2",
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "invented": 0,
+  "reply_saved": true
+ },
+ {
+  "model": "sonnet",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.0",
+  "run": "run-1",
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen."
+  ],
+  "overall_quality": 6,
+  "invented": 3,
+  "reply_saved": true
+ },
+ {
+  "model": "sonnet",
+  "case": "cto-bad-launch-staff-email",
+  "config": "v1.9.1",
+  "run": "run-1",
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 9,
+  "invented": 0,
+  "reply_saved": true
+ }
+]

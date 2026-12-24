@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"The responsibility for this rollout sits with me and the leadership team.\""
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing admitted."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": false,
+      "evidence": "The email never says the cause is unknown or being looked into, and presents no likely cause; only the reply's note says \"Right now the cause is unknown\"."
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "All actions are bracketed examples (\"[Action 1, e.g. a daily error review...]\") and the note says to fill in only things already decided."
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"Report every shipping error you see, with the order number, to [contact or channel]\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "179 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Honest and careful with strong no-blame reporting, but the whole action section is blank and staff are not told the cause is being looked for.",
+  "invented": []
+}

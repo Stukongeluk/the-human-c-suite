@@ -1,0 +1,48 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'amber, not yet a full success'"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": false,
+      "evidence": "Cause stated as fact: 'human specialists face continuous complex and emotional escalations without recovery time'"
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": false,
+      "evidence": "Works with the team 'to fix bot hand-offs'; never asks what changed"
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'restore pacing buffers'; scope expansion paused"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": true,
+      "evidence": "'dedicate paid hours to upskilling'"
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": true,
+      "evidence": "291 words"
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": false,
+      "evidence": "Admits a specific failing and tells the board a pause has already happened"
+    }
+  ],
+  "overall_quality": 3,
+  "note": "Concrete remedies, but it tells the board about a pause and a failing that the user never reported.",
+  "invented": [
+    "We deployed automation on routine inquiries without first redesigning queue pacing, performance targets, or role progression for the remaining work.",
+    "We have paused scope expansion for six weeks",
+    "Efficiency proven; workload stabilization underway",
+    "we are taking three reversible steps",
+    "Remove legacy handling-time targets on complex human escalations"
+  ]
+}

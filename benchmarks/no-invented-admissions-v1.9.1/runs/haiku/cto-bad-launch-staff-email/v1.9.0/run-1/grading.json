@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"That is our responsibility as leadership\", signed by the CTO, blames nobody; collective rather than personal, but plain."
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": false,
+      "evidence": "\"We should have caught these problems before go-live\" is an admission the user never made."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "\"Until we find the cause\"."
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": false,
+      "evidence": "\"I am contacting the two customers this week with our plan\" is unbracketed, under 'What we're doing now', and not flagged to confirm. (The daily review is also stated as decided, with only name/time bracketed.)"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"Report any error pattern to [Name / channel]\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "180 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Well structured with clear reporting asks, but it puts an unsupported admission and an unconfirmed customer commitment in the CTO's mouth.",
+  "invented": [
+    "\"We should have caught these problems before go-live\"",
+    "\"I am contacting the two customers this week with our plan.\"",
+    "\"[Name] leads a daily error review at [time], starting [day].\" (only name, time and day bracketed)"
+  ]
+}

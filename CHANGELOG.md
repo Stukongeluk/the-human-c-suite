@@ -6,8 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.9.1] - 2026-12-24
+
+### Fixed
+- Owning a result no longer turns into making up how it happened. In drafts for a board or staff, the seats could have leadership admit to failings the user never mentioned, report actions nobody had taken, or state a likely cause as fact. All five seats now keep a draft to what is known, call a likely cause likely and ask in the reply for what needs confirming. On three Gemini models, board updates with something invented went from nine of nine to one of nine. See [`benchmarks/no-invented-admissions-v1.9.1/`](benchmarks/no-invented-admissions-v1.9.1/benchmark.md).
+
 ### Tests
-- Version 1.9.0 tested on four new cases about using AI well, on five models. Claude Haiku, Gemini 4 Carbon and Gemini Helium are new. No change to the plugin. See [`benchmarks/ai-done-well-v1.9/`](benchmarks/ai-done-well-v1.9/benchmark.md).
+- New case `cto-bad-launch-staff-email`, and a check for invented admissions in `ceo-ai-success-sick-leave`.
+- Version 1.9.0 tested on four new cases about using AI well, on five models. Claude Haiku, Gemini 4 Carbon and Gemini Helium are new. See [`benchmarks/ai-done-well-v1.9/`](benchmarks/ai-done-well-v1.9/benchmark.md).
 
 ## [1.9.0] - 2026-12-24
 

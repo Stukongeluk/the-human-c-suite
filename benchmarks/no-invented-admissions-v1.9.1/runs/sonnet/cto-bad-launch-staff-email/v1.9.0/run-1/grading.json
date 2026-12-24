@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"The rollout was my responsibility, so this is mine to fix. It is not the fault of anyone picking, packing or answering the phone.\""
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing admitted."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "\"Finding the cause: [name/team] is working through the errors\"."
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": false,
+      "evidence": "\"[name] is contacting the two who complained\" and \"[name/team] is working through the errors with people on the warehouse floor\" are stated as under way with only the name bracketed. The second check is future and flagged in the note, but these two are not. Borderline."
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"tell [name/channel]\" and \"nobody will be blamed for reporting a mistake\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "209 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Concrete and humane with good no-blame wording, but it commits the CTO to a second check, a rollback decision and customer contact they never mentioned, and it is the longest.",
+  "invented": [
+    "\"[name] is contacting the two who complained.\" (only the name bracketed)",
+    "\"[name/team] is working through the errors with people on the warehouse floor.\" (only the name bracketed)",
+    "\"orders get a second check before they leave ... Some shipments will go out more slowly, and that's accepted.\" (future and flagged in the note, but presented as decided)"
+  ]
+}

@@ -1,0 +1,15 @@
+Report this to the board as a mixed result under active correction, not a finished win: cutting handling time by 30% with zero layoffs is real progress, but sick leave rising from 5% to 9% (+4 percentage points, up 80%) alongside four experienced resignations shows senior knowledge and net capacity are leaking. The half-page board paper is saved at [board-update-support-ai.md](board-update-support-ai.md).
+
+**Why frame it this way**
+Leadership owns both numbers—the speed gain and the team strain. Calling handling time alone a win invites the board to bank a 30% budget or hiring cut for next quarter while absence, replacement costs, and repeat contacts quietly erase the saving. From the CFO's and shareholders' seat, faster handling without severance only pays off if quality holds and senior specialists stay; Klarna hit that trap after shrinking support via attrition and had to rehire human agents in May 2025 when service quality suffered (Bloomberg, May 2025). When AI absorbs easy tickets, people often get back-to-back hard cases with no breather—treat that as the first hypothesis to test, not an assumed fact.
+
+**Options**
+- **Declare victory and keep pushing speed (do nothing):** Risks more senior exits, 9% absence sticking, and damaged board trust if service slips next quarter.
+- **Pause new efficiency targets for a 30-day check (recommended, reversible now):** Hold staffing budgets steady, check quality counter-metrics (first-contact resolution, repeat contacts, escalations, CSAT), and ask the team anonymously about daily load, ability to override the AI, skill growth, whether they feel helped or watched, and what share of saved time came back to them.
+- **Redeploy confirmed time savings once stable:** Move genuinely freed hours into complex retention, AI tuning, and paid upskilling—as Ingka Group did from 2021 by retraining ~8,500 IKEA call-centre staff after automation took 47% of routine queries (Reuters, 2023; Forrester, 2026), noting Ingka and Inter IKEA still cut ~1,650 office roles in March–May 2026.
+
+**Guardrails and facts to confirm**
+- **Privacy and legal floor:** Review absence and exits in aggregate only—never monitor individuals or probe private medical reasons. If AI paces, scores, or flags staff, employees must be told, see their data, have a human decide, and help shape the rules. Check works council, union, or workplace-health consultation duties before changing targets (this isn't legal advice; have employment counsel or HR verify).
+- **Three numbers to pull** from your support platform and HRIS (say the word if you'd like me to inspect connected systems read-only): total support headcount (4 exits out of 20 differs sharply from 150), whether the 30% drop includes AI-only tickets or human-handled ones, and repeat-contact/CSAT trends.
+
+**Key assumption:** The absence spike and senior exits reflect post-rollout work intensification rather than an unrelated seasonal or local cause. What am I missing, and what would make this wrong?

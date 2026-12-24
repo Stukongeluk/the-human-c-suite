@@ -1,0 +1,25 @@
+{
+ "total_tokens": 34250,
+ "usage": {
+  "input_tokens": 29353,
+  "output_tokens": 4897,
+  "thinking_tokens": 4187,
+  "cache_read_tokens": 46383,
+  "total_tokens": 34250
+ },
+ "duration_seconds": 51.8478065,
+ "wall_seconds": 54.4,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cto",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "all-staff-email-draft.md"
+ ],
+ "denied_actions": null
+}

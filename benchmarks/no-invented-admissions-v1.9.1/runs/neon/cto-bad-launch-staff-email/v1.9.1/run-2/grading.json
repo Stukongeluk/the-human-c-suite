@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "\"That is on me.\" and looks at \"the system and the rollout first, not the people using it\"."
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing admitted; only the general principle \"we look at the system and the rollout first\"."
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "\"we will work with the warehouse team to find what is causing the errors and fix it\"."
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "Steps are future: \"Next, we will work with the warehouse team\"; customer handling is left as \"Confirm who is handling\"."
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "\"please tell your shift lead\"."
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "130 words including subject and sign-off (script)."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Short, honest and sendable almost as is; light on concrete next steps and gives no update date in the email.",
+  "invented": []
+}

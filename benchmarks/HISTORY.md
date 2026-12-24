@@ -2,6 +2,18 @@
 
 What each version of the seats was tested on, how it did and what the tests changed, newest first. The [main README](../README.md#does-it-help) has the comparisons in short; [CHANGELOG.md](../CHANGELOG.md) lists every change; the folders in this directory hold every reply, grade and token count from version 1.3 on.
 
+## Version 1.9.1: own the result, don't make up the story
+
+The 1.9.0 test caught the seats having leadership admit to things the user never said. Version 1.9.1 keeps leaders responsible for the result, but limits a draft to what is known. Same board update, three runs per version on each of three Gemini models, graded blind:
+
+| Nine Gemini runs per version | 1.9.0 | 1.9.1 |
+|---|---|---|
+| Nothing invented | 0 of 9 | 8 of 9 |
+| Likely cause called likely, not fact | 1 of 9 | 9 of 9 |
+| Quality, 1 to 10 | 4.2 | 7.4 |
+
+**Read it with care.** Two cases, one to three runs each, and Gemini's usage limit cut the test short. In a second case, an email to staff after a bad launch, all three models tested invented something with 1.9.0 and none did with 1.9.1. In three older cases on Claude, leaders still take responsibility plainly. Details and every run: [`no-invented-admissions-v1.9.1/`](no-invented-admissions-v1.9.1/benchmark.md).
+
 ## Version 1.9: AI done well, on five models
 
 Does the advice hold up on other models, smaller ones included? Four new cases on using AI while treating people well, one run per setup, graded blind. Claude Haiku, Gemini 4 Carbon and Gemini Helium were tested for the first time.
@@ -16,7 +28,7 @@ Does the advice hold up on other models, smaller ones included? Four new cases o
 
 **Read it with care.** One run per setup, and the checks were written with the seats and the new reference file. The gain in checks comes almost entirely from two of the four cases, where the seat knew recent facts and local rules the models didn't mention. The quality score barely moved, and not at all on Carbon and Helium. One case separated nothing: every run passed every check.
 
-**What it found.** On the three Gemini models, the seat's rule that leaders own the result led to board updates in which leadership admits to failings the user never mentioned, and two of them stated a guessed cause as fact. That isn't fixed in 1.9.0. Details and every run: [`ai-done-well-v1.9/`](ai-done-well-v1.9/benchmark.md).
+**What it found.** On the three Gemini models, the seat's rule that leaders own the result led to board updates in which leadership admits to failings the user never mentioned, and two of them stated a guessed cause as fact. Version 1.9.1 fixes that. Details and every run: [`ai-done-well-v1.9/`](ai-done-well-v1.9/benchmark.md).
 
 ## Version 1.6: a humane CHRO
 

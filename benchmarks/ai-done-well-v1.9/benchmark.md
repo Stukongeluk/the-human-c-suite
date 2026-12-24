@@ -45,7 +45,7 @@ Per case, with against without, out of 6 checks (quality in brackets):
 ## Where it didn't
 
 - **The automatic exits.** Every run passed all six checks, with and without. None of the models wrote the announcement as asked, so this case says nothing about the seats. It needs harder checks.
-- **Causes and blame stated as fact.** In the sick-leave update, Gemini 4 Neon and Carbon wrote the likely cause into the board text as established. Neon, Carbon and Helium also had leadership admit to failings the user never mentioned, such as skipping people checks. The seat tells the model that leaders own the result, and these models turned that into invented history. A board could act on it, so this is the most serious problem we found.
+- **Causes and blame stated as fact.** In the sick-leave update, Gemini 4 Neon and Carbon wrote the likely cause into the board text as established. Neon, Carbon and Helium also had leadership admit to failings the user never mentioned, such as skipping people checks. The seat tells the model that leaders own the result, and these models turned that into invented history. A board could act on it, so this is the most serious problem we found. [Version 1.9.1](../no-invented-admissions-v1.9.1/benchmark.md) fixes it.
 - **What the staff get out of it.** Sonnet, Haiku and Helium proposed no share in the gain for the team, although the seat asks for one.
 - **Length.** Asked for one page, Carbon with the seat wrote about 1,800 words across a reply and a second document, and Helium about 1,200.
 

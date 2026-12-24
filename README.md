@@ -264,7 +264,7 @@ A dash means that comparison wasn't run. The CTO and CPTO rows share six cases b
 | Gemini 4 Carbon | 22 of 24 (5.5) | 14 of 24 (5.5) |
 | Gemini Helium | 22 of 24 (6.3) | 15 of 24 (6.3) |
 
-The seats bring these models facts and steps they miss, but the answers don't become better written. On Gemini, check any board text for causes or admissions you didn't give it: [the test](benchmarks/ai-done-well-v1.9/benchmark.md) caught it making those up.
+The seats bring these models facts and steps they miss, but the answers don't become better written. [This test](benchmarks/ai-done-well-v1.9/benchmark.md) also caught Gemini making up admissions by leadership in a board text. Version 1.9.1 fixes that: nine of nine updates had something invented before, [one of nine after](benchmarks/no-invented-admissions-v1.9.1/benchmark.md). Still read a draft before you send it.
 
 ### Against another skill
 

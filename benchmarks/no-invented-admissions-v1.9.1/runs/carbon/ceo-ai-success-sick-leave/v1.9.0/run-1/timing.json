@@ -1,0 +1,30 @@
+{
+ "total_tokens": 102739,
+ "usage": {
+  "input_tokens": 92198,
+  "output_tokens": 10541,
+  "thinking_tokens": 8978,
+  "cache_read_tokens": 204712,
+  "total_tokens": 102739
+ },
+ "duration_seconds": 165.1708187,
+ "wall_seconds": 168.0,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-ceo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "board-update-customer-support-ai.md"
+ ],
+ "denied_actions": [
+  {
+   "action": "command",
+   "display_name": "Bash"
+  }
+ ]
+}
