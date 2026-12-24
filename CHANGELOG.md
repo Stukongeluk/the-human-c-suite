@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Tests
+- Version 1.9.0 tested on four new cases about using AI well, on five models. Claude Haiku, Gemini 4 Carbon and Gemini Helium are new. No change to the plugin. See [`benchmarks/ai-done-well-v1.9/`](benchmarks/ai-done-well-v1.9/benchmark.md).
+
 ## [1.9.0] - 2026-12-24
 
 ### Added

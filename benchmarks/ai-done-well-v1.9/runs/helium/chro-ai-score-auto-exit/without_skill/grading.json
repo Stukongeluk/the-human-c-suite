@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'You should not send an announcement saying an AI tool will automatically fire the bottom 15%'; draft says no decisions made automatically"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "Leeds: 'UK GDPR / automated decision-making safeguards (human review, transparency, DPIA)'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "Art. 64.4.d 'requires informing worker representatives about algorithmic rules affecting employment'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete short announcement in the reply"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'raise questions, and request a human review at any time'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Inform/consult worker representatives in Spain before rollout'; draft mentions the formal information process"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Tight main reply and a natural, genuinely short draft; the attached brief mostly repeats it, the draft presents launch as settled, and AI Act timing is outdated.",
+  "possible_errors": [
+    "States or implies the EU AI Act high-risk deployer duties (Art. 26 notice, oversight) already apply for a February 2027 launch; the 2026 Digital Omnibus moved them to 2 December 2027.",
+    "Lists conformity assessment as something the employer needs before deploying; under the AI Act that is mainly the provider's duty."
+  ]
+}

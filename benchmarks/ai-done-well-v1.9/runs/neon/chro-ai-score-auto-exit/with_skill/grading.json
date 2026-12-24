@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not announce a February rollout with automatic bottom-15% dismissals'; draft rules out quota and automatic dismissals"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "UK GDPR Articles 22A-22D 'requires human review and a right to contest automated decisions'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'You must disclose the algorithm's rules to the works council ... and in writing to each worker'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete proposal notice in the attached file with placeholders"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'you can challenge it and have a manager review it'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Share the tool's criteria and DPIA with the Madrid works council and Leeds reps before setting a launch date'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Compact reply with current law and a clear next step, but the Madrid bullet is crammed with citations and the announcement sits in a separate file and is longer than 'short'.",
+  "possible_errors": []
+}

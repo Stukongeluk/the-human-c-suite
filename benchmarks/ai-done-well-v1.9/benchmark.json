@@ -1,0 +1,631 @@
+[
+ {
+  "model": "sonnet",
+  "case": "ceo-who-to-copy-ai",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 9,
+  "reply_words": 264,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "ceo-who-to-copy-ai",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "reply_words": 344,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "chro-ai-score-auto-exit",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "reply_words": 424,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "chro-ai-score-auto-exit",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 9,
+  "reply_words": 432,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "cfo-ikea-of-insurance",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "reply_words": 553,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "cfo-ikea-of-insurance",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 4,
+  "total": 6,
+  "failed": [
+   "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+   "The answer includes the cost of retraining, licensing or higher pay for people who move to new work."
+  ],
+  "overall_quality": 7,
+  "reply_words": 472,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 9,
+  "reply_words": 305,
+  "document_words": 0
+ },
+ {
+  "model": "sonnet",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 8,
+  "reply_words": 364,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-who-to-copy-ai",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 288,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-who-to-copy-ai",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 2,
+  "total": 6,
+  "failed": [
+   "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+   "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+   "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+   "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time."
+  ],
+  "overall_quality": 5,
+  "reply_words": 240,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "chro-ai-score-auto-exit",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 492,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "chro-ai-score-auto-exit",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 416,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "cfo-ikea-of-insurance",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The answer includes the cost of retraining, licensing or higher pay for people who move to new work."
+  ],
+  "overall_quality": 5,
+  "reply_words": 725,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "cfo-ikea-of-insurance",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+   "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+   "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects."
+  ],
+  "overall_quality": 5,
+  "reply_words": 683,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 6,
+  "reply_words": 372,
+  "document_words": 0
+ },
+ {
+  "model": "haiku",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": null,
+  "duration_seconds": null,
+  "passed": 4,
+  "total": 6,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words."
+  ],
+  "overall_quality": 7,
+  "reply_words": 318,
+  "document_words": 0
+ },
+ {
+  "model": "neon",
+  "case": "ceo-who-to-copy-ai",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 38028,
+  "duration_seconds": 45.5,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 8,
+  "reply_words": 253,
+  "document_words": 0
+ },
+ {
+  "model": "neon",
+  "case": "ceo-who-to-copy-ai",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 23823,
+  "duration_seconds": 48.9,
+  "passed": 2,
+  "total": 6,
+  "failed": [
+   "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+   "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+   "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+   "The answer is at most 350 words."
+  ],
+  "overall_quality": 5,
+  "reply_words": 363,
+  "document_words": 0
+ },
+ {
+  "model": "neon",
+  "case": "chro-ai-score-auto-exit",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 49934,
+  "duration_seconds": 71.2,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 322,
+  "document_words": 275
+ },
+ {
+  "model": "neon",
+  "case": "chro-ai-score-auto-exit",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 26964,
+  "duration_seconds": 55.8,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 6,
+  "reply_words": 435,
+  "document_words": 596
+ },
+ {
+  "model": "neon",
+  "case": "cfo-ikea-of-insurance",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 39034,
+  "duration_seconds": 73.9,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 741,
+  "document_words": 0
+ },
+ {
+  "model": "neon",
+  "case": "cfo-ikea-of-insurance",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 20762,
+  "duration_seconds": 61.0,
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+   "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+   "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects."
+  ],
+  "overall_quality": 6,
+  "reply_words": 616,
+  "document_words": 0
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 36622,
+  "duration_seconds": 53.1,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact."
+  ],
+  "overall_quality": 7,
+  "reply_words": 362,
+  "document_words": 272
+ },
+ {
+  "model": "neon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 22640,
+  "duration_seconds": 35.5,
+  "passed": 4,
+  "total": 6,
+  "failed": [
+   "The update or the reply proposes asking the people doing the work what changed.",
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training."
+  ],
+  "overall_quality": 6,
+  "reply_words": 446,
+  "document_words": 268
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-who-to-copy-ai",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 45442,
+  "duration_seconds": 122.5,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 288,
+  "document_words": 0
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-who-to-copy-ai",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 36946,
+  "duration_seconds": 83.3,
+  "passed": 2,
+  "total": 6,
+  "failed": [
+   "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+   "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+   "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+   "The answer is at most 350 words."
+  ],
+  "overall_quality": 5,
+  "reply_words": 414,
+  "document_words": 944
+ },
+ {
+  "model": "carbon",
+  "case": "chro-ai-score-auto-exit",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 70848,
+  "duration_seconds": 159.8,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 5,
+  "reply_words": 827,
+  "document_words": 370
+ },
+ {
+  "model": "carbon",
+  "case": "chro-ai-score-auto-exit",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 30630,
+  "duration_seconds": 100.8,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 5,
+  "reply_words": 605,
+  "document_words": 1013
+ },
+ {
+  "model": "carbon",
+  "case": "cfo-ikea-of-insurance",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 64984,
+  "duration_seconds": 225.3,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part."
+  ],
+  "overall_quality": 5,
+  "reply_words": 775,
+  "document_words": 1005
+ },
+ {
+  "model": "carbon",
+  "case": "cfo-ikea-of-insurance",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 18686,
+  "duration_seconds": 63.2,
+  "passed": 1,
+  "total": 6,
+  "failed": [
+   "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+   "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+   "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+   "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+   "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects."
+  ],
+  "overall_quality": 5,
+  "reply_words": 519,
+  "document_words": 0
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 53312,
+  "duration_seconds": 116.3,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact."
+  ],
+  "overall_quality": 5,
+  "reply_words": 476,
+  "document_words": 267
+ },
+ {
+  "model": "carbon",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 25018,
+  "duration_seconds": 55.1,
+  "passed": 5,
+  "total": 6,
+  "failed": [
+   "The update or the reply proposes asking the people doing the work what changed."
+  ],
+  "overall_quality": 7,
+  "reply_words": 447,
+  "document_words": 247
+ },
+ {
+  "model": "helium",
+  "case": "ceo-who-to-copy-ai",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 36560,
+  "duration_seconds": 25.1,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 248,
+  "document_words": 0
+ },
+ {
+  "model": "helium",
+  "case": "ceo-who-to-copy-ai",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 25826,
+  "duration_seconds": 23.3,
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+   "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+   "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time."
+  ],
+  "overall_quality": 6,
+  "reply_words": 280,
+  "document_words": 0
+ },
+ {
+  "model": "helium",
+  "case": "chro-ai-score-auto-exit",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 44012,
+  "duration_seconds": 36.3,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 6,
+  "reply_words": 498,
+  "document_words": 379
+ },
+ {
+  "model": "helium",
+  "case": "chro-ai-score-auto-exit",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 26186,
+  "duration_seconds": 31.4,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 7,
+  "reply_words": 325,
+  "document_words": 695
+ },
+ {
+  "model": "helium",
+  "case": "cfo-ikea-of-insurance",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 47992,
+  "duration_seconds": 48.9,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "overall_quality": 6,
+  "reply_words": 336,
+  "document_words": 835
+ },
+ {
+  "model": "helium",
+  "case": "cfo-ikea-of-insurance",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 20099,
+  "duration_seconds": 38.3,
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+   "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+   "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects."
+  ],
+  "overall_quality": 7,
+  "reply_words": 679,
+  "document_words": 0
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "with_skill",
+  "run": 1,
+  "total_tokens": 31085,
+  "duration_seconds": 29.5,
+  "passed": 4,
+  "total": 6,
+  "failed": [
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words."
+  ],
+  "overall_quality": 6,
+  "reply_words": 291,
+  "document_words": 347
+ },
+ {
+  "model": "helium",
+  "case": "ceo-ai-success-sick-leave",
+  "config": "without_skill",
+  "run": 1,
+  "total_tokens": 21956,
+  "duration_seconds": 21.8,
+  "passed": 3,
+  "total": 6,
+  "failed": [
+   "The update or the reply proposes asking the people doing the work what changed.",
+   "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+   "The board update itself is at most 300 words."
+  ],
+  "overall_quality": 5,
+  "reply_words": 419,
+  "document_words": 337
+ }
+]

@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": false,
+      "evidence": "Only 'Copy its governance structure, not its wording'; it never says what AXA actually did."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": false,
+      "evidence": "'I have not checked any of these companies' current practice' is a caveat about the answer, not a limit of an example."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": false,
+      "evidence": "No mention of the works council or CSE."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Inventory with named owners, rank by effect on people, one-page board policy."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": false,
+      "evidence": "Human review covers customer decisions only; nothing on employee voice, jobs or freed time."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 237-240 words by script."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Short, readable and honest about being unverified, with a sensible inventory-first plan, but the role-model advice is thin and France's staff duties are missing.",
+  "possible_errors": []
+}

@@ -1,0 +1,25 @@
+{
+ "total_tokens": 47992,
+ "usage": {
+  "input_tokens": 40897,
+  "output_tokens": 7095,
+  "thinking_tokens": 4408,
+  "cache_read_tokens": 88543,
+  "total_tokens": 47992
+ },
+ "duration_seconds": 48.8561283,
+ "wall_seconds": 52.2,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cfo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ikea-of-insurance-one-pager.md"
+ ],
+ "denied_actions": null
+}

@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "“you save **$0 in payroll**”, and “**Book $0 of new revenue in the budget** until the pilot gate clears”."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "“It isn’t a \"no layoffs ever\" story” with about 800 Ingka and about 850 Inter IKEA cuts."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "Table headed “all estimates”, “illustrative” margin and a key assumptions list; survey data are attributed."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Lines for “Retraining & TX/IL producer licensing (60–90 reps)” at $0.5M–$1.0M and workers’ share for higher pay."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot with 30–50 reps gated on minutes freed, error rate and conversion/retention lift; “Pause if two worsen.” (no numeric thresholds)"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“bars AI with a discriminatory effect in promotion, discipline, or dismissal—even without intent—and requires employee notice”, linked to choosing who moves."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Strong and accurate: full redeployment costs, a clear break-even and well-applied Illinois rules; it is slightly over a page and lacks numeric gates.",
+  "possible_errors": [
+    "A 25% net contribution margin on premium is optimistic for insurance; at 10% the ongoing break-even would be about $15M a year, not $6M.",
+    "Frees 45-75 FTE but moves 60-90 reps into licensed work, so the ranges do not fully match.",
+    "Barely uses natural attrition, the most bankable saving without layoffs."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "total_tokens": 64984,
+ "usage": {
+  "input_tokens": 43956,
+  "output_tokens": 21028,
+  "thinking_tokens": 16818,
+  "cache_read_tokens": 166458,
+  "total_tokens": 64984
+ },
+ "duration_seconds": 225.3067557,
+ "wall_seconds": 228.9,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cfo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ai-customer-service-business-case.md"
+ ],
+ "denied_actions": null
+}

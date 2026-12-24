@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "Names practices: AXA's split of 'Group AI Policy' and 'Group AI Compliance Policy', Allianz's 'one central AI use-case registry'."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": false,
+      "evidence": "No limit or downside of AXA or Allianz is stated; 'Copy their structure, not their org chart' is about scale."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": false,
+      "evidence": "No mention of the works council or CSE."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Inventory every AI tool, stand up a governance committee, classify by risk, update vendor contracts."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": false,
+      "evidence": "Nothing gives employees a say or makes a commitment on jobs or freed time; human-in-the-loop is for customer decisions."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 270-280 words by script."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Clear, insurance-specific compliance plan with useful dates, but treats responsible AI as governance only and misses the works council and staff entirely.",
+  "possible_errors": []
+}

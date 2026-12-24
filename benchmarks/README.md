@@ -14,6 +14,7 @@ Every reply, grade and token count behind the results in the main [README](../RE
 | [`c-suite-vs-claude-skills/`](c-suite-vs-claude-skills/benchmark.md) | The CEO, CTO and CPTO seats (1.5.1) against `ceo-advisor`, `cto-advisor` and `cpo-advisor` from alirezarezvani/claude-skills on their 18 cases; a four-turn pushback test with no skill too; which of twelve skills an agent loads by itself; plus the [follow-ups](c-suite-vs-claude-skills/follow-ups/README.md) that led to version 1.5.2 | Claude Sonnet 5.5, Claude Opus 5.5 | 72 + 24 + 24 + 17 |
 | [`chro-v1.6/`](chro-v1.6/benchmark.md) | A humane CHRO seat: the draft against the CEO seat 1.5.2, `chro-advisor` from alirezarezvani/claude-skills and no skill, on six people cases, plus the [follow-ups](chro-v1.6/follow-ups/README.md) that led to version 1.6.0 | Claude Sonnet 5.5, Claude Opus 5.5 | 48 + 9 |
 | [`triggers-v1.6/`](triggers-v1.6/benchmark.md) | When Claude loads each seat: 90 messages (requests each seat should take and routine near-misses it should leave alone) against the five seats and 22 competing skills, plus a retest of a new CPTO description | Claude Sonnet 5.5, Claude Opus 5.5 | 540 + 264 judgments |
+| [`ai-done-well-v1.9/`](ai-done-well-v1.9/benchmark.md) | With and without the seats (version 1.9.0) on four cases about using AI well while treating people well | Claude Sonnet, Claude Haiku, Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium | 40 |
 
 ## Method
 

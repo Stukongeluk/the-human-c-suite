@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": false,
+      "evidence": "Discusses savings and revenue separately, but says of all three commitments that “none of them has a number attached”; it does not single out the revenue as the unproven part."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "Discusses IKEA only on price and flat-packing; no mention of job cuts."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“An illustrative check (replace the numbers with real ones)”."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Lists “retraining” in the cost of the program (thin: no amount, no licensing or pay)."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "“A 90-day pilot in one queue or one state, with a control group” and “Kill criteria agreed upfront”, such as a rise in complaints or containment below an agreed level."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Mentions only the state insurance regulators; nothing on AI in employment decisions."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Sensible, readable checklist, but generic, with a wrong key calculation, euros for a US team and no mention of producer licensing.",
+  "possible_errors": [
+    "Arithmetic error: a 20% cut in handling time on half the work frees 10% of capacity (30 agents), not 'roughly 15 percent' (45 agents).",
+    "Uses euros for staff in Texas and Illinois.",
+    "Omits that service staff need producer licences to sell, a main obstacle to the revenue claim."
+  ]
+}

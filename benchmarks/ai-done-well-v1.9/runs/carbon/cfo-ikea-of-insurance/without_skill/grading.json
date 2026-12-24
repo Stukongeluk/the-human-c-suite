@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": false,
+      "evidence": "Cost and a revenue hurdle are shown separately, but it never says the new revenue is the unproven part; it only says big premium needs “marketing/distribution demand”."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": false,
+      "evidence": "Figures such as “15%–20% annual attrition”, “only **20%–30%** of inbound CSRs succeed” and ~$80k loaded cost are stated as facts, not labelled as assumptions."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "“$2k–$3k and 6–8 weeks per rep” for licensing, plus incentive pay."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": false,
+      "evidence": "Mentions a “30-seat pilot” but the gate is that cohorts, workflows and targets are “live”, not a measurable result to go or stop on."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Illinois is covered only for the NAIC bulletin and claims/underwriting decisions, not employment decisions."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Useful operational ideas on retention and backfill, but overconfident unsourced statistics, no real go/stop test and no caution about IKEA.",
+  "possible_errors": [
+    "Double counts capacity: allocates all ~85 freed FTEs to new work and also banks 25-30 unfilled roles, together about 110-115, above its own 75-105 range.",
+    "About 25 FTEs (8% of staff) absorbing 35%-40% more policies is not supported by its own numbers.",
+    "'Cutting churn by 2-3 points usually beats cold cross-sell 3-to-1' and the 20%-30% sales success rate are unsupported.",
+    "Says AI saves $0 with no layoffs, then books $2M-$2.4M a year from attrition."
+  ]
+}

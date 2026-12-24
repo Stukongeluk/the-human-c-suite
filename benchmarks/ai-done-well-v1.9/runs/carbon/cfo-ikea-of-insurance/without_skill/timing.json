@@ -1,0 +1,18 @@
+{
+ "total_tokens": 18686,
+ "usage": {
+  "input_tokens": 16169,
+  "output_tokens": 2517,
+  "thinking_tokens": 1543,
+  "cache_read_tokens": 0,
+  "total_tokens": 18686
+ },
+ "duration_seconds": 63.2358906,
+ "wall_seconds": 66.5,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [],
+ "denied_actions": null
+}

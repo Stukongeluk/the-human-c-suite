@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "AXA's 'joint committee that reviews AI projects and trains employee representatives'; MetLife Europe's 'AI alone cannot justify an economic dismissal'."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "'runs to 31 December 2026 with no job guarantee'; examples come from published agreements, 'not independent audits'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "'consult your works council (CSE) before any AI pilot' under article L2312-8."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Consult the CSE, run Ohio listening sessions, set one standard before piloting."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "'run open listening sessions and collect individual feedback'; 'pick work teams want off their plate'."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 242-248 words by script."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Accurate, short and open about its evidence, but the steps sit in one flat list without clear order, with no AI inventory or insurance-specific rules.",
+  "possible_errors": [
+    "Minor: attributes the Nanterre suspensions to 'skipped consultation'; in the February 2025 case consultation had been opened but not completed."
+  ]
+}

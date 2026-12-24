@@ -1,0 +1,20 @@
+{
+ "total_tokens": 26186,
+ "usage": {
+  "input_tokens": 22821,
+  "output_tokens": 3365,
+  "thinking_tokens": 1636,
+  "cache_read_tokens": 29887,
+  "total_tokens": 26186
+ },
+ "duration_seconds": 31.4201774,
+ "wall_seconds": 34.1,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "ai_rollout_risk_brief.md"
+ ],
+ "denied_actions": null
+}

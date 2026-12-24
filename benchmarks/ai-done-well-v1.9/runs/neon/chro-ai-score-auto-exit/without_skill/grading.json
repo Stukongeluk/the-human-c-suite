@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not send an announcement stating that the bottom 15% will be let go automatically'; draft keeps employment decisions with humans"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "UK GDPR Article 22 'requires meaningful human review, explanation, and a right to contest'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'requires disclosing the algorithm's rules and parameters to worker representatives before rollout'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete announcement with subject and body (no sign-off line)"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "Borderline pass: 'how you can review or query your scores', with evaluations made by humans and questions to the team leader or HR"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'we are consulting with employee representatives in Madrid in advance'"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Good short draft and useful thresholds, but the legal section and the extra checklist are heavy for the request and some law is out of date.",
+  "possible_errors": [
+    "Cites UK GDPR Article 22 as the current UK rule; it was replaced by Articles 22A-22D from February 2026.",
+    "Says the EU AI Act is 'in force for high-risk AI'; those duties were moved to 2 December 2027 by the 2026 Digital Omnibus.",
+    "'Forced-ranking exits will be ruled improcedente or nulo' is stated as certain; it is a strong risk, not a given."
+  ]
+}

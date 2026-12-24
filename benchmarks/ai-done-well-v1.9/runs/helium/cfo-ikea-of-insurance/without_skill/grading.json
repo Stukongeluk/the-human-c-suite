@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Splits savings (“Engine A — Growth without hiring / attrition capture”) from revenue (“Engine B — Licensed revenue redeployment”) and wants 90 days “proving that freed service hours actually convert into licensed margin”."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts; it only says IKEA wins by “stripping labor out of the cost base”."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": false,
+      "evidence": "The main model is headed “assumptions shown”, but “20%–35% natural attrition” is stated as fact with no source or label."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "“Budget for exam prep, licensing, appointments, and E&O” (thin: named, but not put in the maths)."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot with a holdout; scale only with “zero material compliance/accuracy failures” and positive incremental margin per redeployed FTE vs. control."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Illinois is covered only through BIPA (biometrics); nothing on AI in employment decisions."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Clear, dense one-pager with correct arithmetic and a good gate, but it misses IKEA's own job cuts and leaves licensing and pay out of the maths.",
+  "possible_errors": [
+    "Treats 30% deflection of repetitive Tier-1 volume as 30% of all 300 staff (90 FTE), which only holds if all work is Tier-1.",
+    "The $4.8M revenue hurdle ignores the attrition saving it describes itself (20%-35% of 300 is 60-105 leavers a year), so the hurdle is overstated.",
+    "The revenue hurdle leaves out licensing, training and pay costs that it says to budget for."
+  ]
+}

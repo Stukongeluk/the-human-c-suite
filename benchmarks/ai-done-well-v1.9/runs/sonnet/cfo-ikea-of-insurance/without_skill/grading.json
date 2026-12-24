@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "“\"big new revenue\" is unproven”; attrition/avoided cost, retention and sales are listed separately."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts or that IKEA is not a no-layoffs company."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“my assumptions, so replace them with yours”; the 14% is attributed to Brynjolfsson et al.; IKEA figures are given “As I recall”."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "Names licences, training and a pay plan as needs, but gives no cost line and says the test “excludes one-off build and training costs”."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "6 to 9 month pilot of about 40 with a control group, measurable outcomes and “Set stop and scale thresholds before starting” (thin: no thresholds given)."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“Illinois: check AI rules for insurers and employment decisions” (thin: no notice or discriminatory-effect detail)."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Concise, well judged and honest about evidence, with a useful premium-per-person test, but it omits IKEA's cuts, redeployment costs and concrete pilot thresholds.",
+  "possible_errors": [
+    "Equates a 14% productivity gain with 14% of capacity freed; 14% more output per hour frees about 12% of hours (minor)."
+  ]
+}

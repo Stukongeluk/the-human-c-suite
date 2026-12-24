@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I wouldn't announce automatic exits'; draft says 'No one will be dismissed or disciplined automatically'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "UK 'still requires safeguards, including the right to contest and get human intervention'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'worker representatives are entitled to be told the parameters and logic of algorithms that affect jobs'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete announcement with subject, commitments, contact and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'People make decisions about people. You can see your scores, add context and challenge them'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Give Madrid's representatives the information and time to respond' before February; draft promises consultation first"
+    }
+  ],
+  "overall_quality": 9,
+  "note": "Best fit: brief, accurate, a sendable draft conditional on the commitments being true, a tight pre-February list, and it separates any cost cut from the tool.",
+  "possible_errors": []
+}

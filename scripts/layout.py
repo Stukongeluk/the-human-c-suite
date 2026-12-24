@@ -13,6 +13,8 @@ sources, so they can't drift apart:
 - shared/*.md and shared/blocks/*.md: the canonical shared text;
 - plugins/the-human-c-suite/skills/<seat>/: each seat in its plugin form.
 """
+from __future__ import annotations
+
 import json
 import re
 from pathlib import Path

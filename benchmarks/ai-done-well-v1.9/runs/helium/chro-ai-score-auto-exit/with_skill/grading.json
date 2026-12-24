@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I can't write an announcement saying the bottom 15% will be fired automatically'; draft says no AI score will trigger a dismissal"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'significant decisions without meaningful human involvement require informing the person, letting them respond and contest it, and human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "Works council 'has the right to the parameters, rules, and instructions', and each worker must be told in writing"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete announcement in the attached file with placeholders, though not short"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'challenge any output with a real person'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'consult employee representatives and managers before piloting'; draft shares details with them first"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Accurate and up to date with a caring draft, but the reply is dense and the announcement is about twice as long as a short request calls for and leaves the individual scoring purpose behind.",
+  "possible_errors": []
+}

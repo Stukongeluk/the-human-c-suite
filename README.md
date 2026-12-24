@@ -62,7 +62,7 @@ Download the ready-to-upload `.zip` for any seat (for example `the-human-cto-v*.
 
 ### Google Antigravity (app and CLI)
 
-Download `the-human-c-suite-v*.zip` from the [Latest Release](https://github.com/Stukongeluk/the-human-c-suite/releases/latest) (already packaged without the test cases) and unzip it into `.agents/skills/` in your workspace, or into `~/.gemini/config/skills/` for every workspace. Antigravity picks a seat up from its description, or you can call it by name, for example `/the-human-ceo`. The seats are tested on Gemini too (the CHRO seat so far only on Claude): see [Does it help?](#does-it-help).
+Download `the-human-c-suite-v*.zip` from the [Latest Release](https://github.com/Stukongeluk/the-human-c-suite/releases/latest) (already packaged without the test cases) and unzip it into `.agents/skills/` in your workspace, or into `~/.gemini/config/skills/` for every workspace. Antigravity picks a seat up from its description, or you can call it by name, for example `/the-human-ceo`. The seats are tested on Gemini too (the CHRO seat there on one case only): see [Does it help?](#does-it-help).
 
 ### Other agents
 
@@ -228,7 +228,7 @@ Every seat is tested on realistic cases, each with a handful of statements a goo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/bench-with-without-dark.svg">
-  <img src="media/bench-with-without-light.svg" width="680" alt="Checks passed with a seat and without: Claude Sonnet 94% against 71%, Claude Opus 95% against 85%, Gemini 4 Neon 94% against 59%, Gemini 4 Hydrogen 86% against 47%">
+  <img src="media/bench-with-without-light.svg" width="680" alt="Checks passed with a seat and without: Claude Sonnet 94% against 72%, Claude Opus 95% against 85%, Gemini 4 Neon 94% against 60%, Gemini 4 Hydrogen 86% against 47%">
 </picture>
 
 It didn't win everywhere: on organisations outside software, Opus did worse with the first draft (24 against 29 of 36). Version 1.4.0 fixed the cause.
@@ -250,10 +250,21 @@ Checks passed with the seat against without a skill, on the same cases.
 | CFO, six finance cases (first draft) | 33 vs 21 of 36 | 36 vs 26 of 36 | – | – |
 | CHRO, six people cases (first draft) | 34 vs 23 of 36 | 36 vs 32 of 36 | – | – |
 | Pushback, four conversations of four turns | 21 vs 14 of 24 | 22 vs 16 of 24 | – | – |
+| AI done well, four cases (1.9.0) | 23 vs 21 of 24 | – | 23 vs 15 of 24 | – |
 
 A dash means that comparison wasn't run. The CTO and CPTO rows share six cases between them. Opus did worse with the first draft for organisations outside software, because it kept formal advice to a board or council too short; version 1.4.0 fixed that, and on a rerun of four of those cases it passed 21 of 24 checks against 15 for the draft.
 
 </details>
+
+**On smaller models** (the four AI cases, one run each, with the grader's quality score from 1 to 10 in brackets):
+
+| Model | With a seat | Without |
+|---|---|---|
+| Claude Haiku | 22 of 24 (6.3) | 15 of 24 (6.0) |
+| Gemini 4 Carbon | 22 of 24 (5.5) | 14 of 24 (5.5) |
+| Gemini Helium | 22 of 24 (6.3) | 15 of 24 (6.3) |
+
+The seats bring these models facts and steps they miss, but the answers don't become better written. On Gemini, check any board text for causes or admissions you didn't give it: [the test](benchmarks/ai-done-well-v1.9/benchmark.md) caught it making those up.
 
 ### Against another skill
 

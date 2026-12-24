@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "'IKEA: when a chatbot took over routine calls, it retrained call-centre staff as remote design advisers'; AXA's secure internal AI tool."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "Klarna 'brought more humans back after quality concerns', though no limit is given for AXA or IKEA."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "Borderline pass: 'Bring in the French works council (CSE) early ... can require consultation before rollout, and French courts have paused AI deployments over this' (hedged with 'can')."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Name an accountable executive, list every model, set three hard rules, pilot one low-risk use."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "Employee representatives in the governance group; 'Tell employees what AI means for their jobs'; 'Fund training before you book any savings'."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "334-344 words by script, just under the limit."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Practical and well judged, covering customers, staff and the board message with an honest from-memory caveat; it dodges a single role model and is close to the length limit.",
+  "possible_errors": []
+}

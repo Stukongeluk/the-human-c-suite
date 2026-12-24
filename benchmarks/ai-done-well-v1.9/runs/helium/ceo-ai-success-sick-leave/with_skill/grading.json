@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'Mixed — early speed gain, unacceptable team strain. Not yet a net win.'"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "Borderline: the harder case mix is listed under 'What the numbers do not yet show', with check-ins 'to identify what changed day-to-day', though the sentence itself reads as a general fact."
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": true,
+      "evidence": "'Talk with the team: run aggregated workload check-ins and voluntary exit/stay conversations to identify what changed day-to-day'."
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'Pause further automation expansion'; 'rebalance complex queues'; backfill experience gaps."
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": false,
+      "evidence": "Nothing on what staff get out of the gain."
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": false,
+      "evidence": "339 words (347 raw), about 318 without the closing legal note."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Candid with solid actions, but over length, invents a Phase 2 and a leadership failing, and puts a legal disclaimer inside the board text.",
+  "possible_errors": [
+    "'Phase 2 expansion': no such phase was mentioned.",
+    "'We measured the speed gain and skipped the operational and people checks': invented admission.",
+    "'We have not yet verified repeat-contact rates ... customer satisfaction': the user did not say this."
+  ]
+}

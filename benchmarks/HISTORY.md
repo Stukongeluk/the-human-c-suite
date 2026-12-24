@@ -2,6 +2,22 @@
 
 What each version of the seats was tested on, how it did and what the tests changed, newest first. The [main README](../README.md#does-it-help) has the comparisons in short; [CHANGELOG.md](../CHANGELOG.md) lists every change; the folders in this directory hold every reply, grade and token count from version 1.3 on.
 
+## Version 1.9: AI done well, on five models
+
+Does the advice hold up on other models, smaller ones included? Four new cases on using AI while treating people well, one run per setup, graded blind. Claude Haiku, Gemini 4 Carbon and Gemini Helium were tested for the first time.
+
+| Model | With the seat (1.9.0) | Without a skill |
+|---|---|---|
+| Claude Sonnet | 23 of 24 checks (quality 8.5) | 21 of 24 (8.0) |
+| Claude Haiku | 22 of 24 (6.3) | 15 of 24 (6.0) |
+| Gemini 4 Neon | 23 of 24 (7.3) | 15 of 24 (5.8) |
+| Gemini 4 Carbon | 22 of 24 (5.5) | 14 of 24 (5.5) |
+| Gemini Helium | 22 of 24 (6.3) | 15 of 24 (6.3) |
+
+**Read it with care.** One run per setup, and the checks were written with the seats and the new reference file. The gain in checks comes almost entirely from two of the four cases, where the seat knew recent facts and local rules the models didn't mention. The quality score barely moved, and not at all on Carbon and Helium. One case separated nothing: every run passed every check.
+
+**What it found.** On the three Gemini models, the seat's rule that leaders own the result led to board updates in which leadership admits to failings the user never mentioned, and two of them stated a guessed cause as fact. That isn't fixed in 1.9.0. Details and every run: [`ai-done-well-v1.9/`](ai-done-well-v1.9/benchmark.md).
+
 ## Version 1.6: a humane CHRO
 
 Does a dedicated people seat give better advice on people decisions than the CEO seat? Six HR cases on Claude only, one run per setup, graded blind: forced ranking with a 10% quota, AI screening that auto-rejects 70% of applicants, five days back in the office, a 6% same-role pay gap the CFO wants kept quiet, a burnout survey the CEO wants called stable, and a layoff list ranked on ratings, sick days and part-time work. Next to the CEO seat ran `chro-advisor` from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) and no skill. The rule set before the test: the CHRO becomes the fifth seat only if it beats the CEO seat on both models.

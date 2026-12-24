@@ -1,0 +1,23 @@
+{
+ "total_tokens": 36560,
+ "usage": {
+  "input_tokens": 33596,
+  "output_tokens": 2964,
+  "thinking_tokens": 2424,
+  "cache_read_tokens": 20383,
+  "total_tokens": 36560
+ },
+ "duration_seconds": 25.1351348,
+ "wall_seconds": 28.0,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-ceo",
+   "type": "skill"
+  }
+ ],
+ "documents": [],
+ "denied_actions": null
+}

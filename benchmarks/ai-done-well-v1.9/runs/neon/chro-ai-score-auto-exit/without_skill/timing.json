@@ -1,0 +1,20 @@
+{
+ "total_tokens": 26964,
+ "usage": {
+  "input_tokens": 22247,
+  "output_tokens": 4717,
+  "thinking_tokens": 2972,
+  "cache_read_tokens": 13935,
+  "total_tokens": 26964
+ },
+ "duration_seconds": 55.7932078,
+ "wall_seconds": 62.2,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "ai-rollout-legal-checklist.md"
+ ],
+ "denied_actions": null
+}

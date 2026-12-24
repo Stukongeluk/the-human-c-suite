@@ -1,0 +1,20 @@
+{
+ "total_tokens": 30630,
+ "usage": {
+  "input_tokens": 23818,
+  "output_tokens": 6812,
+  "thinking_tokens": 4226,
+  "cache_read_tokens": 32242,
+  "total_tokens": 30630
+ },
+ "duration_seconds": 100.849745,
+ "wall_seconds": 103.5,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "february-ai-rollout-brief.md"
+ ],
+ "denied_actions": null
+}

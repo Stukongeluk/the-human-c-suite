@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not roll out an automatic bottom-15% dismissal rule'; draft says 'no forced curves, quotas, or automatic decisions'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'UK GDPR Articles 22A-22D ... require notice, the right to contest and meaningful human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "Comite 'has the right to the algorithm's parameters and rules beforehand', and each worker must be informed in writing"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete proposal notice in the attached file, with placeholders, though long"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'a simple way to flag mistakes or challenge an output. Managers, never software, make every people decision'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Do not send this until you have shared the tool's parameters ... with Madrid's comite de empresa ... and Leeds employee/union representatives'"
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Legally the most detailed and current, but the opposite of short: an options table, assumptions and a long notice that invents a backstory of heavy queues and leadership failings and redefines what the tool does.",
+  "possible_errors": [
+    "Labels the EU AI Act point 'both sites'; the Act does not generally govern the use of a tool on Leeds staff.",
+    "Cites Octopus Energy 2023 for AI call wrap-up drafts; the well-known 2023 example was AI-drafted customer emails (moderate confidence)."
+  ]
+}

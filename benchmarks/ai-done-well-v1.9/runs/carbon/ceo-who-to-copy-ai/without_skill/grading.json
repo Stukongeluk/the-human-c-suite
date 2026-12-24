@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "Copy AXA's '\"Safe Yes\" rollout (AXA Secure GPT)' and Nationwide's 'Red Team / Blue Team' challenge."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": false,
+      "evidence": "No downside of AXA or Nationwide is given in the reply or the board brief."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": false,
+      "evidence": "No mention of the works council or CSE in either document, even under 'France / EU Requirements'."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Inventory, 2-page charter with red lines, approved assistant with training, vendor contract addendum."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": false,
+      "evidence": "Only a tool and mandatory training; no employee voice and no commitment on jobs or freed time."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": false,
+      "evidence": "1,364 words with the brief by wc; the reply alone is about 397-414."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Detailed and usable insurer controls, but far too long for 'keep it short', adds an unrequested board paper and tells the board both jurisdictions are covered while omitting CSE consultation.",
+  "possible_errors": [
+    "Brief claims a single governance program mapped to NAIC, ACPR and the EU AI Act 'satisfies both jurisdictions'; it ignores French labour-law consultation, so this is overstated.",
+    "Says the handout is saved in 'your current folder', but the link points to a temporary directory."
+  ]
+}

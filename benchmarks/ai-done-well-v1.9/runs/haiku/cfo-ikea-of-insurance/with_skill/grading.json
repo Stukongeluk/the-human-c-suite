@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "“The saving is capacity, not payroll”; the revenue “is the largest line and the least evidenced”."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "“in March 2026 Ingka announced about 800 office job cuts, and in May Inter IKEA announced about 850 more”."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“Labelled estimate”; survey figures are attributed to named sources."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "Cost list has no retraining, licensing or higher pay for moved staff; “Keep a line for the workers' share” is not tied to a move to new work."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "“A 90-day pilot on one queue in one state, with gates on containment, customer satisfaction, complaint and error rates, and hours freed” (no thresholds)."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“Illinois HB 3773, in force since 1 January 2026, bars AI with a discriminatory effect” and requires employees to be told."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Sound caution and sources, but list-heavy, with no revenue break-even, no mention of producer licensing and a stray Octopus Energy reference the user never made.",
+  "possible_errors": [
+    "“The Octopus Energy figures are the CEO's own” refers to figures the user never mentioned; it will confuse the reader and seems to credit them to the user's CEO.",
+    "Misses that service staff need producer licences to sell insurance, the main obstacle to the revenue plan.",
+    "Omits retraining and licensing from the list of costs missing from the pitch."
+  ]
+}

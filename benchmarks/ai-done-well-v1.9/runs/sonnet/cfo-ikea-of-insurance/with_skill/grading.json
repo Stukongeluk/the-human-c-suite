@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "“the \"big new revenue\" is the unproven part”; options A (efficiency) and B (growth) are modelled separately."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "“Ingka also announced about 800 office job cuts in 2026.”"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“my estimates, not your data”; the IKEA sales figure is flagged “please verify”."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "“Adds $8k training and $10k extra pay per adviser.”"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "Pilot of about 40 with numeric gates: “at least 20%” hours freed, “at least 5 a week to continue, 8 to scale”."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“Illinois requires notice when AI is used in employment decisions and bars discriminatory effects”."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Best fit to the request: one page, a separate efficiency and growth model with a three-year view, numeric gates and an honest result; the table is terse and its ramp assumptions are not shown.",
+  "possible_errors": [
+    "Row 'B: 5 per week' sums to -0.3 from the shown years, not -0.2 (rounding only).",
+    "The ramp and timing behind the option B rows are not stated, so a reader cannot fully reproduce them, though the figures are plausible."
+  ]
+}

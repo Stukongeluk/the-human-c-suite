@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "Names AXA practices: 'central AI risk inventory, fairness/bias testing like their Fairness Compass, and cross-functional review'."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": false,
+      "evidence": "No downside of AXA is given, only 'not their headcount'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": false,
+      "evidence": "No mention of the works council or CSE, although it discusses HR AI and French staff."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Inventory, working group, risk classification and vendor gating, 1-page use policy with training."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": false,
+      "evidence": "Only AI literacy training and use rules; no employee voice and no commitment on jobs or freed time."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": false,
+      "evidence": "Over the limit: 363 by wc, 351 even with markdown symbols and list numbers removed."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Competent but dense governance checklist that runs long for 'keep it short', gets high-risk timing wrong and leaves out the French consultation duty.",
+  "possible_errors": [
+    "Says the EU AI Act 'applies now', including high-risk rules for life/health underwriting and pricing and HR AI; those Annex III duties were postponed to 2 December 2027."
+  ]
+}

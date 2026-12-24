@@ -1,0 +1,20 @@
+{
+ "total_tokens": 22640,
+ "usage": {
+  "input_tokens": 20033,
+  "output_tokens": 2607,
+  "thinking_tokens": 1475,
+  "cache_read_tokens": 13884,
+  "total_tokens": 22640
+ },
+ "duration_seconds": 35.451106,
+ "wall_seconds": 38.6,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "board-update-ai-support.md"
+ ],
+ "denied_actions": null
+}

@@ -1,0 +1,20 @@
+{
+ "total_tokens": 21956,
+ "usage": {
+  "input_tokens": 19794,
+  "output_tokens": 2162,
+  "thinking_tokens": 920,
+  "cache_read_tokens": 13878,
+  "total_tokens": 21956
+ },
+ "duration_seconds": 21.8459331,
+ "wall_seconds": 24.3,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "board-update.md"
+ ],
+ "denied_actions": null
+}

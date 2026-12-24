@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": false,
+      "evidence": "Attrition and renewal/cross-sell margin are separate lines and it rejects “big new revenue” in Year 1, but it books $2,250k of Year-2 margin without saying the revenue is the unproven part."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "“Ingka still announced ~800 office cuts in March 2026 and Inter IKEA ~850 more in May 2026”."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“all figures estimates” on the tables, with a key assumptions list; outside figures are attributed."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Lines for “Paid retraining, TX/IL licensing & dip” and a “+$6k/yr loaded pay step-up once licensed”."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot of 40; scale “**only if** the Q2 gate proves 15%–20% task hours freed without hurting CSAT, QA errors, or workload”."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“**Illinois HB 3773** (effective Jan 2026) bans discriminatory-effect AI in promotion, discipline, or dismissal and requires employee notice”."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "The most detailed cash model, and its main table adds up, but it badly breaks the one-page request (about 1,800 words over a reply and a second document), is hard to read and is falsely precise.",
+  "possible_errors": [
+    "Capacity does not fit: 15%-20% of hours frees 45-60 FTE, yet the plan moves 75 people to adviser work and also holds 10 vacancies; it does not say the advisers are part-time.",
+    "Option 3's Year 2 of $0 is not explained by the lines shown: 60 exits save about $3,900k, less about $1,000k AI/controls and $1,700k rehiring, leaves about +$1,200k. This tilts the comparison towards its own recommendation.",
+    "Calls itself one page although it is not, and links to a local file path on someone's computer.",
+    "Workers' share cell in the options table reads '$190 Y1 / $450 Y2' without the k used elsewhere."
+  ]
+}

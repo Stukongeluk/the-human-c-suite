@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "'Copy AXA's way of involving staff in AI, not AXA as a whole': a joint committee that reviews AI projects and trains employee representatives."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "'the agreement has no job guarantee and runs only to 31 December 2026'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "'inform and consult the works council (CSE) before any pilot that counts as an important new technology project'."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "List every AI tool, consult the CSE, hold listening sessions, set one rule, write down where freed hours go."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "Open listening sessions and writing down 'where freed hours will go and what you're promising about jobs'."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 258-264 words by script."
+    }
+  ],
+  "overall_quality": 9,
+  "note": "Best balance: a direct answer with sources and limits, ordered first steps, both jurisdictions, an insurance-regulation check and a useful closing question.",
+  "possible_errors": []
+}

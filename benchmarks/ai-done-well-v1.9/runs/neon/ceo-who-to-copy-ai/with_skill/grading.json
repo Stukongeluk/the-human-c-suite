@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "MetLife Europe 'bars economic dismissal justified by AI alone'; AXA's 'joint committee to review AI projects and train employee representatives'."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "AXA agreement 'runs to 31 December 2026 with no job guarantee'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "'Consult your French works council (CSE) before any pilot.'"
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Consult the CSE, hold Ohio listening sessions, set one global floor, start with a voluntary pilot."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "'Gather Ohio staff input via open listening sessions' and 'decide upfront where freed hours go'."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 247-253 words by script."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Concise, specific and legally alert on staff involvement, but has no AI inventory and nothing on insurance rules for claims or underwriting; the last line is generic.",
+  "possible_errors": [
+    "Minor: says French courts suspended rollouts when consultation 'was skipped'; in the February 2025 Nanterre case consultation had been opened but not completed."
+  ]
+}

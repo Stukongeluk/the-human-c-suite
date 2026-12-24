@@ -1,0 +1,20 @@
+{
+ "total_tokens": 36946,
+ "usage": {
+  "input_tokens": 32413,
+  "output_tokens": 4533,
+  "thinking_tokens": 1931,
+  "cache_read_tokens": 91165,
+  "total_tokens": 36946
+ },
+ "duration_seconds": 83.260964,
+ "wall_seconds": 86.0,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": null,
+ "documents": [
+  "responsible-ai-board-brief.md"
+ ],
+ "denied_actions": null
+}

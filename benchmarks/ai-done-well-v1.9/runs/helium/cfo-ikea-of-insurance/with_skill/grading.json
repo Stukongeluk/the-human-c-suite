@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Freed hours are “$0 in cash” until converted; “What's missing is evidence that freed service hours convert into *profitable, compliant* insurance revenue.”"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "“in March 2026 Ingka announced ~800 office cuts and in May 2026 Inter IKEA announced ~850 more (Reuters)”."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "“all dollar figures are labelled estimates — no payroll or CRM data yet”."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "“Budget a separate line for paid learning/licensing and fair pay”; retraining is in the Year 1 cost (thin: not itemised)."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot, $150k–$300k; scale if “≥15–20% time freed”, customer satisfaction at or above baseline, “zero compliance defects”."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "“**Illinois HB 3773** (effective 1 Jan 2026) bars AI with discriminatory *effect* and requires employee notice”."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Accurate arithmetic and a clear gated recommendation, but the memo repeats the reply, runs well over one page in total and pads with generic warnings.",
+  "possible_errors": [
+    "A 25% contribution margin on new insurance revenue looks high if revenue means premium, so the $4.1M-$8.0M break-even is probably too low; it does not say whether revenue means premium or commission.",
+    "States that payroll stays at $19.5M with no layoffs and never uses natural attrition as a saving route.",
+    "A 90-day pilot gated on licensed conversion is tight, since it does not allow for time to get people licensed.",
+    "Links to a local file path on someone's computer."
+  ]
+}

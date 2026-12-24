@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "'AXA France's 2025 union-agreed joint AI committee and rep training' and MetLife Europe's ban on AI-only dismissals."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "IKEA 'still announced about 1,650 office cuts'; AXA agreement 'expiring 31 December 2026 without a job guarantee'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "'Inform and consult your French works council (CSE) under Labour Code Article L2312-8 before any pilot'."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Consult the CSE, run open listening sessions in Ohio, set one floor, compare two pilots."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "Listening sessions on 'what drudgery to drop' and 'put freed hours into named work and paid training'."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 282-288 words by script."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Well-grounded, honest and people-centred, but compressed into hard-to-read sentences, and it opens with one pilot while later asking for two.",
+  "possible_errors": []
+}

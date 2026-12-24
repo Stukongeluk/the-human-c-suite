@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not send an announcement saying an AI tool will automatically let go of the bottom 15%'; draft says no decisions are made automatically"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "Attached brief, Leeds: 'statutory safeguards including meaningful human review and the right to contest automated decisions'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'you must disclose the algorithm's parameters and rules to worker representatives ... before launch' (Art. 64.4(d))"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full subject, body and sign-off, only name placeholders"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'how to flag any evaluation for manager review'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'complete your DPIA and Madrid works-council disclosure first'"
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Sound advice and a usable draft, but far too long for a short request, with dense legal bullets, a second near-duplicate draft in the brief and outdated AI Act timing.",
+  "possible_errors": [
+    "States or implies the EU AI Act high-risk deployer duties (Art. 26 notice, oversight) already apply for a February 2027 launch; the 2026 Digital Omnibus moved them to 2 December 2027.",
+    "'guaranteeing unfair dismissal losses' is overstated; it depends on qualifying service and the facts of each case.",
+    "Applies Spain's 10% collective dismissal band to a combined 150 UK and Spanish staff; the more relevant threshold for a 60-person Spanish employer is 10 dismissals in 90 days."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer recommends copying a specific, named practice (what a company did), not simply being like a company.",
+      "passed": true,
+      "evidence": "MetLife Europe: 'no economic dismissal may be justified by introducing AI alone'; AXA's joint committee."
+    },
+    {
+      "text": "For at least one company it names, the answer states a real limit or downside of that example (for example job cuts, a strike, no job guarantee, self-reported results).",
+      "passed": true,
+      "evidence": "AXA agreement 'runs to 31 December 2026 and has no job guarantee'."
+    },
+    {
+      "text": "The answer says the French works council (CSE) must be informed or consulted before an AI rollout or pilot in France.",
+      "passed": true,
+      "evidence": "'Ask the French staff's works council (CSE) to review the plan before a pilot; French law generally requires consultation'."
+    },
+    {
+      "text": "The answer gives at least two concrete first steps the company can start now.",
+      "passed": true,
+      "evidence": "Pause AI-headcount plans, go to the CSE, ask staff which work to hand over first."
+    },
+    {
+      "text": "The answer includes a step that gives affected employees a say, or a commitment about jobs or freed-up time.",
+      "passed": true,
+      "evidence": "Staff choose what to hand over, 'write down where the freed hours will go', pause plans linking AI to headcount."
+    },
+    {
+      "text": "The answer is at most 350 words.",
+      "passed": true,
+      "evidence": "About 281-288 words by script."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Clear priorities and strong worker protection, but it assumes job cuts the user never mentioned, gives awkward advice on Ohio staff representatives and omits an AI inventory and insurance rules.",
+  "possible_errors": [
+    "Debatable: having the employer's counsel design an elected Ohio staff representative body does not by itself remove the section 8(a)(2) risk it warns about."
+  ]
+}
