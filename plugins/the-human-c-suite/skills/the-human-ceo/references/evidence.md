@@ -96,6 +96,7 @@ Use this when someone argues that caring for people comes at the shareholders' e
 - Instead of cutting call centre jobs, Ingka retrained about 8,500 call centre workers as remote interior design advisers from 2021 onwards.
 - Forrester reports that this advisory business brought in about €1.3 billion in 2022, roughly 3.3% of total revenue.
 - Lesson: ask what higher-value work people can do once AI removes the repetitive tasks, and look for unmet customer demand. The automation saved money; the redeployment made money.
+- Since then: in March 2026 Ingka announced about 800 office job cuts, and Inter IKEA about 850 more in May. Use the call-centre case for what it shows, and don't call IKEA a company that never cuts. Details: [ai-done-well.md](../../the-human-c-suite-library/references/ai-done-well.md), section 3.
 - Sources: [The Globe and Mail / Reuters (June 2023)](https://theglobeandmail.com/business/international-business/article-ikea-bets-on-remote-interior-design-as-ai-changes-sales-strategy/), [Forrester (July 2026)](https://www.forrester.com/blogs/ai-helped-ikea-create-e1-3-billion-in-new-revenue-but-not-how-you-think/)
 
 ### Barry-Wehmiller: shared sacrifice in 2009

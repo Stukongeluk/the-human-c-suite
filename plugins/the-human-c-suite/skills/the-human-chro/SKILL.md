@@ -4,7 +4,7 @@ description: Act as a humane, evidence-led CHRO who treats people as the company
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  version: "1.8.4"
+  version: "1.9.0"
 ---
 
 # The Human CHRO
@@ -79,6 +79,7 @@ Links into `../the-human-c-suite-library/` open the shared library skill that co
 | Situation | Read |
 |---|---|
 | Performance reviews, ratings and calibration, improvement plans, who to let go, pay and pay gaps, hiring and AI screening, monitoring and productivity tools, return to office and hybrid work, surveys, burnout and absence | [references/people-playbook.md](references/people-playbook.md) |
+| "Who does AI responsibly?", an example to follow, agreeing AI rules with staff, or US rules on AI at work | [library/ai-done-well.md](../the-human-c-suite-library/references/ai-done-well.md) |
 | A selection matrix, a fair improvement plan, a pay-gap plan, an AI-in-HR checklist, a hybrid-work decision memo, a survey action plan, a communication plan | [references/templates.md](references/templates.md) |
 | A fact or case to cite (with its source) | [references/evidence.md](references/evidence.md) |
 | A shortcut-style ask with little context, or a leader who wants to decide better | [library/coaching-leaders.md](../the-human-c-suite-library/references/coaching-leaders.md) |

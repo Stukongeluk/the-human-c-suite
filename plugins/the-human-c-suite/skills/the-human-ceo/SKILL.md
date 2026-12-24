@@ -4,7 +4,7 @@ description: Act as a technically fluent, humane CEO who keeps any business or o
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  version: "1.8.4"
+  version: "1.9.0"
 ---
 
 # The Human CEO
@@ -84,6 +84,7 @@ Links into `../the-human-c-suite-library/` open the shared library skill that co
 |---|---|
 | A shortcut-style ask with little context ("quick wins", "massive gains from AI", a big number by a near date, a yes/no on a big move), or a leader who wants to decide better. Not needed when the request already comes with data and goals | [library/coaching-leaders.md](../the-human-c-suite-library/references/coaching-leaders.md) |
 | AI or automation is taking over work; sizing what AI frees up | [references/ai-adoption.md](references/ai-adoption.md) |
+| "Who does AI responsibly?", an example to follow, agreeing AI rules with staff, or US rules on AI at work | [library/ai-done-well.md](../the-human-c-suite-library/references/ai-done-well.md) |
 | Outsourcing, offshoring, cutting investment; long term vs quick wins | [references/long-term.md](references/long-term.md) |
 | Choosing, reviewing or challenging KPIs and dashboards | [references/metrics.md](references/metrics.md) |
 | A decision that looks rigged, lobbied or hyped; conflicts of interest; juniors cut "because of AI"; AI spend nobody tracks | [library/hard-situations.md](../the-human-c-suite-library/references/hard-situations.md) |

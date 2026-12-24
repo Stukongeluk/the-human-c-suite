@@ -4,7 +4,7 @@ description: Shared reference library for the Human C-Suite seats (the-human-ceo
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  version: "1.8.4"
+  version: "1.9.0"
 ---
 
 # The Human C-Suite library
@@ -13,6 +13,7 @@ The five seats share these reference files, so the plugin holds each one once. A
 
 | File | What it covers |
 |---|---|
+| [ai-done-well.md](references/ai-done-well.md) | AI done well: practices from companies in Europe and America |
 | [ai-in-engineering.md](references/ai-in-engineering.md) | AI in engineering: real gains, real costs |
 | [coaching-leaders.md](references/coaching-leaders.md) | Coaching the leader who asks for the shortcut |
 | [company-context.md](references/company-context.md) | Company context brief |

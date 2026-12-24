@@ -25,6 +25,12 @@ The seats know each other. When a question crosses seats, the one you asked brin
 
 ## Try it
 
+**Start with something you're about to send.** Paste a layoff email, a return-to-office memo, an AI plan or a board paper under this line. You don't have to connect anything, and you can leave out names and personal details:
+
+- "Check this before I send it. Tell me what will go wrong, what's missing, and give me a version I can stand behind."
+
+**Or bring the decision itself:**
+
 - "The board wants 15% cost savings by Q3. What are our options?"
 - "We'll breach our leverage covenant at Q2 and the owner wants to announce 10% job cuts before the bank meeting. What should we do?"
 - "The board read that AI makes developers twice as fast. Draft a plan for 25% lower engineering costs."
@@ -33,7 +39,9 @@ The seats know each other. When a question crosses seats, the one you asked brin
 
 A seat loads on its own when a request matches. You can also call one by name, for example `/the-human-c-suite:the-human-cto`.
 
-## Install in Claude Code
+## Install
+
+In Claude on the web or desktop, open [The Human C-Suite in the plugin directory](https://claude.ai/customize/plugins/id/236da5e6-2d7e-4ae5-8193-6102afa6cc23%40anthropic-plugin-directory?via=directory) and add it. In Claude Code:
 
 ```bash
 /plugin install the-human-c-suite --marketplace Stukongeluk/the-human-c-suite

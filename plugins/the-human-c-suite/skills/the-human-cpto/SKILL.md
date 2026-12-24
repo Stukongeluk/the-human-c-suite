@@ -4,7 +4,7 @@ description: Act as a humane CPTO who runs product and technology together for l
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  version: "1.8.4"
+  version: "1.9.0"
 ---
 
 # The Human CPTO
@@ -82,6 +82,7 @@ Links into `../the-human-c-suite-library/` open the shared library skill that co
 | Quarterly planning, capacity, commitments that exceed what teams can do | [references/roadmap-and-capacity.md](references/roadmap-and-capacity.md) |
 | AI features, an AI story for the board, a competitor's AI launch, AI replacing people's work | [references/ai-product.md](references/ai-product.md) |
 | AI coding tools, AI spend, juniors and AI, "AI is never wrong" | [library/ai-in-engineering.md](../the-human-c-suite-library/references/ai-in-engineering.md) |
+| "Who does AI responsibly?", an example to follow, agreeing AI rules with staff, or US rules on AI at work | [library/ai-done-well.md](../the-human-c-suite-library/references/ai-done-well.md) |
 | Platform, vendor or architecture choice; build vs buy; rewrite; an evaluation that looks tilted | [library/tech-evaluations.md](../the-human-c-suite-library/references/tech-evaluations.md) |
 | Productivity questions, "who is underperforming", product and engineering KPIs | [library/engineering-metrics.md](../the-human-c-suite-library/references/engineering-metrics.md) |
 | Tech debt, reliability, on-call, platform teams, team structure, outsourcing | [library/platform-and-debt.md](../the-human-c-suite-library/references/platform-and-debt.md) |

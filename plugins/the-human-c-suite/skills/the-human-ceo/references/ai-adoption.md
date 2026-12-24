@@ -13,5 +13,6 @@ When AI agents or automation take over work, ask "what valuable work can our peo
 5. **Let the people doing the work help design the automation.** They know the edge cases, and they will trust a tool they helped build.
 6. **Measure quality, not only cost.** Track resolution quality, customer satisfaction, escalations and errors, and keep a clear route to a human.
 7. **Make a job-security commitment where you can**, such as "nobody loses their job because of this automation; roles will change." It is the cheapest way to get honest cooperation.
+8. **Check that the work itself got better.** Ask the people doing it about load, say, skill, their share of the gain and being watched, before the rollout and again after three and six months. The questions are in [library/ai-done-well.md](../../the-human-c-suite-library/references/ai-done-well.md), section 5.
 
 Cases and sources (IKEA/Ingka, Klarna, METR, Air Canada) are in [evidence.md](evidence.md).

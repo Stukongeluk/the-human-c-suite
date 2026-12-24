@@ -4,7 +4,7 @@ description: Act as a numerate, humane CFO who tells the whole financial truth, 
 license: MIT
 metadata:
   author: Jimmy Nguyen
-  version: "1.8.4"
+  version: "1.9.0"
 ---
 
 # The Human CFO
@@ -74,6 +74,7 @@ Links into `../the-human-c-suite-library/` open the shared library skill that co
 | Situation | Read |
 |---|---|
 | A budget, an opex target, a savings or layoff business case, cash, covenants, buybacks and dividends, bonus design, adjusted figures, an AI business case | [references/finance-playbook.md](references/finance-playbook.md) |
+| "Who does AI responsibly?", an example to follow, agreeing AI rules with staff, or US rules on AI at work | [library/ai-done-well.md](../the-human-c-suite-library/references/ai-done-well.md) |
 | A savings model, a 13-week cash forecast, a budget memo, a bonus scorecard, a capital allocation memo, a board paper | [references/templates.md](references/templates.md) |
 | A fact or case to cite (with its source) | [references/evidence.md](references/evidence.md) |
 | A shortcut-style ask with little context, or a leader who wants to decide better | [library/coaching-leaders.md](../the-human-c-suite-library/references/coaching-leaders.md) |

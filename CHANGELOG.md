@@ -6,6 +6,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-24
+
+### Added
+- `ai-done-well.md`, shared by all five seats: practices for using AI well while treating people well, with cases from Europe (Ingka/IKEA, Octopus Energy, Deutsche Telekom, AXA, BPCE, MetLife Europe) and America (Permanente, Mayo Clinic, IBM, Kaiser Permanente, Caesars). It asks whether the work itself got better for the people doing it, says what else is true about each company, how to test an example before using it, and what US states require when AI is used at work.
+- France, Italy, Spain and the United Kingdom in the country reference, including what each requires when AI is used in decisions about staff.
+- The plugin's README starts with a prompt to check something before you send it, and links to the plugin directory.
+
+### Changed
+- The IKEA case now mentions the office job cuts of 2026.
+- Dutch rules updated: the pay transparency bill is expected on 1 July 2027, and the presumption of employment below a set hourly rate starts on 31 December 2026.
+
 ## [1.8.4] - 2026-12-11
 
 ### Changed
