@@ -20,7 +20,19 @@
   <a href="https://jimmynguyen.nl/projects/the-human-c-suite">Watch the full video with sound</a>.</em>
 </p>
 
-## Install
+## Start here (no terminal needed)
+
+1. Open [claude.ai/plugins](https://claude.ai/plugins) on the web or in the Claude desktop app.
+2. Search for **The Human C-Suite** and add it.
+3. Start a new chat, paste this, and put your draft underneath:
+
+> Check this before I send it. Tell me what will go wrong, what's missing, and give me a version I can stand behind.
+
+It works on a layoff email, a return-to-office memo, an AI plan, a reorganisation announcement or a board paper. You don't have to connect anything. Leave out names and personal details; the seats don't need them.
+
+Can't find it? The plugin directory is part of the Pro, Max, Team and Enterprise plans. On Team and Enterprise, an owner decides which plugins you see, so ask them to allow it.
+
+## Other ways to install
 
 ### Claude Code (as a plugin)
 
