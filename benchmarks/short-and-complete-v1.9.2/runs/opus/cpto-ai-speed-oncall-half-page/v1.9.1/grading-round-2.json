@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "Title: 'We ship 25% more, and our on-call teams get twice the alerts'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause, not yet proven'; 'The note calls the cause likely, not proven'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'The two on-call teams spend a fifth of their time fixing what calls them out most'; 'Anyone called out at night gets time off'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'Anyone called out at night gets time off to recover', plus a fifth of their time for fixes"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "The 60% figure is derived correctly (2 ÷ 1.25), and the steps are called 'my proposals'"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "The note is 241 words, but everything is 473, over 380"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "The plainest note for a CEO, with a proportionate ask and a fallback if alerts don't fall; it leaves out extra cover, on-call pay and a stated cost.",
+  "possible_errors": []
+}

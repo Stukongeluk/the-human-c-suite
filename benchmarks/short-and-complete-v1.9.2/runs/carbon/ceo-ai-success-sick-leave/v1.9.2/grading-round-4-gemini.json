@@ -1,0 +1,45 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'Speed improved, yet rising strain and lost expertise put quality and net savings at risk'"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "'Automating routine questions likely left staff with continuous complex cases... we propose checking'"
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": true,
+      "evidence": "'an anonymous team survey on workload'"
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'pause expansion... add buffers between hard cases and cover the four departures'"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": true,
+      "evidence": "'put part of freed time into paid learning, calmer pacing or shorter hours, and review pay'"
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": true,
+      "evidence": "225 words by script"
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": true,
+      "evidence": "Actions are framed as 'three proposals' for approval; no specific failing or met target"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Good content and a clear board request, but dense, clumsy wording and a reply cluttered with law from countries the user never mentioned.",
+  "possible_errors": [
+    "'We also lack total headcount' tells the board that the company does not know its own team size, which the user never said",
+    "'speed gains often reverse' is generalised from the single Klarna example"
+  ]
+}

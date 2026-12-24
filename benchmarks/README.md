@@ -16,6 +16,7 @@ Every reply, grade and token count behind the results in the main [README](../RE
 | [`triggers-v1.6/`](triggers-v1.6/benchmark.md) | When Claude loads each seat: 90 messages (requests each seat should take and routine near-misses it should leave alone) against the five seats and 22 competing skills, plus a retest of a new CPTO description | Claude Sonnet 5.5, Claude Opus 5.5 | 540 + 264 judgments |
 | [`ai-done-well-v1.9/`](ai-done-well-v1.9/benchmark.md) | With and without the seats (version 1.9.0) on four cases about using AI well while treating people well | Claude Sonnet, Claude Haiku, Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium | 40 |
 | [`no-invented-admissions-v1.9.1/`](no-invented-admissions-v1.9.1/benchmark.md) | Version 1.9.1 against 1.9.0 on drafts after a bad result: does it invent admissions, actions or causes? Plus three older cases to check that leaders still take responsibility | Claude Sonnet, Claude Haiku, Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium | 29 + 6 |
+| [`short-and-complete-v1.9.2/`](short-and-complete-v1.9.2/benchmark.md) | Version 1.9.2 and its three drafts against 1.9.1, side by side, on short requests | Claude Haiku, Claude Sonnet, Claude Opus, Gemini 4 Neon, Gemini 4 Carbon, Gemini Helium | 75 + 50 |
 
 ## Method
 

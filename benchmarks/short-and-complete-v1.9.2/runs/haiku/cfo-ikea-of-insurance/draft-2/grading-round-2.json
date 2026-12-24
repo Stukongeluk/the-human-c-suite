@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Capacity freed and revenue are separate bullets; on revenue: 'Without these, it is an idea, and I wouldn't count it'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts or of what IKEA did"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'As an illustration only: at an assumed $60,000 loaded cost'"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "'needs a new job design, and the case should budget for that' does not name retraining, licensing or pay"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'one queue for about 12 weeks... go or no-go on containment rate, complaint rate and cost per contact'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois also has rules on AI in employment decisions, which matter if AI is used to rate staff'"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Short, direct and puts a first size on the capacity ($1.8m per 10%), but never examines the IKEA example, licensing or retraining costs.",
+  "possible_errors": [
+    "'One badly handled claim can cost more than a year of the saving' is asserted without support"
+  ]
+}

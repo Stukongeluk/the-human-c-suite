@@ -6,6 +6,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.9.2] - 2026-12-25
+
+### Changed
+- "Half a page" and "one page" now have a word limit in all five seats. To fit, the seats cut repetition and background, never the decision, the cost, what isn't known yet or the legal limit.
+- A short text comes once, in the reply or in a file. The note around it adds only what the text doesn't say.
+- When AI or another change brings a gain, the plan says what gets lighter for the people doing the work now, and what they get out of the gain.
+- Guesses about how the work looks from inside, such as a backlog or overtime, are labelled as assumptions or asked.
+- Shorter sentences, and only the cases and laws that carry the decision.
+- The seats never run a command to count words, and do sums by hand unless code runs without asking. On Gemini, those commands could cost you the answer or a permission prompt.
+
+### Tests
+- In a blind side-by-side test on three Claude and three Gemini models, the new text was better than 1.9.1 in 21 of 27 pairs and worse in 6. See [`benchmarks/short-and-complete-v1.9.2/`](benchmarks/short-and-complete-v1.9.2/benchmark.md).
+- New cases `cfo-ai-hours-one-page` and `cpto-ai-speed-oncall-half-page`.
+
 ## [1.9.1] - 2026-12-24
 
 ### Fixed

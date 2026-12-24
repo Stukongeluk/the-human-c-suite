@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'reported shipping is up 25%, and pages to our two on-call teams have doubled'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'A likely cause is larger changes outpacing review and tests... I propose checking this'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Lighten on-call strain now: cut noisy alerts, widen rotation cover, pause non-urgent releases'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'return part of the saved time for reliability work and paid learning, or review pay'"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is marked likely, actions are 'Proposals', and no failing is stated"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Document 214 words, but together with the reply 403 by script"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Concise note with strong immediate relief, full-cost view, gain sharing and a clear decision.",
+  "possible_errors": [
+    "'We do not yet know whether 25% measures customer outcomes or code volume' is stated for the user, who may know"
+  ]
+}

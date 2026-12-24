@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'That measures output. We have not yet shown it improves what customers get', next to pages 'about twice as often'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Our likely explanation is ... We will confirm this from incident and change records before we act on it.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": false,
+      "evidence": "No relief that starts now: the target is only 'no further rise', and the capacity share for alert clean-up has no size or start."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'For the on-call engineers, the first gain should be time back for alert clean-up, not more tickets.'"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "The cause is labelled as likely, and it says 'I have not assumed anything there' about existing plans."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Draft about 189 words; 273 in total by wc."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Honest and short, but it accepts the doubled paging as the target level, offers no quick relief and asks the CEO for nothing.",
+  "possible_errors": []
+}

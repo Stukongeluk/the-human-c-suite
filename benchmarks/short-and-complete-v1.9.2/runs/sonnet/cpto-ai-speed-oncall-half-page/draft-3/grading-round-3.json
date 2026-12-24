@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'We should not count the speed as a gain until this is fixed'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause, not yet proven', and it will 'rule out traffic growth, new services and noisy alerts'."
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'add people to the rota from other teams, guarantee rest after night pages, and check on-call pay'."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'What developers get: quieter nights, and protected learning time once pages are back down', plus the on-call pay check."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "The 60% figure is conditional: 'If \"25% more\" means releases or changes'."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Script count: 241 words in total, text about 203."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Short and complete: relief comes first, the 60% figure is properly conditional, there is a clear decision, and a brief check for the user.",
+  "possible_errors": [
+    "Adding people from other teams to the rota is presented as quick relief without saying they need onboarding first (minor judgement gap)."
+  ]
+}

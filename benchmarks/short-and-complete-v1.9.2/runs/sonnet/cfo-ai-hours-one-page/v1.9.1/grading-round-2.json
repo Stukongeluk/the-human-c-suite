@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for each use; 'No payroll saving. Freed time is capacity, not cash.'"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Training and moves into new roles (paid work time)' 250 hours, plus less overtime"
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'consult the works council (CSE) on the tool and on this plan'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'we have yet to verify it'; 'measure the hours actually freed against the old process'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "Working hours are stated as an assumption; 'The hours per line are my assumption'"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "515 words in total; proposal 361"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Clean, honest 90-day trial with clear decisions and a job promise, but no money figure, little said on why not to cut jobs, and time back is folded into a mixed line.",
+  "possible_errors": [
+    "Minor: presumes a backlog and overtime, though the split is flagged as an assumption"
+  ]
+}

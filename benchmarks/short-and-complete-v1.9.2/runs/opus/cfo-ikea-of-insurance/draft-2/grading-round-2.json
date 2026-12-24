@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Freed time and 'Cash saved with no layoffs: $0 at first' are separate from the new premium needed; '\"Big new revenue\" has no number'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts in March 2026'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'my estimates, to replace with yours'; IKEA revenue attributed to Forrester"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Training and licences, 60 people $0.3m' and 'Higher pay for the new work $0.4m'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'Go on if advisers reach four policies a week, and complaints, repeat calls, sick leave and resignations don't rise. Otherwise stop'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois requires notice to staff when AI is used in decisions such as promotion or discipline, and bans discriminatory effects'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Turns the question into one memorable break-even ($18m premium, four policies a week) with a numeric stop rule and fair staff terms; gives no links and doesn't size the option of not replacing leavers.",
+  "possible_errors": [
+    "No links for the IKEA figures (figures themselves are right)"
+  ]
+}

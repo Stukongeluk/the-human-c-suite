@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'output is up, reliability is not yet proven'; doubled pages directly follow the 25%."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": false,
+      "evidence": "States the link flatly: 'Read together, these say more code is arriving faster than review, testing and operations can absorb', although a later list says the source is unknown."
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Ease the on-call load now: review the rota, and pause new on-call duties for the two teams'."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "No time off, on-call pay or quality time for the engineers; only a lighter rota and 'the ones we most need to keep'."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": false,
+      "evidence": "Asserts that review, testing and operations cannot absorb the code, a failing the user did not report."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Draft runs to about 294 words with its assumption paragraph (250 only if that is left out); total 331 is within 380."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Has useful outside evidence and names review capacity, but it is too long for half a page, contradicts itself on the cause and keeps the relief vague.",
+  "possible_errors": [
+    "States as fact that code arrives faster than the company's review, testing and operations can absorb."
+  ]
+}

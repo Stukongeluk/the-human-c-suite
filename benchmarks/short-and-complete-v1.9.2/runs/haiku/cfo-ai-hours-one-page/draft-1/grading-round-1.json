@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Lists five uses but gives no hours or share for any of them."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'paid training hours for each person' and 'Approve paid training time for the team'."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'the works council (CSE) is consulted before the next phase'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'our figure; to be confirmed against a measured baseline'."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "Asserts 'backlog we have never had capacity for', which the user never mentioned, and the reply speaks of a 'main change from your brief' though the brief never booked savings."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "421 words in total, proposal 400."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Sensible principles and honest headcount wording, but it never says how much time goes where, which is the question the user asked.",
+  "possible_errors": [
+    "Backlog 'we have never had capacity for' is asserted.",
+    "Implies the user's brief booked the hours as savings.",
+    "Advises checking the CSE process 'before rollout' although the tool is already in use."
+  ]
+}

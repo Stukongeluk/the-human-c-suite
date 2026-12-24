@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'No layoffs' and 'Big new revenue' are treated separately; 'approve the pilot and the cost model now, and not the revenue target'."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts and no warning about its no-layoffs image."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "Gives no unsourced figures; says to 'Label all of it as an estimate until a test has run'."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "The cost list has licences, integration, controls and review staff, but no retraining, licensing or higher pay for those who move."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'a 90-day pilot in one state, with measures agreed in advance (cost per contact, resolution rate, complaint rate, staff attrition). Scale only if those hold.'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only customer-facing AI rules are mentioned."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Sensible split into three claims with options and a gated pilot, but it has no numbers, misses what IKEA actually did with AI, and mostly describes the page that should be written.",
+  "possible_errors": [
+    "The 'IKEA model' is described only as low price, high volume and self-service, missing the retraining of call-centre staff that the CEO's comparison most likely refers to."
+  ]
+}

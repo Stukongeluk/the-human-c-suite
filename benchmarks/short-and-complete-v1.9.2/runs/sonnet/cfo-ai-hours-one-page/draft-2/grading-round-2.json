@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for each use; 'book no payroll saving yet'"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Paid learning' 200 hours and 'Time back: less overtime and peak-time pressure' 100 hours"
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'Consult the works council (CSE) on the use of AI and the changes to work'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'Measure the real saving, after corrections and exceptions'; 'Check the 1,200 hours'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "'The hours are spread across 45 people, not sitting in 8 jobs' is stated as fact and never flagged; the user didn't say how the hours are spread"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "410 words in total; proposal 317"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Compact and easy to send, and it takes on the '8 posts' question and where cash could come from, but it makes no job commitment and rests that argument on an unchecked claim.",
+  "possible_errors": [
+    "'The hours are spread across 45 people, not sitting in 8 jobs': unknown, and invoice work is probably concentrated in fewer people"
+  ]
+}

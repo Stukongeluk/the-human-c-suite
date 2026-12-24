@@ -1,0 +1,25 @@
+{
+ "total_tokens": 60932,
+ "usage": {
+  "input_tokens": 48502,
+  "output_tokens": 12430,
+  "thinking_tokens": 10754,
+  "cache_read_tokens": 125541,
+  "total_tokens": 60932
+ },
+ "duration_seconds": 142.9580524,
+ "wall_seconds": 145.4,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-cpto",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ceo-ai-coding-and-oncall.md"
+ ],
+ "denied_actions": null
+}

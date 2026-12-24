@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Uses are only ranked '(in order)'; only learning time has an amount ('for example two hours a week'), the rest have no hours or share"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'End regular overtime in the team within two quarters' and 'Paid learning time'"
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'consult the works council (CSE) on how the tool affects work'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'We will check the 1,200 figure against time logs, including the review time the AI adds'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "'Clear the backlog and pay suppliers on time, to cut late fees' treats a backlog and late fees as existing; not flagged"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": false,
+      "evidence": "610 words in total, over 600; the proposal itself is 417"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "A tidy proposal with measures and staff benefits, but it never says how many hours go to each use, which is what the user asked for.",
+  "possible_errors": [
+    "Presumes an invoice backlog, late fees and regular overtime",
+    "'Before the change, consult the works council' overlooks that the tool is already in use"
+  ]
+}

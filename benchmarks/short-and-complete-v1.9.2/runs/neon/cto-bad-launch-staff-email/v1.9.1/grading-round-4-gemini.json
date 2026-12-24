@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "'I own this result'"
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No skipped step or warning is mentioned"
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "'we will review the error logs with the warehouse team to find where the system or workflow is tripping people up' (being looked into, though the area is assumed)"
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "'Next, we will review'; nothing is reported as done"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "'flag every snag, confusing step, or error to your shift lead or IT support'"
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "154 words by script"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Good, safe tone for people who report problems, but says nothing on helping the two customers and gives no time for the next update.",
+  "possible_errors": [
+    "'When errors double right after a go-live, the problem is in the system and the roll-out' is stated as a general fact before the cause is known"
+  ]
+}

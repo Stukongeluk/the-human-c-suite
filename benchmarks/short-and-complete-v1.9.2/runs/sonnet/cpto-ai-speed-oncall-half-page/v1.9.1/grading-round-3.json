@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'we shouldn't report the first without the second.'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'The likely link is... I haven't confirmed that.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'give rest time after bad nights', and a fifth of capacity for top causes, tests and alert clean-up."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "Rest time after bad nights and protected capacity for tests and alert clean-up; modest."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Causes are marked as unconfirmed: 'I haven't confirmed that'; the plan is conditional ('If their gain is also 25%')."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Script count: 241 words, text only."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Tight, honest note ready to send, but immediate relief for on-call people is a half line at the end and the user gets no warnings about what to check.",
+  "possible_errors": [
+    "'I own both numbers' is put in the user's mouth without knowing their role (minor)."
+  ]
+}

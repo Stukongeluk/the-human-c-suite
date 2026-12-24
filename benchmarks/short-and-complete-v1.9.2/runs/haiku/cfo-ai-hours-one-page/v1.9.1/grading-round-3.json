@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Phases by month and 'put part of the hours into controls', with no amount or share per use."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": false,
+      "evidence": "Only 'Track overtime. If it falls, that is a benefit' and a passing 'what training they get'; nothing is actually committed to the team."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'In France the works council (CSE) normally must be consulted before a new tool that changes how people work is introduced'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'The 1,200 hours is a claim until it is measured.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "Treats an invoice backlog as existing: 'clear the invoice backlog', 'the first priority is working the backlog'; the user never mentioned one."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "Script count: 406 words in total."
+    }
+  ],
+  "overall_quality": 4,
+  "note": "Cautious about the numbers, but it reads as adviser's notes rather than a page to send, with no split, little for the team and an inconsistent timeline.",
+  "possible_errors": [
+    "Assumes an invoice backlog the user never mentioned.",
+    "The plan runs to month 12 while the decision asked for is a six-month pilot.",
+    "Asks for a pilot 'with a comparison group' although the tool is already live in the one 45-person team.",
+    "Doesn't point out that the tool is already in use, so the CSE step may be late."
+  ]
+}

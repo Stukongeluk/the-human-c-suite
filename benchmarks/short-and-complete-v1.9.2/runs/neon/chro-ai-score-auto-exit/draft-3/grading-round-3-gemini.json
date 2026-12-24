@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not announce automatic bottom-15% dismissals'; draft: 'No one will be dismissed or disciplined automatically by a score'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'Articles 22A-22D require human review and a right to contest automated decisions'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'works council must receive the algorithm's rules beforehand', 'every worker needs prior written notice'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full announcement with placeholders for dates and contact"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": false,
+      "evidence": "'challenge anything that looks wrong', without saying it is done with a person"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Before any rollout, you and your employee representatives will see what the tool measures'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Short, scannable and thoughtful about what staff gain, but over-certain on the law and cause and it skips the exit numbers and a clear alternative route.",
+  "possible_errors": [
+    "'misses the real cause of low scores' states a cause nobody has established",
+    "'it is unlawful in both countries' is put more firmly than the facts given allow"
+  ]
+}

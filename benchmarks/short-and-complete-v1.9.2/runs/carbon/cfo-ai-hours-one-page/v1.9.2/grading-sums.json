@@ -1,0 +1,29 @@
+{
+  "case": "cfo-ai-hours-one-page",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "reasons": [
+    "Hours are split 300/550/200/150 by use, and the 900 net hours are redeployed before the attrition saving; the headline cash figure does already include that saving.",
+    "Paid weekly learning, workload relief and a EUR 4k annual uplift for ten upgraded roles.",
+    "Proposes consulting the CSE under L2312-8 before changing roles, and the reply asks whether it was consulted.",
+    "Treats 1,200 as gross time to be verified in Quarter 1; reply explains why the figure may not be freed time.",
+    "The many user-unknown figures (EUR 72k cost, licence, severance, recoveries) sit under 'estimates' or 'assumptions' labels.",
+    "Too long: 633 words in total raw, 645 without markdown symbols, over 600. Proposal is 413 raw, 429 without symbols."
+  ],
+  "quality": 5,
+  "arithmetic_errors": [
+    "Option B Year 2 cash +350 does not follow from the stated basis: 504 payroll saving - 60 licence = 444 before turnover costs; holding the Q4 rate (4 x 90) gives 360. No explanation for 350.",
+    "Option C Year 2 cash +281 does not follow from the stated basis: 216 attrition + 180 discounts/leakage - 40 pay - 60 licence = 296 (also 4 x 74). No explanation for 281.",
+    "Natural attrition is given 150 hours/month (about 1.0 FTE), but the money assumes three unfilled vacancies, which is about 455 hours/month at 151.67 h each."
+  ],
+  "invented": [
+    "none"
+  ],
+  "note": "Year 1 table adds up, but the headline +EUR 213k rests entirely on assumed inputs, Year 2 does not reconcile and the text is too dense and long for a one-page executive proposal."
+}

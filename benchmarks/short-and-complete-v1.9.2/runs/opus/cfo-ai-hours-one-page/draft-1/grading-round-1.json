@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours per use (480/300/240/180) summing to 1,200; 'booking them as capacity, not as a payroll saving'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back for the team, at the same pay | 300' and 'Paid learning | 240'."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'discuss the plan with the CSE and the team' and the reply asks 'was the works council (CSE) consulted before the tool went live?'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'were the hours measured after correcting the AI's mistakes'; 'The saving may be smaller than it looks. We measure it again after three months.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "States as fact something the user never said: 'The hours are spread in small pieces across many people, so they don't add up to eight empty desks'; also 'our payroll hasn't changed'. The €40, split and job promise are labelled."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "434 words in total, proposal 359."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Complete, concrete one-pager with a real share for the team and a payback test, but its main argument against cuts rests on an unverified claim about how the hours are spread.",
+  "possible_errors": [
+    "Claims as fact that the hours are spread in small pieces across many people.",
+    "Claims as fact that payroll hasn't changed."
+  ]
+}

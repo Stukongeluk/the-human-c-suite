@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'Book capacity first; book revenue only after the pilot gate proves it'; 'do not book new revenue'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'in March and May 2026 Ingka and Inter IKEA still announced roughly 1,650 job cuts'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'As a labelled estimate until we see your data, freeing 15%-25%... $1-2 million'; the survey figure names Careerminds"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Full costs include 'retraining' and 'licensing'; 'higher pay for licensed work'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": false,
+      "evidence": "Proposes a 90-day pilot with 30-40 staff, but the 'pilot gate' has no measurable go or stop criterion or threshold"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois House Bill 3773... bars AI with discriminatory effects... and requires employee notice'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "A clear verdict that keeps to one page and treats staff well, but it never says how much new revenue would be needed and leaves the pilot gate vague.",
+  "possible_errors": []
+}

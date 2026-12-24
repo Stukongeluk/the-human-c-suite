@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I recommend against announcing automatic bottom-15% dismissals'; the draft says no 'automatic decisions about anyone's job'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'requires human review and a right to contest significant automated decisions'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'The works council must be informed of algorithm rules (Article 64.4(d))'; each worker gets written notice"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full 221-word draft with purpose, limits, rights, next steps and placeholders"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'challenge any automated score with a manager'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'consult staff and representatives first'; 'Before any trial begins, we will share how the tool works... with employee representatives'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Plain, warm draft with a compact and well-aimed legal explanation, though it changes what the tool does.",
+  "possible_errors": [
+    "The draft says the tool would 'cut down after-call notes', a function the user never mentioned"
+  ]
+}

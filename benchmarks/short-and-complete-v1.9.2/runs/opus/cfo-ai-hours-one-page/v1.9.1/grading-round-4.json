@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for six lines adding up to 1,200, with 'I'm not booking a payroll saving'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back: less overtime, calmer month-ends' 100 hours and 150 hours of paid training."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'discuss the split with the works council (CSE) while it can still change'; the reply asks if it was consulted before rollout."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'Held back until the saving is measured' 250 hours; 'Is 1,200 measured, or the supplier's figure?'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'assumed €40 per hour'; the reply lists the split, rate and job promise as proposals or estimates."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": false,
+      "evidence": "679 words in total by wc, over 600; the proposal itself, about 436, is within 475."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Very well judged: it holds hours back until measured and asks who really has the hours, but it is more to read than the limit allows.",
+  "possible_errors": [
+    "'About nine full-time jobs' is stated without the hours per job behind it (minor)."
+  ]
+}

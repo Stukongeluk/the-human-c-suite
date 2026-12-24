@@ -1,0 +1,45 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'not a clear success' in the reply; the update has a 'Concerns' section on sick leave and leavers"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "'Workload and the pace of change are the likely drivers. We will test this before drawing conclusions'"
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": true,
+      "evidence": "'Ask the team how the tool has changed their day'"
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": false,
+      "evidence": "No change to load, breaks, case mix or targets; 'Any expansion should depend on the people measures' is a condition, not a clear pause"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": true,
+      "evidence": "'what they want in return: time back, shorter shifts or paid training'"
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": true,
+      "evidence": "199 words (script)"
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": true,
+      "evidence": "Actions are 'Proposed'; 'The rollout was our decision' names no specific failing"
+    }
+  ],
+  "overall_quality": 6.5,
+  "note": "Short and human, and it asks the team what they want in return, but it has no immediate relief and leans on analysis.",
+  "possible_errors": [
+    "'the likely drivers' is stronger than the evidence supports",
+    "Suggests absence analysis 'by reason', which is sensitive in one team even when aggregated"
+  ]
+}

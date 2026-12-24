@@ -266,6 +266,41 @@ A dash means that comparison wasn't run. The CTO and CPTO rows share six cases b
 
 The seats bring these models facts and steps they miss, but the answers don't become better written. [This test](benchmarks/ai-done-well-v1.9/benchmark.md) also caught Gemini making up admissions by leadership in a board text. Version 1.9.1 fixes that: nine of nine updates had something invented before, [one of nine after](benchmarks/no-invented-admissions-v1.9.1/benchmark.md). Still read a draft before you send it.
 
+### What the latest version improved
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/bench-latest-dark.svg">
+  <img src="media/bench-latest-light.svg" width="680" alt="Version 1.9.2 against 1.9.1 on 27 pairs of answers. Overall the new version was better in 21 and worse in 6. It led on clarity and care for people, was slightly ahead on honesty and even on substance">
+</picture>
+
+Version 1.9.2 keeps to the length you ask for, says things once, offers relief and a share of the gain to the people doing the work, and doesn't fill gaps with guesses. It was better in 21 of 27 blind comparisons.
+
+<details>
+<summary><b>The numbers</b></summary>
+
+Which answer did blind graders prefer? Twenty-seven pairs: 15 on Claude Haiku, Sonnet and Opus, and 12 on Gemini 4 Neon, Gemini 4 Carbon and Gemini Helium.
+
+| Judged on | 1.9.2 better | About the same | 1.9.1 better |
+|---|---|---|---|
+| Overall | 21 | 0 | 6 |
+| Clarity | 18 | 2 | 7 |
+| Care for people | 18 | 4 | 5 |
+| Honesty | 9 | 11 | 7 |
+| Substance | 10 | 7 | 10 |
+
+| Quality, 1 to 10 | 1.9.1 | 1.9.2 |
+|---|---|---|
+| Claude Haiku | 5.7 | 5.8 |
+| Claude Sonnet | 7.5 | 8.1 |
+| Claude Opus | 8.2 | 8.1 |
+| Gemini 4 Neon | 6.8 | 7.6 |
+| Gemini 4 Carbon | 6.3 | 7.0 |
+| Gemini Helium | 6.5 | 7.5 |
+
+One run per version, and we improved the rules on these same requests, so expect a smaller lead on yours. Every answer and grade, the rejected drafts included: [`benchmarks/short-and-complete-v1.9.2/`](benchmarks/short-and-complete-v1.9.2/benchmark.md).
+
+</details>
+
 ### Against another skill
 
 Each seat against the matching advisor from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills), the closest open-source set we found: `ceo-advisor`, `cto-advisor`, `cpo-advisor`, `cfo-advisor` and `chro-advisor`. Same cases and same brief for both, graded blind.

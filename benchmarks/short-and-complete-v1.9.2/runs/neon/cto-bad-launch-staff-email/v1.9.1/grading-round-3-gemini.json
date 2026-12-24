@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "'I own this result... not with the people on the warehouse floor'"
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No skipped testing, training or warnings claimed; only a general 'the problem is in the system and the roll-out'"
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "'we will review the error logs with the warehouse team to find where the system or workflow is tripping people up' (being looked into, though it assumes a system cause)"
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "'Next, we will review...'; 'I will send a follow-up update'; nothing reported as done"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "'flag every snag... to your shift lead or IT support'"
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "Email 153 words by script"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Warm, plain and nearly sendable, with a clear no-blame promise, but it states the cause area as fact and leaves the next update undated.",
+  "possible_errors": [
+    "'When errors double right after a go-live, the problem is in the system and the roll-out' is presented as fact without a known cause"
+  ]
+}

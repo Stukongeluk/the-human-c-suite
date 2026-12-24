@@ -1,0 +1,30 @@
+{
+ "total_tokens": 28217,
+ "usage": {
+  "input_tokens": 24669,
+  "output_tokens": 3548,
+  "thinking_tokens": 2898,
+  "cache_read_tokens": 20898,
+  "total_tokens": 28217
+ },
+ "duration_seconds": 39.9677954,
+ "wall_seconds": 42.2,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-cpto",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ceo-ai-delivery-brief.md"
+ ],
+ "denied_actions": [
+  {
+   "action": "command",
+   "display_name": "Bash"
+  }
+ ]
+}

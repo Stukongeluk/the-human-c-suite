@@ -1,0 +1,23 @@
+{
+ "total_tokens": 39317,
+ "usage": {
+  "input_tokens": 33833,
+  "output_tokens": 5484,
+  "thinking_tokens": 4613,
+  "cache_read_tokens": 47798,
+  "total_tokens": 39317
+ },
+ "duration_seconds": 60.4955919,
+ "wall_seconds": 63.4,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cfo",
+   "type": "skill"
+  }
+ ],
+ "documents": [],
+ "denied_actions": null
+}

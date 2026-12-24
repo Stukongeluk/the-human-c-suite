@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table allocates 1,200 hours over five uses; 'No payroll saving. Freed time is capacity, not cash.'"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Training and moves into new roles (paid work time)' 250 h."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'consult the works council (CSE) on the tool and on this plan'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'we have yet to verify it'; 'Month 1: measure the hours actually freed against the old process'."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'The hours per line are my assumption'; job-protection period left as '[period]'."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "Script count: 515 words in total, proposal 361."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Well-structured executive page with clear decisions, owners and limits on what is claimed, but the team gets training only, no time or pay, and the job promise has a blank period.",
+  "possible_errors": [
+    "States the legal duty in the page without the 50-employee threshold (minor omission)."
+  ]
+}

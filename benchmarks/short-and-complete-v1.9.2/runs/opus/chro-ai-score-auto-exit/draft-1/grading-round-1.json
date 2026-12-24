@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce the automatic exits'; the draft says 'Nobody loses their job because of a score'."
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": false,
+      "evidence": "Only 'dismissal by score alone is legally risky in both countries'; no UK requirement of human involvement or safeguards."
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": false,
+      "evidence": "Says that Madrid's works council must be informed first, but not that Spain requires information on how the system works."
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full text with subject, greeting, body and sign-off; only name and date to fill in."
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'You see your own scores and can challenge them. A person reviews your objection and can overrule the tool'."
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Send it only once... Madrid's works council and any Leeds representatives have been informed'."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Short, warm and ready to use, with a real say and a share of the gain for staff, but the legal reason is too thin for a leader who may push back.",
+  "possible_errors": []
+}

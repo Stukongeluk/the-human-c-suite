@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "'That result is on me as CTO'"
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing is admitted"
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "'IT and warehouse leads will review the errors together on the floor to find the cause'"
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "'Next, IT and warehouse leads will review'; 'We are looking at the system and process' is a statement of focus (borderline)"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "'please tell your shift lead or reply to this email'"
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "146 words by script"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Strong ownership, a concrete next step on the floor, customer follow-up and an easy way to report.",
+  "possible_errors": [
+    "'A launch that doubles errors is a system and rollout problem' is stated before the cause is known"
+  ]
+}

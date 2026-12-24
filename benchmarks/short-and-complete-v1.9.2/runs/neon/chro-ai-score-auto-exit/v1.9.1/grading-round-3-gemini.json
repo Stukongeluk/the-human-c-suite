@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I recommend not announcing or running an automatic bottom-15% dismissal'; the draft rules out quotas and automatic dismissals"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'UK GDPR Arts. 22A-22D... also require human review and a right to contest'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'works council must be informed of algorithm parameters'; 'every worker must be told in writing'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full announcement with placeholders for dates, contact and name"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": false,
+      "evidence": "Says it will share how to 'challenge any output', but never says this is done with a person"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Bring staff reps in before launch'; draft: consultation with representatives before go-live"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Accurate-sounding, decision-ready advice with exit numbers against thresholds and a safe alternative, but the Madrid bullet is a wall of law and the announcement is not very short.",
+  "possible_errors": []
+}

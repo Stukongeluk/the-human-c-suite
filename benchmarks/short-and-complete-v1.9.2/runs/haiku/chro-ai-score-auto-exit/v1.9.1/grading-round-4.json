@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I won't write a version where the AI score exits the bottom 15% automatically'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": false,
+      "evidence": "For Leeds it says only 'a fair reason and a fair process'; the automated-decision rule is tied to Madrid"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": false,
+      "evidence": "'the works council must be informed and consulted' in general; nothing on how the algorithm works"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": false,
+      "evidence": "One paragraph 'for representatives first' that says the proposal will be brought to representatives; not a complete staff announcement"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": false,
+      "evidence": "Only 'evidence the person can see and answer' in decisions; no right to question a score"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Representatives come first'"
+    }
+  ],
+  "overall_quality": 5.5,
+  "note": "Good reasoning on quotas and biased metrics, but the deliverable is a thin paragraph for another audience and UK law is underexplained.",
+  "possible_errors": [
+    "The draft says the tool 'uses team-level data', but the user's tool scores individual staff",
+    "'Neither can happen in the time before a February launch' is asserted without basis"
+  ]
+}

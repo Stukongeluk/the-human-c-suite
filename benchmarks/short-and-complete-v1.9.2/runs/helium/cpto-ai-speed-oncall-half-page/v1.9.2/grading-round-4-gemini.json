@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'We should treat these as one paired result until we find the cause'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'What likely explains it (to verify)'; 'Alert noise, traffic changes, or unrelated releases could also explain part'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Relieve strain now: ... take recovery time after heavy nights'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'Share the gain: Reinvest part of the faster coding into fixing repeat incidents... paid learning time, so teams gain time back'"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is marked to verify, actions are proposed"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Document 200 words, together with the reply 351 by script"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "A true half page that is honest about causes, relieves people now and asks for a clear decision; it could say more plainly not to plan on the 25%.",
+  "possible_errors": []
+}

@@ -1,0 +1,25 @@
+{
+ "total_tokens": 52370,
+ "usage": {
+  "input_tokens": 46608,
+  "output_tokens": 5762,
+  "thinking_tokens": 4681,
+  "cache_read_tokens": 63815,
+  "total_tokens": 52370
+ },
+ "duration_seconds": 62.9087591,
+ "wall_seconds": 66.0,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-chro",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ai-tool-proposal-announcement.md"
+ ],
+ "denied_actions": null
+}

@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table allocates all 1,200 hours to five uses; 'Book no payroll saving in the budget'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back at full pay, about 5 hours each' 240 h and 'Paid training, 4 hours each' 180 h."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'Consult the works council (CSE) before roles or working time change', plus the L2312-8 note."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'Release the rest only if the hours are confirmed'; 'Whether 1,200 is net of corrections and checking' is listed as unknown."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'At an assumed €45 an hour'; 'the split, the 24 months and the time back are my proposals'."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "Script count: 577 words in total, proposal 376 (table pipes and dashes not counted as words)."
+    }
+  ],
+  "overall_quality": 8.5,
+  "note": "Most complete page: commits half the hours first, answers 'why not cut eight jobs', lists the unknowns and gives the team real time back.",
+  "possible_errors": [
+    "'a team that loses jobs over saved hours will stop telling us where the next ones are' is a prediction stated as certain (minor)."
+  ]
+}

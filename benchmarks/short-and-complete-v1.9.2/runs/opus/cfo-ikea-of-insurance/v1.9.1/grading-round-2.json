@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'\"Big new revenue\" is the unproven part'; table splits margin on new policies from payroll no longer needed"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'In 2026 Ingka also announced about 800 office job cuts'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'All my assumptions: 20 net new policies per adviser...'; IKEA figures are linked"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Training and licensing' row, $8,000 each"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'90-day pilot with 20 volunteers... Expand only if the hours are really freed, customers are as satisfied, and margin per adviser is on course to cover the cost'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'If AI helps choose who gets the new roles, Illinois has rules on that'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Checked arithmetic, linked sources and a useful comparison of two ways to use the freed time; dense, and leaves out higher pay and gives the Illinois rule in one vague line.",
+  "possible_errors": [
+    "The 25/20 column books a full year of savings from 20 leavers; the note on year one only mentions ramp-up"
+  ]
+}

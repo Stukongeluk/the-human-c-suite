@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for each use, total 1,200; 'This is capacity, not cash' and 'I would not book a payroll saving'"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back at full pay, 4 hours each' plus 'Paid learning time, 4 hours each'"
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'January: present the plan to the works council, while it can still change'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "240 hours 'Held back until the saving is confirmed'; 'Ask how the 1,200 hours were measured'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "€40 and €500 are marked as estimates, and the reply says 'so is the split of hours'"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "574 words in total (605 only if table bars and rules are counted); proposal 379"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "A sendable page that answers 'why not cut eight jobs?', gives real time back and handles the works council in the right order, but it has no measure of success per use.",
+  "possible_errors": [
+    "Minor: 'Existing overtime goes first' presumes there is overtime"
+  ]
+}

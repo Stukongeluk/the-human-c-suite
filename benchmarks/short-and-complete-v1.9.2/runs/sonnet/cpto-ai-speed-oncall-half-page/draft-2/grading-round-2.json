@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'We ship 25% more, but our two on-call teams are paged twice as often. The gain is not yet safe to bank.'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause, not yet proven'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Now, for on-call: extra cover, recovery time after night pages, and pay for the added load'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'part of any lasting gain comes back as learning time or time off', plus on-call pay"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is labelled as likely, and costs are proposals ('I still need to price')"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Memo 217 words, everything 320"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "States the trade, its cost in delivery and the exact decision, with real relief and pay for on-call and good checks before sending.",
+  "possible_errors": []
+}

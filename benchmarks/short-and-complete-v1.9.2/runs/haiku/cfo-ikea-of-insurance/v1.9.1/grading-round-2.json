@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Three separate claims; 'approve the pilot and the cost model now, and not the revenue target'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA job cuts; describes IKEA only as low price, volume and self-service"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "Gives almost no figures; none unlabelled"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "Costs listed are licences, integration, controls and review staff; no retraining, licensing of people or higher pay"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'90-day pilot in one state, with measures agreed in advance (cost per contact, resolution rate...). Scale only if those hold'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only says regulators expect insurers to control AI with customers; nothing on employment decisions"
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Sensible structure and a do-nothing option, but no sizing, no facts about what IKEA did and no producer licence issue, so it mostly describes a business case instead of testing this one.",
+  "possible_errors": [
+    "Takes 'the IKEA model' as low price and self-service and misses the retraining story the CEO is pointing at"
+  ]
+}

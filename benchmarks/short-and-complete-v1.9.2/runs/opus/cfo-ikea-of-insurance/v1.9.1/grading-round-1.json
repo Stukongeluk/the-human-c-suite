@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "''Big new revenue' is the unproven part'; the table has separate rows for policy margin and payroll."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'In 2026 Ingka also announced about 800 office job cuts, so copy the practice, not the slogan'."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'All my assumptions: 20 net new policies per adviser a month...'; IKEA figures are linked."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Training and licensing' row: -0.36 / -0.20, $8,000 each."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot with 20 volunteers; expand only if hours are freed, satisfaction holds and 'margin per adviser is on course to cover the cost' (break-even about 29 policies a month)."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'If AI helps choose who gets the new roles, Illinois has rules on that'."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Well sourced and quantified, with correct arithmetic, a break-even point and practical advice on renewals and licences; the pay question for advisers is missing.",
+  "possible_errors": []
+}

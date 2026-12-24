@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "''big new revenue' has no number behind it'; the table compares leavers not replaced with selling."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts in 2026'."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'all my estimates' and a full list of assumptions; IKEA figures come with a Forrester link, though the 800 has no link of its own."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'$0.2m for training and licences' and 'higher pay for licensed work'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot; expand only if 'sales pass seven a week', otherwise choose the second option."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "Links 'Illinois' rules on AI in job decisions'."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "One clear threshold (seven policies a week) and a fair comparison with do-nothing and attrition; the freed-time estimate of 9% is not explained, and higher pay is not in the costs.",
+  "possible_errors": [
+    "Recommends higher pay for licensed work but leaves it out of the cost table (an omission that flatters the sales options)."
+  ]
+}

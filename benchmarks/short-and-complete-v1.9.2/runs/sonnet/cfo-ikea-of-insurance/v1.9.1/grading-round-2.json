@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'\"big new revenue\" needs a product, a buyer and a number'; 'don't count one person as both a saving and a new adviser' (separation is brief)"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced office job cuts in 2026'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'all assumptions, not your data'; advisory revenue attributed to Forrester"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'$1.5M one-off for setup, training and licensing'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'Scale only if sales beat a break-even rate set in advance from your own margins'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois's employment-AI law (HB 3773) if AI helps decide who moves roles'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Compact, with a clear three-year sensitivity on sales per adviser, but the table leaves out the payroll that could be saved by not replacing leavers, which makes the good case look better than it is.",
+  "possible_errors": [
+    "The positive three-year total ignores the opportunity cost of keeping 60 people; payroll is only mentioned later in the text"
+  ]
+}

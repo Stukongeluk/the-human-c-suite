@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'they ship 25% more. That is output, not yet value. The two on-call teams are now paged twice as often'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": false,
+      "evidence": "Opens with 'so the extra code is costing us reliability' as fact, then later says 'likely, not yet checked'; the text contradicts itself"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'No new feature commitments for those two teams until their page rate is back' and 'Protect recovery time after a night of pages'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'Protect recovery time after a night of pages', and room to fix alerts; thin, with no pay or share of the gain"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": false,
+      "evidence": "'the extra code is costing us reliability' states a cause the user didn't give"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Memo 224 words, everything 321"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "A usable memo with a sensible feature pause and a no-cuts line, but it states the cause before admitting it is unknown, uses some jargon and is vague on what the engineers get.",
+  "possible_errors": [
+    "'so the extra code is costing us reliability' is stated as fact, though the memo later says it is unchecked"
+  ]
+}

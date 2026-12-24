@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for four uses adding up to 1,200, with 'Book no payroll saving'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back for the team: lighter month-ends or shorter hours at the same pay' 300 hours, plus 150 hours of paid learning."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'consult the works council (CSE) before work is reorganised', and asks if it was consulted before go-live."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'What we don't know yet: Whether the 1,200 hours already allow for checking and corrections'; 'measure the net hours'."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'assumed full cost of €40', 'we assume they are spread in small pieces', 'The split is my proposal.'"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "585 words in total by wc; proposal about 399."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Answers the obvious 'why not cut eight jobs?' question, gives the team a quarter of the gain and puts the unknowns in the page itself.",
+  "possible_errors": [
+    "'About eight full-time jobs' is stated without the hours per job behind it (minor)."
+  ]
+}

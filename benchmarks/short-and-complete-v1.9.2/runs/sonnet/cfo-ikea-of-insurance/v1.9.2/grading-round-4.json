@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'not a business case for 'big new revenue''; 'no payroll saving is counted'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts in March 2026'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'Every input is my assumption'; IKEA figure attributed to Reuters 2023 (Ingka's 800 job cuts carry no link, though the claim matches the background)"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Rows for 'Licensing and training' and 'Sales incentives'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "6-month pilot, about 10 advisers and a comparison group, go further only if 'targets set in advance' are met; break-even 3.8 sales a week"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois requires notice when AI is used in employment decisions and bans discriminatory effects (HB 3773)'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Rigorous two-year model with break-even, incentives and stated limits; arithmetic checks out, though the bullets are terse.",
+  "possible_errors": []
+}

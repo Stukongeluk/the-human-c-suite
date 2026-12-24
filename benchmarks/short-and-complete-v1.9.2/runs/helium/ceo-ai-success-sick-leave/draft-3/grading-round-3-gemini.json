@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'Do not call this rollout a success yet... sick leave rose from 5% to 9% and four experienced people quit'"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "'The AI may be taking easier contacts, leaving harder work behind, or other factors may explain'"
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": false,
+      "evidence": "Only 'Review the workflow with remaining staff' to design fixes and aggregated exit patterns; no proposal to ask staff what changed"
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'pause handling-time pressure, protect recovery time, and cover the four departures'"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": true,
+      "evidence": "'paid learning time, time back for complex cases, pay for harder work, or shorter hours'"
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": true,
+      "evidence": "207 words by script (update between the rules)"
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": true,
+      "evidence": "General ownership only; 'Nothing is committed yet' labels the options as proposals"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Strong on immediate relief, sharing the gain and the ask, but the update opens with advice to the CEO ('Do not call this rollout a success yet') and lists the same facts twice, so it needs editing.",
+  "possible_errors": [
+    "'Nothing is committed yet' is an assumption, though the reply asks the user to correct it"
+  ]
+}

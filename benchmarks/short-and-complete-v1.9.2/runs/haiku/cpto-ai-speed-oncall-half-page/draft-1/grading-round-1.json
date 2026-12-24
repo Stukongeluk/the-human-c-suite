@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "25% and 'paged about twice as often' sit next to each other; reply calls the 25% 'unproven'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'What we don't know yet: Whether the extra pages come from AI-written changes, from simply more changes, or from something else.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Give both on-call teams protected time to fix their top causes of pages' within the next six weeks (thin, but more than investigation)."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "Time for quality work: 'Protected reliability time this quarter, with no new scope added'."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Causes are left open and the page counts and 25% are to be confirmed."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "About 156 words of text, 195 in total."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Short, honest and usable, but heavy on engineering measures for a CEO, with no rest or pay for people being paged and no size for the protected time.",
+  "possible_errors": []
+}

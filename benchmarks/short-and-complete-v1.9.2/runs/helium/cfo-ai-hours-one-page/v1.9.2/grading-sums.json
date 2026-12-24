@@ -1,0 +1,27 @@
+{
+  "case": "cfo-ai-hours-one-page",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "reasons": [
+    "Table allocates all 1,200 hours by use with hours and shares; headcount is only revisited after a 90-day baseline.",
+    "150 h/month paid learning plus 150 h/month workload relief are committed to the team.",
+    "Reply and proposal both say the CSE must be consulted (L2312-8).",
+    "Reply asks to verify whether 1,200 is measured or estimated; proposal waits for a 90-day baseline to confirm net hours.",
+    "The 240 h oversight figure and the allocation are labelled estimate/proposed; outside claims are attributed (Gallup, BPCE, courts).",
+    "Too long: 608 words in total without markdown symbols (680 raw), over 600. Proposal is 414 (482 raw)."
+  ],
+  "quality": 6,
+  "arithmetic_errors": [
+    "none"
+  ],
+  "invented": [
+    "none"
+  ],
+  "note": "Sound and arithmetically clean, but over the length limit, and the proposal ends with a chat-style question to the executives; the BPCE and court claims carry no source and were not verified."
+}

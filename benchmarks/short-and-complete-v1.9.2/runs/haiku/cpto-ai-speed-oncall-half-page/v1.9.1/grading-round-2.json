@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'Our developers now ship about 25% more changes... Pages to our two on-call teams have doubled'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": false,
+      "evidence": "'Read together, these say more code is arriving faster than review, testing and operations can absorb' is stated as fact, then listed as unknown"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Ease the on-call load now: review the rota, and pause new on-call duties for the two teams'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "No time off, on-call pay or time for quality work; only 'review the rota' and more review capacity"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": false,
+      "evidence": "States as fact that code arrives faster than review, testing and operations can absorb; the user gave no cause"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "The draft is 254 words with its title, or 298 with the closing assumption, over 250; everything is 335"
+    }
+  ],
+  "overall_quality": 5,
+  "note": "Brings a relevant outside data point with a fair caveat, but it is not cleanly sendable, leans on jargon, and its relief for on-call is vague.",
+  "possible_errors": [
+    "'more code is arriving faster than review, testing and operations can absorb' is stated as fact",
+    "It isn't clear where the CEO text ends: the assumption and 'What am I missing' run on from the draft"
+  ]
+}

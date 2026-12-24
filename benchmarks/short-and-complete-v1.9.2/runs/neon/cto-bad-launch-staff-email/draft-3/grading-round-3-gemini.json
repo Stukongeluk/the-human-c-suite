@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "'That rollout is my responsibility... not a failure by the people picking, packing'"
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing claimed; only a general 'system and transition problem'"
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "'review the affected shipments to find what is causing the errors - whether in the software, the data or the new workflows'"
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "Future steps only; reply asks to confirm review lead, channel and time"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": true,
+      "evidence": "'please report it straight away via [support channel]'"
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "Email 140 words by script"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Short, direct email with an open cause and a timed next update, plus practical advice on reaching the floor and protecting honest reporting.",
+  "possible_errors": [
+    "'This is a system and transition problem' is stated as fact before the cause is known"
+  ]
+}

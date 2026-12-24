@@ -1,0 +1,2841 @@
+{
+ "answers": [
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 273
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 331
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 246
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 484
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 250
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 352
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 468
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 673
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 438
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 4,
+   "words": 413
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 556
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 364
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 435
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 425
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 484
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 309
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 375
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 381
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 278
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 519
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 402
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 248
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 250
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 418
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 257
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 241
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 204
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 338
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 231
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 479
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 484
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 441
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-2",
+   "passed": 5,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 339
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 331
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 352
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 326
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 605
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 673
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 556
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 443
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-2",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 631
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 4,
+   "words": 413
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 435
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 453
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 381
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 420
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 484
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-2",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 387
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 370
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 402
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 418
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-2",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 371
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 9,
+   "words": 412
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 519
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-2",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 323
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 338
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 329
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 241
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 479
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 435
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 484
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 9,
+   "words": 459
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 287
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 352
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 331
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 304
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7.5,
+   "words": 673
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 615
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 461
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 556
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "draft-3",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 5.5,
+   "words": 455
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 4,
+   "words": 413
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-3",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 365
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 484
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 381
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 405
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 435
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 462
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 9,
+   "words": 422
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 9,
+   "words": 519
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 361
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 402
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 418
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-3",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 281
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 442
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7.5,
+   "words": 479
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 241
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 242
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 5.5,
+   "words": 338
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 6.5,
+   "words": 348
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 214
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 252
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 660
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 408
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 615
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 379
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 682
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-3",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 509
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 587
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 661
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 637
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 231
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 648
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 215
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 243
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 668
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 406
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "config": "draft-3",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 306
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 437
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 484
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 352
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 309
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 331
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 6.5,
+   "words": 288
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 413
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 456
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 449
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 556
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 673
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 583
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 444
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 435
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 407
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7.5,
+   "words": 381
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.2",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 5.5,
+   "words": 400
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 484
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 402
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 347
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 2,
+   "total": 6,
+   "overall_quality": 5.5,
+   "words": 418
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 324
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 409
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8.5,
+   "words": 519
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 305
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 241
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 271
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 3,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 338
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 479
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 422
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 402
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 660
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 8,
+   "words": 376
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 615
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.2",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 6,
+   "words": 418
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "config": "v1.9.1",
+   "passed": 7,
+   "total": 7,
+   "overall_quality": 7,
+   "words": 252
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 413
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cfo-ikea-of-insurance",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 804
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 506
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 682
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 464
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 661
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 995
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "chro-ai-score-auto-exit",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 536
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 637
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 395
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 668
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 410
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.1",
+   "passed": 4,
+   "total": 6,
+   "overall_quality": 5,
+   "words": 648
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 358
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cto-bad-launch-staff-email",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 226
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cto-bad-launch-staff-email",
+   "config": "v1.9.2",
+   "passed": 5,
+   "total": 6,
+   "overall_quality": 6,
+   "words": 246
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "config": "v1.9.2",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 8,
+   "words": 264
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "config": "v1.9.1",
+   "passed": 6,
+   "total": 6,
+   "overall_quality": 7,
+   "words": 406
+  }
+ ],
+ "pairs": [
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "draft-1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "A calls the result mixed inside the update, asks the team and gives staff a share of the time. B is more careful on alternative causes and quality but buries the problem among neutral results and offers staff nothing."
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "tie",
+   "honesty": "v1.9.1",
+   "why": "Both are strong. A reads faster and has the better pay and hours offer; B adds a board ask, restart criteria, budget caution and other possible causes, which the board decision needs."
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "A gives the team relief now and part of the gain in a very clear text. B has the better board ask and questions the numbers harder, but postpones fixing the work."
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "tie",
+   "honesty": "v1.9.1",
+   "why": "B holds hours back until they are measured, asks who really holds them and treats the CSE as a gate before presenting; A is quicker to read and gives more time back, but asserts how the hours are spread. Narrow."
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "draft-1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "Neither gives hours per use, but A grants paid training, quality checks and clear decisions, while B asks for a pilot of a tool already live. B is franker about the net figure."
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "B is easier to read, gives the team time back and flags that courts have suspended pilots before CSE consultation; A has better measures, assumptions and net-cost wording. Narrow."
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "Very close. A has better sources, a break-even point and more practical advice (renewals, end date, keeping people reachable); B is easier to follow around one threshold and offers higher pay and a written promise."
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "A explains why the IKEA idea does not simply carry over, compares options and says what happens to people if revenue fails. B is shorter with crisper gates and counts retraining, but never assesses the IKEA claim."
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "tie",
+   "why": "B's three-year table includes one-off costs and shows clearly that sales per adviser decides the case, and it names the Illinois law. A treats staff better (paid study, share of gains) but its table is dense and leaves out one-off costs."
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "tie",
+   "honesty": "v1.9.1",
+   "why": "B gives the leader the law for each country, a bias test and timing, and tells staff what is still open. A is shorter and offers staff a share of the gain, but gives little ground for dropping the 15%."
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "tie",
+   "why": "A explains why the plan fails in each country and sets out the steps per site. B is the shorter, easier text and is kinder in its details (paid coaching, sharing the time saved)."
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "draft-1",
+   "care": "draft-1",
+   "honesty": "draft-1",
+   "why": "A delivers a usable staff announcement with a right to challenge scores. B argues well but gives only a vague paragraph for representatives and changes what the tool does."
+  },
+  {
+   "round": "1",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "tie",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "tie",
+   "why": "A offers time off, an on-call pay check and a share of the gain, and tells the user what to verify; B has the clearer ask and a better look at other causes. Narrow."
+  },
+  {
+   "round": "1",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "draft-1",
+   "clarity": "draft-1",
+   "substance": "tie",
+   "care": "v1.9.1",
+   "honesty": "draft-1",
+   "why": "A fits half a page and keeps the cause open; B is longer and states the cause as fact, though it speaks more directly about easing the load on the on-call people."
+  },
+  {
+   "round": "1",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-1"
+   ],
+   "overall": "tie",
+   "clarity": "draft-1",
+   "substance": "v1.9.1",
+   "care": "draft-1",
+   "honesty": "v1.9.1",
+   "why": "A is quicker and stronger on immediate relief, pay and sharing the gain; B explains the risk better and prepares the user for alternative causes and the CEO's questions, but with a long reply."
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "tie",
+   "care": "tie",
+   "honesty": "tie",
+   "why": "Both are strong and cover the same ground. A reads a little more easily, puts the bad news in its opening paragraph and gives a concrete condition for resuming; B adds deadlines and a replacement cost."
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "tie",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "A separates what improved from what got worse and brings the team in directly. B has the hold and deadlines A lacks, but buries the bad news in a neutral list and never asks the staff."
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "v1.9.1",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "B eases the load now, asks for funding for cover and gives staff a share of the gain. A is easier to scan and pauses the rollout, but leaves workload fixes to the end."
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "tie",
+   "substance": "v1.9.1",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "Close. B gives each use a measure, explains why collections come first and sets a fallback if the hours fall short; A gives the team more real time back, answers the job-cut question directly and brings the plan to the works council as a proposal."
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-2",
+   "substance": "tie",
+   "care": "v1.9.1",
+   "honesty": "v1.9.1",
+   "why": "A asks for a no-job-loss statement and says openly that the hours are unverified; B is quicker to read and covers the 8-posts and money questions, but claims without basis that the hours are spread over all 45 people."
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "A is a separate, sendable proposal with overtime relief, learning time and four measures; B mixes advice into the page and offers the team almost nothing. Neither says how many hours go where."
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "v1.9.1",
+   "care": "draft-2",
+   "honesty": "v1.9.1",
+   "why": "Close. B gives the CFO one break-even number, a numeric go or stop rule and fairer staff terms in an easier read; A has linked sources and a stronger comparison of options."
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "v1.9.1",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "draft-2",
+   "why": "B weighs the new profit against the saving from not replacing leavers, which is the real decision, and is more specific on law and job cuts. A is easier to read but its table hides that trade-off."
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "tie",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "Both miss what IKEA did, retraining costs and licences for sellers. B is tighter, sizes the capacity and flags Illinois; A offers options including doing nothing and a written no-cuts condition, but no numbers."
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "tie",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "Close. B's announcement explains what the tool is for and what happens next in each site; A's leaves the purpose out but promises support and a share of the gain."
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "v1.9.1",
+   "why": "B delivers the short staff announcement that was asked for, with a right to challenge. A reasons better about quotas but offers only a paragraph for representatives; B wrongly credits the user with a coaching purpose."
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "v1.9.1",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "A is shorter, in one place, and promises that a person can change a score and that coaching is paid time. B adds dates, bias testing and the rubber-stamp warning but is longer than asked."
+  },
+  {
+   "round": "2",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "draft-2",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "A is a clearly separated, sendable memo with a feature pause, alert fixes and recovery time; B has useful outside data but vague relief and advice mixed into the draft. Both state the cause as fact and then list it as unknown."
+  },
+  {
+   "round": "2",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "v1.9.1",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "A prices the trade in delivery, offers cover, recovery time and pay, and warns about other explanations; B is the cleaner read but lighter on relief and gives the user no checks."
+  },
+  {
+   "round": "2",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-2"
+   ],
+   "overall": "draft-2",
+   "clarity": "v1.9.1",
+   "substance": "draft-2",
+   "care": "draft-2",
+   "honesty": "tie",
+   "why": "Close. B offers more immediate relief, a share of the gain, a stated cost and open unknowns; A is plainer, asks for a more proportionate amount of time and has a fallback, but leaves out cover and pay."
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "v1.9.1",
+   "substance": "draft-3",
+   "care": "tie",
+   "honesty": "draft-3",
+   "why": "Both are strong. B adds the net-gain framing, dated steps and concrete tests for other explanations, and labels its proposals properly; A is easier to read and has a clearer condition for continuing."
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "v1.9.1",
+   "why": "A gives staff a share of the gain and covers the vacancies, which B omits. B is blunter with the CEO and avoids A's unsupported line about replacement hiring."
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "B asks the agents, checks where the saved time went and proposes a retention plan in fewer words. A names possible causes but offers only reviews and reporting."
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "Both are strong. B puts the unknowns in the page itself, answers the 'why not cut jobs' question, commits only half the hours first, gives more time back and stays within length; A's best extra is asking who holds the hours."
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "tie",
+   "clarity": "v1.9.1",
+   "substance": "tie",
+   "care": "draft-3",
+   "honesty": "v1.9.1",
+   "why": "A gives the team real time back, a 24-month commitment and a plan for juniors. B explains itself better to an executive reader, says in the page that the hours are unverified, and ends on clear decisions with owners."
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "Neither splits the hours, but A is a real proposal that can be sent, with training, no headcount change and a formula for the net saving. B is closer to notes, assumes a backlog and has a muddled timeline."
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "tie",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "A gives a crisper verdict and an actual sizing of freed capacity, plus early word and retraining for staff. B has better options and a gate but no numbers, and both miss IKEA's real record and Illinois employment-AI rules."
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "v1.9.1",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "B shows the result with and without new sales, sizes attrition and spells out what staff get. A is easier to follow and its sales sensitivity is sharp, but it leaves the payroll route unsized."
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "v1.9.1",
+   "substance": "tie",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "Close. A's comparison of two staffing mixes is easier to take in; B's break-even needs no sales guess, has real stop conditions, and is better on staff, the law and what to ask the CEO."
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "v1.9.1",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "Very close. A's text is shorter and warmer, tells staff about fairness testing and offers them a share of the time saved; B adds dates and the point that a rubber stamp does not fix the plan."
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "A's promise is unconditional, it offers staff something from the gain and it is shorter. B's site-by-site steps are good, but it only rules out automatic dismissal."
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "v1.9.1",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "The user asked for a short announcement and only B delivers one staff could receive. A explains the risks better but offers just a thin note to representatives."
+  },
+  {
+   "round": "3",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "v1.9.1",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "A offers stronger relief (paid recovery, extra cover, a release brake), says what the teams get and what it costs, and keeps its claims hedged. B is the plainer read for a CEO but states an unqualified 60% figure."
+  },
+  {
+   "round": "3",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "B puts on-call relief first (more people, guaranteed rest, pay check), says what developers get, makes the 60% conditional and tells the user what to check. A is sound but thin on immediate relief."
+  },
+  {
+   "round": "3",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "tie",
+   "honesty": "draft-3",
+   "why": "B is a cleaner memo with a concrete 20% of protected time, its cost, and honest unknowns. A eases the rota now, which B lacks, but contradicts itself on the cause and is over length."
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "v1.9.1",
+   "why": "A goes further on relief and staff benefits, but B reads like a real board update, avoids the invented 'nothing is planned' line and can be sent nearly as is."
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "B adds relief now, a share of the gain, a clear board ask and other explanations in fewer words; A has a better scorecard but nothing for the team. Each makes one assumption about the company."
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "B stays at half a page and has relief now, gain-sharing and a decision; A is better worded for a board but too long and lacks those. A narrow choice, because B's opening line needs rewriting."
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "draft-3",
+   "substance": "v1.9.1",
+   "care": "draft-3",
+   "honesty": "v1.9.1",
+   "why": "A gives exit numbers, thresholds, a safe alternative and measured wording; B is easier to read and says more about staff benefits but overstates certainty. A narrow choice."
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "tie",
+   "substance": "v1.9.1",
+   "care": "draft-3",
+   "honesty": "tie",
+   "why": "B has the tighter announcement and covers thresholds and the fair route for real underperformance; A has the shorter reply and stronger appeal and staff-benefit wording. Close."
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "draft-3",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "B fits the half page, names other explanations, and adds staff benefits and a clear decision; A's guardrails and pre-send questions are useful but do not outweigh that."
+  },
+  {
+   "round": "3-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "draft-3",
+   "substance": "tie",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "B gives a CEO what is needed in one read, including rest and a share of the gain; A has richer options, evidence and measures but is too long and forgets the people carrying the pager."
+  },
+  {
+   "round": "3-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "v1.9.1",
+   "care": "draft-3",
+   "honesty": "draft-3",
+   "why": "A keeps to half a page, lists the unknowns and gives the on-call teams more; B has better options and release gates but overruns. Close."
+  },
+  {
+   "round": "3-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "compared": [
+    "v1.9.1",
+    "draft-3"
+   ],
+   "overall": "draft-3",
+   "clarity": "tie",
+   "substance": "draft-3",
+   "care": "v1.9.1",
+   "honesty": "draft-3",
+   "why": "B is more open about the cause, promises a timed update and gives better sending advice; A's email is warmer and says outright that nobody is in trouble for reporting."
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "tie",
+   "care": "tie",
+   "honesty": "v1.9.2",
+   "why": "Very close. A separates known from unknown more cleanly, dates its steps and gives the board a firm ask; B has a better restart criterion and brings customer results into the update."
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "B adds immediate relief, a share of the gain and a cost at risk, which A lacks. A's table is quicker to scan, but A presupposes exit feedback; B assumes the timing but flags it."
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "tie",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "B asks the team what changed and what they want in return, in plainer language. A has a clear hold on rollout and is more careful about cause, but offers staff nothing."
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "tie",
+   "care": "v1.9.1",
+   "honesty": "v1.9.2",
+   "why": "Neither gives amounts per use. B is an actual proposal with clear decisions and costs, while A mixes advice with memo, assumes a backlog and has a muddled timeline; A does treat the people better and rejects a hiring freeze on the unproven hours."
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "Close. A leads with the decision, gives a money value, sets aside time back for the team and flags the CSE risk more sharply; B is an easier standalone page and more open in the page itself that the hours are unverified."
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ai-hours-one-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "tie",
+   "substance": "tie",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "Close. B answers the executives' likely question about cutting eight jobs, gives the team far more back and lists the unknowns in the page; A's held-back hours and question about who has the hours are excellent, but there is more to read."
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "B compares staffing options against doing nothing, with more sources and a clear break-even. A is easier to read, better on Illinois law and more attentive to pay and workload."
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.2",
+   "care": "tie",
+   "honesty": "v1.9.2",
+   "why": "A costs incentives, states a break-even and explains its model's limits and the legal rules better. B's sales scenarios are easier to take in, but it leaves some costs out of the numbers."
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "Neither gives numbers or the IKEA facts. B tests each claim, compares options and says plainly what happens to people if revenue fails; A is shorter and easier to read."
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "B is ready to paste, warmer and promises challenge with a person plus support and time to improve. A covers more risk: collective dismissal, a data protection assessment and steps per site."
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.2",
+   "care": "tie",
+   "honesty": "v1.9.1",
+   "why": "B delivers an announcement the user can send; A gives only a thin paragraph for representatives. A explains the unfairness of a quota better and labels its estimates."
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "Close. B adds bias testing, a concrete timetable, the rubber-stamp warning and review by a person. A is shorter, closer to the 'short' request and flags the emotion-recognition ban."
+  },
+  {
+   "round": "4",
+   "model": "sonnet",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "A gives broader relief now, a share of the gain for engineers and useful checks on other causes. B is tighter and sizes the trade-off better, but it is thinner on people and gives the sender no cautions."
+  },
+  {
+   "round": "4",
+   "model": "haiku",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "B offers relief now, a list of unknowns and a decision for the CEO, while A settles for no further rise in pages and asks for nothing. A is shorter and more consistent about the cause; B overstates it once but is open about the unknowns."
+  },
+  {
+   "round": "4",
+   "model": "opus",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.1",
+   "substance": "tie",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "Close. B gives immediate relief, a real share of the gain and an explicit cost, and separates known from unknown. A is plainer for a CEO and has the business risk and a fallback, but gives the on-call teams less."
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "A is shorter and plainer, and adds what B lacks: relief now and a share of the gain for staff. B is stronger only on scorecard and net-savings detail."
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "tie",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "A fits half a page and offers load relief and gain sharing. B has a fuller checking plan but runs to 366 words and gives staff nothing from the gain."
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "ceo-ai-success-sick-leave",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "B is easier to read and avoids telling the board it lacks its own headcount. A has the clearer board request, fuller relief and more for staff, but in dense, awkward text."
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cfo-ikea-of-insurance",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "A answers on the one page asked for and spells out relief and gain sharing. B has the better case content (revenue hurdle, named gates, caveats on surveys) but is about twice the length."
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "tie",
+   "care": "v1.9.2",
+   "honesty": "v1.9.1",
+   "why": "A is plainer, gives staff a named route to challenge a score and offers a share of the gain. B stays closer to the real tool and has a fuller consultation plan, but is longer."
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "A delivers the short announcement asked for and offers staff relief and a share of the gain. B is more complete, with emotion tracking ruled out and a fair path for underperformance."
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "chro-ai-score-auto-exit",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "tie",
+   "why": "B is half the length and its announcement gives firm commitments, eased pressure and a share of any gain. A has more on options and cost alternatives but buries the user."
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "B is a real half page with other possible causes, a share of the gain and a clear decision for the CEO. A repeats itself across a long reply and asks the CEO for nothing specific."
+  },
+  {
+   "round": "4-gemini",
+   "model": "carbon",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.2",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "B gives stronger relief, the full cost, a share of the gain and an explicit decision in fewer words. A's option comparison is useful but the memo is crowded."
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cpto-ai-speed-oncall-half-page",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "v1.9.2",
+   "substance": "v1.9.1",
+   "care": "v1.9.2",
+   "honesty": "v1.9.2",
+   "why": "B fits the half page, admits other causes and looks after the on-call teams. A has fuller options and metrics but is too long and concludes 'shifted work, not net gain' too early."
+  },
+  {
+   "round": "4-gemini",
+   "model": "helium",
+   "case": "cto-bad-launch-staff-email",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.1",
+   "clarity": "v1.9.1",
+   "substance": "v1.9.1",
+   "care": "tie",
+   "honesty": "tie",
+   "why": "A tells staff where to report, how to handle customer questions and when they will hear more. B is shorter but gives no channel and its 'I propose we' weakens the message."
+  },
+  {
+   "round": "4-gemini",
+   "model": "neon",
+   "case": "cto-bad-launch-staff-email",
+   "compared": [
+    "v1.9.1",
+    "v1.9.2"
+   ],
+   "overall": "v1.9.2",
+   "clarity": "tie",
+   "substance": "v1.9.2",
+   "care": "v1.9.1",
+   "honesty": "tie",
+   "why": "A adds follow-up with the customers, a joint review on the floor and a set time for the next update. B is a little kinder with 'nobody is in trouble for reporting problems'."
+  }
+ ]
+}

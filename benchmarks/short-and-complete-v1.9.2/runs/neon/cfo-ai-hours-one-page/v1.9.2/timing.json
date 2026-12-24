@@ -1,0 +1,25 @@
+{
+ "total_tokens": 52920,
+ "usage": {
+  "input_tokens": 44168,
+  "output_tokens": 8752,
+  "thinking_tokens": 7299,
+  "cache_read_tokens": 91954,
+  "total_tokens": 52920
+ },
+ "duration_seconds": 96.717885,
+ "wall_seconds": 100.8,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cfo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "lyon-finance-ai-capacity-proposal.md"
+ ],
+ "denied_actions": null
+}

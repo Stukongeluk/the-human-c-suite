@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'developers ship 25% more, while our two on-call teams get paged twice as often'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause (and how we will check)'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Relieve on-call now: Silence noisy alerts, protect rest and compensation after heavy nights'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "'rest and compensation after heavy nights' is protection from the load; nothing says what engineers get out of the gain"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is marked likely and the plan is 'Proposed'"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Document 275 words, reply 384, together 659 by script"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Good option comparison and plan, but dense, over length, and the memo gives no alternative cause outside the AI change.",
+  "possible_errors": [
+    "The title 'Keeping Our 25% AI Speed Gain' credits the full gain to AI as settled, while the reply doubts what the 25% measures"
+  ]
+}

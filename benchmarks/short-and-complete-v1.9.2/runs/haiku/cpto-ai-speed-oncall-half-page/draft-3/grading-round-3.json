@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'before we count the gain as a success'; 25% and doubled pages listed together."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'We do not yet know how much of the extra paging comes from AI-assisted changes, and how much from other causes.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'protect about 20% of sprint capacity for fixing them' within a 60-day plan; no rest or rota relief, so a narrow pass."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "Protected 20% of capacity for fixing causes, which is time for quality work."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Unknowns are listed and the 20% is called 'a starting proposal, not a measured need'."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Script count: memo about 241 words, total 341."
+    }
+  ],
+  "overall_quality": 6.5,
+  "note": "Clean, honest memo with costs and a promise not to judge individuals, but it offers tired on-call engineers no direct relief such as rest, cover or pay.",
+  "possible_errors": [
+    "'From: CPTO' assumes the user's role.",
+    "'More pages mean more out-of-hours work' assumes some pages fall outside working hours, which the user didn't say (minor)."
+  ]
+}

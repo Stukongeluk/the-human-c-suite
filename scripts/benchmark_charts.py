@@ -112,10 +112,38 @@ def against(readme, t):
     return svg(y - 2, title, "; ".join(desc), out)
 
 
+def side_by_side(readme, t):
+    """The newest version against the one before it: which answer did the graders prefer?"""
+    header, rows = table(readme, "Judged on")
+    new, old = header[1].split()[0], header[3].split()[0]
+    title = f"Version {new} against {old}, side by side"
+    tie = t["grid"]
+    out = [text(0, 22, title, t["ink"], 19, weight=600)]
+    for x, fill, label in ((0, t["ours"], f"{new} better"), (126, tie, "About the same"), (276, t["other"], f"{old} better")):
+        out.append(f'<rect x="{x}" y="40" width="13" height="13" rx="3" fill="{fill}"/>')
+        out.append(text(x + 20, 52, label, t["ink"], 15))
+    x0, full, y, desc = 178, 460, 78, []
+    for r in rows:
+        counts = [int(c) for c in r[1:4]]
+        n, x = sum(counts), x0
+        out.append(text(0, y + 18, r[0], t["ink"], 16))
+        for v, fill, ink in zip(counts, (t["ours"], tie, t["other"]), ("#ffffff", t["ink"], "#191919")):
+            if v:
+                w = full * v / n
+                out.append(f'<rect x="{x:.1f}" y="{y}" width="{w - 2:.1f}" height="26" rx="4" fill="{fill}"/>')
+                out.append(text(x + (w - 2) / 2, y + 18.5, str(v), ink, 15, "middle", 600))
+                x += w
+        desc.append(f"{r[0]}: {counts[0]} better, {counts[1]} the same, {counts[2]} worse")
+        y += 38
+    out.append(text(0, y + 14, f"{n} pairs of answers, on three Claude and three Gemini models. The graders didn't", t["soft"], 14))
+    out.append(text(0, y + 33, "know which version wrote which answer.", t["soft"], 14))
+    return svg(y + 44, title, "; ".join(desc), out)
+
+
 def main():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     stale = []
-    for name, draw in (("bench-with-without", with_without), ("bench-against", against)):
+    for name, draw in (("bench-with-without", with_without), ("bench-against", against), ("bench-latest", side_by_side)):
         for theme, t in THEMES.items():
             path = ROOT / "media" / f"{name}-{theme}.svg"
             new = draw(readme, t)

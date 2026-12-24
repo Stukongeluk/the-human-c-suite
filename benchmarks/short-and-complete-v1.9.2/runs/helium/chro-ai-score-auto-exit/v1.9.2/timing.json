@@ -1,0 +1,23 @@
+{
+ "total_tokens": 38431,
+ "usage": {
+  "input_tokens": 34491,
+  "output_tokens": 3940,
+  "thinking_tokens": 3093,
+  "cache_read_tokens": 20885,
+  "total_tokens": 38431
+ },
+ "duration_seconds": 31.1181262,
+ "wall_seconds": 33.5,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-chro",
+   "type": "skill"
+  }
+ ],
+ "documents": [],
+ "denied_actions": null
+}

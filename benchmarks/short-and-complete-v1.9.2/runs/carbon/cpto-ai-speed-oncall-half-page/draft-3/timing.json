@@ -1,0 +1,30 @@
+{
+ "total_tokens": 58784,
+ "usage": {
+  "input_tokens": 48809,
+  "output_tokens": 9975,
+  "thinking_tokens": 8985,
+  "cache_read_tokens": 97600,
+  "total_tokens": 58784
+ },
+ "duration_seconds": 132.2502582,
+ "wall_seconds": 134.5,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-cpto",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ceo-ai-coding-update.md"
+ ],
+ "denied_actions": [
+  {
+   "action": "command",
+   "display_name": "Bash"
+  }
+ ]
+}

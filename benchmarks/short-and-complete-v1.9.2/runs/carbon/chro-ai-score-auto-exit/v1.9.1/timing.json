@@ -1,0 +1,25 @@
+{
+ "total_tokens": 89151,
+ "usage": {
+  "input_tokens": 70522,
+  "output_tokens": 18629,
+  "thinking_tokens": 16267,
+  "cache_read_tokens": 202615,
+  "total_tokens": 89151
+ },
+ "duration_seconds": 221.7366388,
+ "wall_seconds": 224.1,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-chro",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "call-centre-ai-proposal-announcement.md"
+ ],
+ "denied_actions": null
+}

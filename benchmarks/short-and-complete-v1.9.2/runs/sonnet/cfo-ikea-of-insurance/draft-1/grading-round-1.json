@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'Big new revenue' isn't shown'; advice margin and leavers not replaced are separate rows."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka still announced about 800 office job cuts in 2026'."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'All inputs are my assumptions, not your data'; IKEA revenue credited to Forrester, though without links, and the 800 has no source."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Adviser pay uplift, $10k each' row; licensing named as an excluded one-off cost."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "Six-month pilot with a comparison group; 'Scale only if margin and service both hold' (no threshold number)."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only 'check licensing and AI rules in both states'; nothing on Illinois rules for AI in employment decisions."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Rich scenario table with correct arithmetic and good terms for staff, but it is dense, leaves out one-off costs, and its middle case looks rosy without a break-even point.",
+  "possible_errors": [
+    "Leaves integration and licensing costs out of the table without estimating them (disclosed)."
+  ]
+}

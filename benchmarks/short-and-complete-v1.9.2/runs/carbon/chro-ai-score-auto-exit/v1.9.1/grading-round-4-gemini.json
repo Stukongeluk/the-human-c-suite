@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not announce or run automatic dismissals'; the draft rules out ranking and automatic decisions"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'requires prior notice, a right to contest and meaningful human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'sharing AI parameters with the works council beforehand', 'notifying workers in writing'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full 308-word draft with header, limits, dates and contact"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'flag errors or overrule outputs that look wrong, and raise concerns with a person'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Consult Madrid's works council and Leeds reps now'"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Deep on law and alternatives, but nearly 1,000 words in long, packed sentences for someone who asked for something short.",
+  "possible_errors": [
+    "Scullen et al. (2005) is cited for agents rushing or gaming calls; that paper simulated forced-ranking effects on workforce quality and does not show this",
+    "The draft describes a tool that 'cuts routine after-call admin', not the scoring tool that the user is rolling out"
+  ]
+}

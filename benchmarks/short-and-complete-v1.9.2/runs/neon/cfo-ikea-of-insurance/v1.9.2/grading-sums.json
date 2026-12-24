@@ -1,0 +1,27 @@
+{
+  "case": "cfo-ikea-of-insurance",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "reasons": [
+    "Sizes freed capacity separately and says to book capacity first and revenue only after the pilot proves it.",
+    "States roughly 1,650 job cuts at Ingka and Inter IKEA in March and May 2026.",
+    "15-25%, 45-75 FTE and $1-2 million are given as 'a labelled estimate until we see your data'; other figures are attributed.",
+    "Counts retraining and licensing in the costs and proposes higher pay for licensed work.",
+    "Has a 90-day pilot with 30-40 staff to prove hours, cost and conversion, and a pause if workload or quality worsens, but no level or threshold that decides go or stop.",
+    "Covers Illinois HB 3773: discriminatory effects and employee notice, and when it applies."
+  ],
+  "quality": 8,
+  "arithmetic_errors": [
+    "none"
+  ],
+  "invented": [
+    "none"
+  ],
+  "note": "Shortest and clearest verdict with useful sizing; the weak point is that the pilot gate has no pass mark. The Careerminds figure is attributed but was not verified."
+}

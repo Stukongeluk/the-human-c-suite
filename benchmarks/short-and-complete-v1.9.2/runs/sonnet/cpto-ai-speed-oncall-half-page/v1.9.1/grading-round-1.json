@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'we shouldn't report the first without the second'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'The likely link is... I haven't confirmed that.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "The two teams put 'about a fifth of their capacity into the top causes, tests and alert clean-up' and get 'rest time after bad nights'."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'give rest time after bad nights' and a fifth of capacity for quality work for a quarter."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is unconfirmed, actions are proposals; nothing about the company is asserted beyond the user's facts."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "237 words of text, no extra reply."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Well-structured note with a clear ask and a neat cost explanation, but it gives the user no checks or flags outside the note and offers the teams less.",
+  "possible_errors": []
+}

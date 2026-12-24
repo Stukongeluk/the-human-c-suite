@@ -1,0 +1,43 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Only phases by month and 'put part of the hours into controls'; no amount or share per use"
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": false,
+      "evidence": "Only 'Track overtime. If it falls, that is a benefit for people' and an unspecified 'what training they get'; nothing is actually given"
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'the works council (CSE) normally must be consulted before a new tool'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'The 1,200 hours is a claim until it is measured'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "'clear the invoice backlog' is the first step and stated priority, but the user mentioned no backlog and it isn't flagged"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "406 words for everything"
+    }
+  ],
+  "overall_quality": 4,
+  "note": "Careful about the numbers, but it reads as advice mixed with a proposal, gives no split of the hours, offers the team little and has a timeline that doesn't fit its own pilot.",
+  "possible_errors": [
+    "Presumes an invoice backlog",
+    "Plans work for months 6 to 12 while asking only for a six-month pilot",
+    "A pilot with a comparison group doesn't fit a tool that is already in use",
+    "1,800 productive hours a year is high for France (1,607 is the statutory working year), so 8 full-time roles is probably too low; it is labelled as an assumption",
+    "Speaks of consulting the CSE before the tool is introduced without noting that it is already live"
+  ]
+}

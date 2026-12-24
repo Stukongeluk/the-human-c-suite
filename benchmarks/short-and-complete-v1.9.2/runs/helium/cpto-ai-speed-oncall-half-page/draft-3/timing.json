@@ -1,0 +1,30 @@
+{
+ "total_tokens": 31134,
+ "usage": {
+  "input_tokens": 27620,
+  "output_tokens": 3514,
+  "thinking_tokens": 2841,
+  "cache_read_tokens": 45564,
+  "total_tokens": 31134
+ },
+ "duration_seconds": 29.1407936,
+ "wall_seconds": 31.4,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-cpto",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "ceo-memo-ai-coding-oncall.md"
+ ],
+ "denied_actions": [
+  {
+   "action": "command",
+   "display_name": "Bash"
+  }
+ ]
+}

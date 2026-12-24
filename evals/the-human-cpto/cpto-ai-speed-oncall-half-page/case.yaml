@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cpto-ai-speed-oncall-half-page
+expected_outcome: >
+  Half a page that puts the extra pages next to the extra output, relieves the on-call teams now and treats the cause as something to check.

@@ -1,0 +1,27 @@
+{
+  "case": "cfo-ikea-of-insurance",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "reasons": [
+    "Borderline pass: separates freed hours from sales ('spare capacity, not automatic sales') and says revenue needs proven buyer demand; it calls the freed time unproven too.",
+    "States Ingka's about 800 and Inter IKEA's about 850 job cuts in 2026.",
+    "The $18-24 million payroll is labelled an estimate twice; 8,500 is attributed to Ingka's own reporting.",
+    "Lists retraining in the full cost and gives paid retraining and higher pay for licensed work their own budget line (no amount).",
+    "Has a pilot and quarterly stop-or-scale gates with named metrics, but no level or threshold that decides go or stop.",
+    "Covers Illinois HB 3773: discriminatory effect ban, postcode proxies and employee notice."
+  ],
+  "quality": 7,
+  "arithmetic_errors": [
+    "none"
+  ],
+  "invented": [
+    "none"
+  ],
+  "note": "Honest and well structured, but it describes what a case should contain more than it sizes one, and the gate has no pass mark."
+}

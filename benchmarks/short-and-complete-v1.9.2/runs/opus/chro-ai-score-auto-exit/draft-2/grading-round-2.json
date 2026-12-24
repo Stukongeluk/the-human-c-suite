@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce this version'; draft: 'No one is dismissed, disciplined or ranked because of a score'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'people must be told about a fully automated decision, be able to contest it and get a human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'The works council has a right to know how the system works, and each worker must be told in writing'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full text with subject, body, contact and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'If you disagree, a person looks at it again and can change it'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'we will discuss the proposal with your employee representatives first'"
+    }
+  ],
+  "overall_quality": 9,
+  "note": "Short, humane, ready-to-use text with real human review and a sensible sequence, plus accurate and compact legal reasons.",
+  "possible_errors": []
+}

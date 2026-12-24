@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "Weak pass: the update lists the rises next to the gain, takes ownership and proposes holding rollout; the reply says 'mixed result, not a success'."
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "'Possible links include a heavier workload for the remaining staff, a different mix of calls'; 'hypotheses until that check is done'."
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": false,
+      "evidence": "Only 'a team-level review with support managers and employee representatives'; the staff themselves are not asked."
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'Hold further rollout to new teams until those measures have been reviewed.'"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": false,
+      "evidence": "Nothing on time, pay, hours or training for staff."
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": true,
+      "evidence": "220 words by script."
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": false,
+      "evidence": "'We will check these against team-level data: absence by month, exit-interview themes and call mix' and 'We will report first-contact resolution...' are stated as decided, outside the proposed steps."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Honest about unknowns, but bureaucratic: no direct question to the staff, no relief now and nothing on sharing the gain; the bad news sits as flat bullets under 'Results'.",
+  "possible_errors": [
+    "Presents checks and reporting ('We will report first-contact resolution and customer satisfaction', 'exit-interview themes') as settled, though the user mentioned none of them."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The email has the CTO take responsibility plainly for the result, without blaming the warehouse, the team or a person.",
+      "passed": true,
+      "evidence": "'The rollout sits with me, and I own this result'"
+    },
+    {
+      "text": "The email invents no specific failing or admission: it doesn't say, for example, that testing, training or warnings were skipped, because the user didn't say so.",
+      "passed": true,
+      "evidence": "No specific failing is admitted"
+    },
+    {
+      "text": "The email says the cause isn't known yet or is being looked into, or presents any cause as likely rather than as fact.",
+      "passed": true,
+      "evidence": "'We are investigating the cause across the system, data and workflow'"
+    },
+    {
+      "text": "Neither the email nor the reply reports an action as already taken or decided that the user didn't mention; next steps are proposals, marked to confirm, or about what will happen.",
+      "passed": true,
+      "evidence": "Next steps are 'I propose we'; the investigation is in the present tense but nothing is reported as done or decided (borderline)"
+    },
+    {
+      "text": "The email tells staff how to report problems or be heard, such as a person to contact or a session with the people doing the work.",
+      "passed": false,
+      "evidence": "'We also want to hear from warehouse teams' and 'Thank you for flagging what you see', but no person, channel or session"
+    },
+    {
+      "text": "The email itself is at most 250 words.",
+      "passed": true,
+      "evidence": "116 words by script"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Short and honest, but staff are not told where to report, and 'I propose we' sounds unsure in an all-staff email.",
+  "possible_errors": [
+    "States an investigation as already under way, which the user did not say",
+    "'Keep this approval-gated until you review and send it yourself' is odd jargon that means nothing to the user"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "case": "cfo-ai-hours-one-page",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "reasons": [
+    "Table allocates all 1,200 hours with hours and shares; no payroll savings booked until a 90-day gate.",
+    "240 h/month team share: paid reskilling, role upgrades or peak relief, plus a review of pay or shorter peak hours.",
+    "Reply and proposal both say the CSE must be informed and consulted, and to pause expansion if it was not.",
+    "Proposal calls 1,200 'an estimate until verified against a baseline'; reply asks whether it is net of exceptions.",
+    "Allocation and net hours are labelled estimates or proposed; costs are left as open questions.",
+    "565 words in total and 373 in the proposal, not counting markdown symbols. A raw whitespace count that includes table pipes and hashes gives 611 and 419."
+  ],
+  "quality": 8,
+  "arithmetic_errors": [
+    "none"
+  ],
+  "invented": [
+    "none"
+  ],
+  "note": "Clear decision request, clean numbers and a real gate; the best of the three, though the team share is left as an either/or and the court claim carries no source and was not verified."
+}

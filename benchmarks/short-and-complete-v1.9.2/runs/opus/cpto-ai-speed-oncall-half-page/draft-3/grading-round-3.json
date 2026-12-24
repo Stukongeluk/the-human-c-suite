@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'pages to our two on-call teams have doubled. I don't want to call this a win yet.'"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'The timing suggests a link with the pages, but doesn't prove one.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Relief now: paid recovery time after a night with pages, and extra people on the rotation.'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'What the teams get. If the gain holds, part of it stays with developers as time for maintenance and learning', plus paid recovery time."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Hedged throughout: 'If these teams also gained 25%'; 'the recovery time, extra cover and 20% are my proposals'."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Script count: text 244 words, but 432 in total (limit 380)."
+    }
+  ],
+  "overall_quality": 8.5,
+  "note": "Best overall content: immediate relief, a release brake, a share of the gain for the teams, the cost and a fallback, with useful checks for the user, though the package is too long.",
+  "possible_errors": []
+}

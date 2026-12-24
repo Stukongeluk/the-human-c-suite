@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours per use (350/250/250/200/150) summing to 1,200; 'to book no payroll saving now'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back: about 3 hours per person | 150' and 'Paid training and moving into new work | 250'."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'French law requires the works council (CSE) to be consulted'; 'bring this split to the CSE as a proposal it can change'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'It is an estimate until we have measured it.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "The split is labelled 'proposed starting split'; measurement, CSE status and costs are asked for, not assumed."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "333 words in total, proposal 287."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Tight, easy page that gives the team time back, protects controls and warns that courts have stopped even pilots; it has no measure per use and only asks for the cost figure.",
+  "possible_errors": []
+}

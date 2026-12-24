@@ -1,0 +1,25 @@
+{
+ "total_tokens": 45988,
+ "usage": {
+  "input_tokens": 40543,
+  "output_tokens": 5445,
+  "thinking_tokens": 3940,
+  "cache_read_tokens": 57200,
+  "total_tokens": 45988
+ },
+ "duration_seconds": 51.096902,
+ "wall_seconds": 55.1,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cfo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "invoice-ai-capacity-proposal.md"
+ ],
+ "denied_actions": null
+}

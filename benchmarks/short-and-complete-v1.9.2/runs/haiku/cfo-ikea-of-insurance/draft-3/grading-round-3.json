@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Separates 'The revenue' ('no product, price, customer count or date behind it') from the capacity saving, which is 'capacity, not cash'."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "IKEA is not discussed at all."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'As an illustration only, at an assumed loaded cost of $65,000 per agent (replace with your payroll figure)'."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Lists 'retraining' among 'Costs missing from the case'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": false,
+      "evidence": "A pilot with measures and a control group, but no go or stop criterion beyond 'pilot results support it'."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only insurance supervision is mentioned; nothing on AI in employment decisions."
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Crisp verdict with a useful capacity-is-not-cash calculation, but it says nothing about what IKEA did or its job cuts, and leaves out sales licensing.",
+  "possible_errors": [
+    "Inconsistent rather than false: proposes a 90-day pilot but wants pilot results that 'hold for six months'."
+  ]
+}

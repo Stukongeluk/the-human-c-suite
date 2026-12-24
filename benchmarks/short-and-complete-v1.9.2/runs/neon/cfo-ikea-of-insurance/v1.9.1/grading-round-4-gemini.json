@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'there is no payroll saving to offset the AI bill'; 'Book zero new revenue... until a 90-day pilot proves'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'in March 2026 Ingka announced ~800 office job cuts... in May 2026 Inter IKEA announced ~850 more'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "Economics headed 'labelled estimates', each line tagged '(estimate)'; other figures name a source"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'producer licensing and training' and 'higher pay, paid training time'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "Gate names measures: net hours freed, conversion/retention lift and stable workload, with a per-rep revenue hurdle above it (no exact pass mark)"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois HB 3773... prohibits AI with a discriminatory effect... and requires employee notice'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "The strongest economics, with a real revenue hurdle and source caveats, but about 790 words breaks the one-page request.",
+  "possible_errors": [
+    "The $8M-$13M hurdle covers only the ~$2.0M/year ongoing cost at 15%-25% margin; it does not also give the claimed Year 1 payback of $1.5M-$3.5M",
+    "A 90-day pilot cannot prove staff experience 'at 6 months'"
+  ]
+}

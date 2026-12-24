@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "Both figures lead, with a hold on plans built on the 25%"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'are likely outpacing code review'; 'We will test this against our incident logs'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Relieve on-call strain now: Pause non-urgent feature work... guarantee rest after callouts'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'paid learning time and technical-debt work, and review pay for heavier on-call duty'"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause marked as likely; actions are proposals"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": true,
+      "evidence": "Text 239 words, total 248 by script"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Strong relief and gain-sharing with the decision up front, but dense paragraphs, spelled-out terms and a legal bullet make it heavier than needed.",
+  "possible_errors": []
+}

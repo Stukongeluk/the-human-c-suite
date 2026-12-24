@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Three separate claims; approve the pilot 'and not the revenue target'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "Discusses IKEA's low-price model only; no job cuts or warning"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "No outside figures; revenue to be labelled 'an estimate until a test has run'"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "The cost list covers AI, integration, controls and reviewers, not retraining, licensing or higher pay"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'a 90-day pilot in one state, with measures agreed in advance... Scale only if those hold'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only insurance supervision in Texas and Illinois; not AI in employment decisions"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "A solid framework that takes each claim in turn, compares options with doing nothing and has a gate, but no numbers, and it misses what IKEA actually did with its call-centre staff.",
+  "possible_errors": [
+    "Reads the IKEA analogy only as low price and self-service, missing the reskilling of call-centre staff that the CEO's slogan most likely refers to"
+  ]
+}

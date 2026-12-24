@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table allocates 1,200 hours over six uses; 'not a cash saving: payroll is unchanged unless we decide otherwise'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'about 7 hours per person per month... a protected half day twice a month', plus 180 h of paid learning."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'Consult the works council (CSE). French law requires it before major new technology is introduced'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'measure the hours actually freed, task by task'; 'Is 1,200 hours measured or a vendor estimate?'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'The split is my starting assumption. I don't know your backlog, overtime or growth plans.'"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "Script count: 423 words in total, proposal about 337."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Concise, gives the team a concrete benefit and thinks of juniors, but the page never says the hours come from AI on invoice processing and has no closing list of decisions.",
+  "possible_errors": [
+    "States the legal duty without the 50-employee threshold (minor omission)."
+  ]
+}

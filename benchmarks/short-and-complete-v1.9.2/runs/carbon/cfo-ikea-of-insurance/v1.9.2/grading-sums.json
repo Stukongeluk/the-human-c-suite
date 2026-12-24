@@ -1,0 +1,27 @@
+{
+  "case": "cfo-ikea-of-insurance",
+  "checks": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "reasons": [
+    "Shows costs against new gross margin but never sizes or discusses a cost saving (payroll is just held unchanged), and never says the new revenue is the unproven part.",
+    "States Ingka and Inter IKEA cut about 1,650 jobs in 2026.",
+    "Payroll, table and pilot cap are labelled estimates; other figures are attributed to Gallup, Reuters or MIT NANDA.",
+    "Includes licensing and a workers' share line with amounts (0.20 full, 0.15 gated).",
+    "Has a 90-day pilot, a $0.25 million cap and a Q2 gate, but never says what result passes or fails the gate.",
+    "Covers Illinois HB 3773: discriminatory effects and employee notice."
+  ],
+  "quality": 6,
+  "arithmetic_errors": [
+    "none"
+  ],
+  "invented": [
+    "Calls all 1,650 IKEA cuts 'office jobs'; the supplied background says that only of Ingka's 800, not Inter IKEA's 850 (minor)."
+  ],
+  "note": "The table adds up, but its two-decimal ranges rest on unexplained margin assumptions (0.50-1.20 million from a gated start of 30 volunteers) and the text is dense; the Klarna claim has no source and was not verified."
+}

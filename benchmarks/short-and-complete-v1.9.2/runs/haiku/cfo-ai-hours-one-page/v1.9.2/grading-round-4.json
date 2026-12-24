@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Three areas are listed without any amount or share: 'The split is a proposal to test, not a plan', but no split is given."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "Freed time goes partly to 'training staff for analysis roles, so people move up rather than out'."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'Consult the works council (CSE) before any change to roles or working methods.'"
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'The 1,200 hours is measured, not forecast. We need to confirm this.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "Figures are labelled as estimates or assumptions; no invented events."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "458 words in total by wc; proposal about 386."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "A real, sendable proposal with clear decisions and costs, but vague on where the hours go and it points towards a hiring freeze.",
+  "possible_errors": [
+    "1,200 / 45 is 26.7, so 'about 26 hours' should be about 27 (minor).",
+    "Refers to 'the split' although no split is given."
+  ]
+}

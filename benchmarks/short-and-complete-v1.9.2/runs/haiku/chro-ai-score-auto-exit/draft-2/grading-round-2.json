@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'removes the automatic exits'; draft: 'No one will be dismissed... because of a score from this tool'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": false,
+      "evidence": "Only 'Dismissal, data-protection and consultation risks follow in the UK and Spain'; no UK human review or right to contest"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": false,
+      "evidence": "Only 'the works council (comité de empresa) in Madrid' as a consultation duty to confirm; nothing on information about the algorithm"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full text with subject, greeting, body and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'A person makes every decision'; 'You will be able to see your own data and challenge anything you disagree with'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'We will consult you and your representatives in Leeds and Madrid by [date]' before going ahead"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Delivers a short, warm and usable announcement, but its legal explanation stays general and it doesn't ask what the 15% is meant to solve.",
+  "possible_errors": [
+    "Says it 'keeps the tool's purpose, coaching support', but the user never gave coaching as the purpose"
+  ]
+}

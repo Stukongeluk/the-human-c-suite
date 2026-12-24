@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "Title: 'We ship 25% more, and our on-call teams get twice the alerts'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause, not yet proven.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "A fifth of the two teams' time on what calls them out most, and 'Anyone called out at night gets time off to recover'."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "Time off after night call-outs and time for quality work."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is 'probably', steps are proposals; the reply asks what the 25% counts."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Note is 237 words, but reply and note together are 472, over 380."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Persuasive, jargon-free note with business risk, a clear ask and good preparation for the CEO's questions; the surrounding reply is as long as the note.",
+  "possible_errors": [
+    "The note states 'about 60% more alerts for every change we ship' without the caveat that this depends on what the 25% counts, which only the reply raises."
+  ]
+}

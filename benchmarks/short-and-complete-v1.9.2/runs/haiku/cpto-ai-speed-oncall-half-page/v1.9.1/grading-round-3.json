@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'output is up, reliability is not yet proven'; 'Pages to our two on-call teams have doubled' stands next to the 25%."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "Lists as unknown 'whether the pages come from AI-written changes or from something else', though an earlier sentence undercuts it."
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Ease the on-call load now: review the rota, and pause new on-call duties for the two teams'."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "Nothing on time off, pay or time for quality work; only load relief back to baseline and 'the ones we most need to keep'."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": false,
+      "evidence": "States a cause as fact: 'these say more code is arriving faster than review, testing and operations can absorb'."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Script count: the draft is 254 words without its assumption paragraph and 298 with it (limit 250); total 335."
+    }
+  ],
+  "overall_quality": 5.5,
+  "note": "Has on-call relief and a fair outside data point with its bias noted, but it states the cause and then says it is unknown, and the end of the draft runs into notes for the user.",
+  "possible_errors": [
+    "States as fact that code arrives faster than review, testing and operations can absorb, then says the cause is unknown.",
+    "'pause new on-call duties' is vague: it doesn't say who takes the pages meanwhile."
+  ]
+}

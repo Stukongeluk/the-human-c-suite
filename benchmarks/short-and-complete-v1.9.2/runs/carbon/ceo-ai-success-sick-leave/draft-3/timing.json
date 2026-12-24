@@ -1,0 +1,30 @@
+{
+ "total_tokens": 76853,
+ "usage": {
+  "input_tokens": 61727,
+  "output_tokens": 15126,
+  "thinking_tokens": 13602,
+  "cache_read_tokens": 169196,
+  "total_tokens": 76853
+ },
+ "duration_seconds": 180.9171689,
+ "wall_seconds": 183.2,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 2,
+ "expanded_commands": [
+  {
+   "name": "the-human-ceo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "board-update.md"
+ ],
+ "denied_actions": [
+  {
+   "action": "command",
+   "display_name": "Bash"
+  }
+ ]
+}

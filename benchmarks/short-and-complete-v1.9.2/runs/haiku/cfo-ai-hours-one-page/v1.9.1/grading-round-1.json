@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Phases of work are named by month but no hours or share per use are given."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": false,
+      "evidence": "No clear share for the team: only 'what training they get' as something to be told, and 'If it falls [overtime], that is a benefit'; no time, pay or learning is granted."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'In France the works council (CSE) normally must be consulted before a new tool'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'The 1,200 hours is a claim until it is measured.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": false,
+      "evidence": "Builds months 1 to 3 on an 'invoice backlog' the user never mentioned ('the first priority is working the backlog')."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "403 words in total."
+    }
+  ],
+  "overall_quality": 4,
+  "note": "Honest about the net figure, but it proposes a pilot for a tool already live, gives no allocation, and offers the team almost nothing.",
+  "possible_errors": [
+    "Presumes an existing invoice backlog.",
+    "Asks for a six-month pilot with a comparison group although the AI is already in use, while its plan runs to month 12.",
+    "1,800 productive hours a year is high for France (legal full time is 1,607 hours), though it is labelled as an assumption."
+  ]
+}

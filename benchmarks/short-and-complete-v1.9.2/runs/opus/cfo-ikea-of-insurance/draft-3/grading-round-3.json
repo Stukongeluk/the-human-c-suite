@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'\"big new revenue\" has no number behind it'; the saving from not refilling jobs is a separate, 'quieter way to pay for it'."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts in March 2026'."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'my assumptions, to replace with yours'; IKEA figures linked."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'training $0.6m', 'paid training and licence fees, higher pay for advisers'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'Continue if... margin per adviser is on course for $32,000' and 'Stop if customers can't easily reach a person, or sales depend on pressure'."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois requires you to tell employees when AI is used in decisions such as promotion or dismissal, and bans discriminatory effects.'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Break-even framing avoids guessing sales, with explicit continue and stop tests, a fair offer to staff and two sharp questions for the CEO; the arithmetic in prose takes effort.",
+  "possible_errors": [
+    "Small: 176 policies a year is about 3.4 a week over 52 weeks; 'four a week' only holds after allowing for leave."
+  ]
+}

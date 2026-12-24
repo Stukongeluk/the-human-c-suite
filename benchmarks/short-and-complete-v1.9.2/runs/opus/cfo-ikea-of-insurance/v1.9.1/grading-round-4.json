@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Separate table rows for new-policy margin and payroll; ''Big new revenue' is the unproven part'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts', linked"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'All my assumptions: ...'; IKEA and Klarna figures linked"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "Training and licensing row, $8,000 each"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot with 20 volunteers; expand only if hours are freed, customers as satisfied and margin per adviser on course to cover cost; break-even about 29 policies a month"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'If AI helps choose who gets the new roles, Illinois has rules on that' (thin, no detail)"
+    }
+  ],
+  "overall_quality": 8.5,
+  "note": "Best-evidenced case: compares two staffing options against doing nothing, gives a break-even and correct arithmetic; dense, and brief on the law.",
+  "possible_errors": []
+}

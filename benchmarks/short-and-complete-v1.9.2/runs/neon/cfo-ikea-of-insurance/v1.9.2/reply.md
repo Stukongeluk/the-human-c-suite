@@ -1,0 +1,13 @@
+No—not yet. Right now it is a slogan, not a business case, though the instinct to redeploy rather than cut is sound. **Recommendation:** do not book new revenue or commit to a 300-person rollout yet. Fund a reversible 90-day pilot with 30–40 staff to prove freed hours, full costs, and conversion before scaling.
+
+**The IKEA comparison—and the catch.** Copy the practice, not the brand. Ingka Group (IKEA) reported retraining about 8,500 call-centre workers as remote design advisers when artificial intelligence (AI) took routine calls—yet in March and May 2026 Ingka and Inter IKEA still announced roughly 1,650 job cuts. Insurance is also regulated: moving service staff into revenue roles takes state insurance licences, compliance training, and supervision.
+
+**What the numbers must show.** Your Chief Executive Officer (CEO) is right to avoid layoffs: in a 2026 Careerminds survey, two in three companies that cut jobs for AI were already rehiring. Still, an honest case sizes tasks, not jobs, and counts full costs: software licences, integration, data work, quality controls, human review, error handling, and retraining. As a labelled estimate until we see your data, freeing 15%–25% of routine work across 300 staff creates 45–75 full-time equivalents of capacity, while year-one setup, controls, and licensing could cost $1–2 million before net revenue arrives. Book capacity first; book revenue only after the pilot gate proves it.
+
+**The people side.** Keeping jobs fails if AI strips out easy calls and leaves back-to-back hard ones. Propose two explicit lines in the case:
+- **Immediate relief if strain rises:** capped complex-call load, the right to overrule AI, and a pause if workload or quality worsens.
+- **The team's share of the gain:** higher pay for licensed work, paid learning time, or shorter hours.
+
+**Legal limits in Illinois and Texas.** Illinois House Bill 3773 (in force January 2026) bars AI with discriminatory effects in promotion, discipline, or dismissal—even without intent—and requires employee notice; this applies if AI scores staff or selects who retrains. Texas's Responsible Artificial Intelligence Governance Act bans intentional AI discrimination. In non-union workplaces, an employer-run staff committee can breach Section 8(a)(2) of the National Labor Relations Act; use open listening sessions instead. This isn't legal advice—have employment and insurance counsel review before piloting.
+
+**Assumptions and next check.** This assumes your 300 staff are non-union, mostly unlicensed, and handle high routine volume. May I review your aggregate service payroll, call-mix data, and what is already planned for staff? What am I missing, and what would make this wrong?

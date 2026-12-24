@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'That is not yet a net productivity gain'; both figures are in the first sentence"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'some of the speed... is likely being paid back in production instability'; 'Verify the cause'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Protect the two on-call teams now... clear noisy alerts, and ensure recovery time after heavy shifts'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "Recovery time and fix time are offered as relief only; nothing says what engineers get out of the 25% gain"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause is marked likely, steps are proposals, and no failing is stated"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Document 275 words, reply 356, together 631 by script"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Sound advice and relief, but over length, with a reply that repeats the note and no clear decision for the CEO.",
+  "possible_errors": [
+    "The note gives the CEO one explanation only; other causes such as traffic growth are missing"
+  ]
+}

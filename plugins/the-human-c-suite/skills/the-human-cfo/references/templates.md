@@ -11,7 +11,7 @@
 
 ## 1. Savings model: net, by quarter
 
-Compute it in code or a spreadsheet with formulas, label every estimate, and show the same table for every option, including "do nothing".
+Compute it in code or a spreadsheet with formulas if that runs without asking for permission, and otherwise twice by hand. Label every estimate, and show the same table for every option, including "do nothing".
 
 ```markdown
 | Line | Q1 | Q2 | Q3 | Q4 | Year 2 | Source / assumption |

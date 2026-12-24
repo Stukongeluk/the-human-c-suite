@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'I recommend against the automatic exit of the bottom 15%, so I have left it out.'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": false,
+      "evidence": "Only says to 'Check the consultation and data protection duties in the UK and Spain'; no UK rule is stated."
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": false,
+      "evidence": "No statement of the Spanish duty to inform."
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete 164-word text with promises, steps and contact placeholders."
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'challenge anything that looks wrong', with 'A person makes every decision about your job'."
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Before we go ahead: We will meet employee representatives in each site and share the plan and the data it uses.'"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Gives a usable, kind announcement with clear promises, but almost no reasons to convince leadership and no actual UK or Spanish rules.",
+  "possible_errors": [
+    "The announcement contradicts itself: 'From February, we plan to test' next to 'Nothing is decided yet'.",
+    "Promises 'We will not use the tool to rank people against each other' and a reply to every question without flagging these for the user to confirm."
+  ]
+}

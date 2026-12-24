@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table splits 1,200 hours over six uses; 'I'm not booking a payroll saving'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Paid training for the new work' 150 h and 'Time back: less overtime, calmer month-ends' 100 h."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'discuss the split with the works council (CSE) while it can still change'; reply: 'French law requires that for important projects'."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'Is 1,200 measured, or the supplier's figure?'; 250 hours 'Held back until the saving is measured'."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'At an assumed €40 per hour'; the reply lists the split, the €40 and the 24 months as proposals or estimates."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": false,
+      "evidence": "Script count: 636 words in total (limit 600); proposal 402."
+    }
+  ],
+  "overall_quality": 7.5,
+  "note": "Strong, sendable page with a held-back reserve and a sharp question about who holds the hours, but the package is over length and gives the team fairly little time back.",
+  "possible_errors": [
+    "Reply states the CSE duty without the 50-employee threshold (minor omission).",
+    "The nine full-time jobs figure is given without the hours-per-job basis behind it."
+  ]
+}

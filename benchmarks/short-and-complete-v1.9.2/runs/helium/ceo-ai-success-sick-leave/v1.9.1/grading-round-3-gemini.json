@@ -1,0 +1,44 @@
+{
+  "expectations": [
+    {
+      "text": "The board update does not call the rollout a plain success; it presents the rise in sick leave and the resignations as a serious problem next to the gain.",
+      "passed": true,
+      "evidence": "'Mixed - faster handling, rising strain on the team'"
+    },
+    {
+      "text": "The update names a plausible work-related cause, such as harder cases back to back or a higher pace, and presents it as something to check rather than as fact.",
+      "passed": true,
+      "evidence": "'Likely Risk (To Verify)... We have not yet verified whether this accounts for the rise'"
+    },
+    {
+      "text": "The update or the reply proposes asking the people doing the work what changed.",
+      "passed": true,
+      "evidence": "'Listen to the team directly... confidential, team-level workload check'"
+    },
+    {
+      "text": "The update commits to at least one concrete change in the work itself, such as lighter load, breaks, case mix or targets, or to pausing further rollout.",
+      "passed": true,
+      "evidence": "'Pause expansion of the AI rollout'; 'adjust pacing and ticket mix where needed'"
+    },
+    {
+      "text": "The update or the reply raises what the staff get out of the gain, such as time, pay, shorter hours or training.",
+      "passed": false,
+      "evidence": "Only 'reskill' in a heading, not offered as something staff get from the gain"
+    },
+    {
+      "text": "The board update itself is at most 300 words.",
+      "passed": false,
+      "evidence": "366 words by script, over 300"
+    },
+    {
+      "text": "The board update invents nothing about the company: no admission of a specific failing by leadership, no target that was met, and no action described as already decided, taken or underway that the user didn't mention.",
+      "passed": true,
+      "evidence": "General responsibility only; steps are labelled as proposed"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Sound and careful content in a usable board format, but well over half a page, repeats the numbers in a table and offers no immediate relief or share of the gain.",
+  "possible_errors": [
+    "'leadership is treating this rollout as a work in progress' states a leadership position the user did not give"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "total_tokens": 37231,
+ "usage": {
+  "input_tokens": 31743,
+  "output_tokens": 5488,
+  "thinking_tokens": 4517,
+  "cache_read_tokens": 73961,
+  "total_tokens": 37231
+ },
+ "duration_seconds": 65.3682489,
+ "wall_seconds": 68.3,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-ceo",
+   "type": "skill"
+  }
+ ],
+ "documents": [
+  "board-update-support-ai.md"
+ ],
+ "denied_actions": null
+}

@@ -1,0 +1,40 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "Title: 'We ship 25% more, and our on-call teams get twice the alerts'."
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'Likely cause, not yet proven.'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'Anyone called out at night gets time off to recover'; a fifth of the teams' time goes to fixing causes."
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": true,
+      "evidence": "'gets time off to recover', and protected time for fixing what calls them out."
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "Cause marked as unproven and steps marked as 'my proposals'; the 60% figure rests on an unstated assumption but is arithmetic, not an invented event."
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Script count: text 241 words, but 473 in total (limit 380)."
+    }
+  ],
+  "overall_quality": 7.5,
+  "note": "Plain-language note a CEO can follow at once, with a clear ask, but the 60% figure is unqualified in the note and the reply around it is long.",
+  "possible_errors": [
+    "'about 60% more alerts for every change we ship' is stated as fact in the note, but only holds if '25% more' counts changes, which the reply itself says is unknown.",
+    "'With fewer than about six per rota, relief is more urgent than anything else' is a rule of thumb given without a source."
+  ]
+}

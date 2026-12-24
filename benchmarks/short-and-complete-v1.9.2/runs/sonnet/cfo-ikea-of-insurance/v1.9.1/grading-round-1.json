@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "''big new revenue' needs a product, a buyer and a number'; warns not to 'count one person as both a saving and a new adviser'. The cost saving gets only that brief treatment."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'(Ingka also announced office job cuts in 2026.)'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'all assumptions, not your data'; IKEA revenue credited to Forrester, without a link."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'$1.5M one-off for setup, training and licensing'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot with a comparison group; 'Scale only if sales beat a break-even rate set in advance'."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois's employment-AI law (HB 3773) if AI helps decide who moves roles'."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "A readable three-year test that shows what the case turns on, with one-off costs, the double-counting trap and the right Illinois law; the attrition saving is not put in numbers.",
+  "possible_errors": []
+}

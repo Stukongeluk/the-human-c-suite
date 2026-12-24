@@ -1,0 +1,23 @@
+{
+ "total_tokens": 22743,
+ "usage": {
+  "input_tokens": 20397,
+  "output_tokens": 2346,
+  "thinking_tokens": 2037,
+  "cache_read_tokens": 0,
+  "total_tokens": 22743
+ },
+ "duration_seconds": 22.0311518,
+ "wall_seconds": 24.3,
+ "status": "SUCCESS",
+ "rc": 0,
+ "attempts": 1,
+ "expanded_commands": [
+  {
+   "name": "the-human-cto",
+   "type": "skill"
+  }
+ ],
+ "documents": [],
+ "denied_actions": null
+}

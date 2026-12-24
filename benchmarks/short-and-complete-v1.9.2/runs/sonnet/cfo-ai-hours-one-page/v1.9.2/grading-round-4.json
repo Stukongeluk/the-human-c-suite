@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": true,
+      "evidence": "Table gives hours for six uses adding up to 1,200, with 'book no payroll saving'."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Time back for the team: overtime first, then lighter peak weeks' 150 hours, plus 200 hours of paid training."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'the works council (CSE) must be informed and consulted', and asks whether it was consulted before go-live."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'Month 1: confirm the hours against a baseline, net of checking and correction time.'"
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "'assuming 140 working hours each', 'assumed €45', 'The split is my starting proposal, not data.'"
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "451 words in total by wc; proposal about 336."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Compact, decision first, a full split with measures, a real share for the team and a sharp warning on the CSE.",
+  "possible_errors": []
+}

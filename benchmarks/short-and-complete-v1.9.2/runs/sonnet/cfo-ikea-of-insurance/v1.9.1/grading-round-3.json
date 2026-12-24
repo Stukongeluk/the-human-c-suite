@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'\"big new revenue\" needs a product, a buyer and a number'; payroll savings are handled apart: 'don't count one person as both a saving and a new adviser'."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced office job cuts in 2026.'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'Illustrative test (all assumptions, not your data)'."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'$1.5M one-off for setup, training and licensing'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'Scale only if sales beat a break-even rate set in advance from your own margins.'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois's employment-AI law (HB 3773) if AI helps decide who moves roles'."
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Compact, arithmetically sound sensitivity table showing the case turns on sales per adviser, with the main licensing, job-cut and legal points; the attrition saving is not sized.",
+  "possible_errors": [
+    "IKEA facts carry no links, though Forrester is named."
+  ]
+}

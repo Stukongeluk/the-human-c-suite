@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't let a score dismiss anyone... I haven't announced that'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'significant automated decisions need notice, a chance to contest and human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'the works council is entitled to the algorithm's rules'; 'workers must be told in writing'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full announcement with subject, body and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'be able to challenge them with a person'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Before any use, we will consult employee representatives in Leeds and Madrid'"
+    }
+  ],
+  "overall_quality": 8.5,
+  "note": "Short, warm, ready to paste and strong on staff rights, with precise legal references; those lines are compressed.",
+  "possible_errors": [
+    "Could not verify within the folder: 'Royal Decree 723/2026' as the source of the written-information duty"
+  ]
+}

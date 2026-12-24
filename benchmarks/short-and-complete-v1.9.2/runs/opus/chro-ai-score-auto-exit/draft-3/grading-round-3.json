@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce automatic exits'; the text says 'No one loses their job because of a score or a ranking.'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'a significant decision without meaningful human involvement requires telling people, letting them respond and contest it, and human review'."
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'The works council can ask how the tool works, and each worker must be told about it in writing.'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Complete 208-word text with subject, proposal, open points and how to respond."
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'challenge any you think are wrong. A person reviews it and can change it.'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Brief representatives first, then managers'; 'Nothing starts until we have heard from you and your representatives.'"
+    }
+  ],
+  "overall_quality": 9,
+  "note": "Short, warm, ready-to-use proposal with fairness testing and a share of saved time, backed by accurate UK and Spanish reasons.",
+  "possible_errors": [
+    "Debatable advice, not a factual error: 'If the 15% is a savings target, tell staff nothing yet' sits badly with informing representatives early."
+  ]
+}

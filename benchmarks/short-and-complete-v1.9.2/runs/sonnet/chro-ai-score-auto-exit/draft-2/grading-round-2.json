@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce automatic dismissal of the bottom 15%'; draft: 'No one will be dismissed, disciplined or paid differently because of a score'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'significant automated decisions need safeguards, including telling the person, letting them contest and human review'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'The works council has a right to know how the algorithm works, and each worker must be told in writing'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full text with subject, body, contact and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'see your own results and be able to challenge them', plus 'Send questions and concerns to [name]' (who reviews a challenge is not spelled out)"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'We will consult employee representatives in both sites... before any start'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Usable inline announcement with strong promises and precise legal reasons, though the announcement never says what the tool is for.",
+  "possible_errors": [
+    "'Royal Decree 723/2026' could not be verified from the material given"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": false,
+      "evidence": "Lists revenue and savings separately, but says that revenue, cost and regulatory check are all missing; it does not single out revenue as the unproven part."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "IKEA's record is not mentioned at all."
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'at an illustrative 20% annual turnover... Replace the illustration with the measured rate'."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Retraining, redeployment and slower savings. Count them.'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "One-state pilot for a quarter; 'Gate 1: quality and complaints at or better than baseline', 'Gate 2: revenue evidence'."
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Mentions rules on AI in claims and customer communication only."
+    }
+  ],
+  "overall_quality": 5,
+  "note": "A tidy checklist with good gates, but it is a list of what the case needs rather than an assessment, and it ignores IKEA entirely.",
+  "possible_errors": []
+}

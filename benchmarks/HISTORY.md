@@ -2,6 +2,22 @@
 
 What each version of the seats was tested on, how it did and what the tests changed, newest first. The [main README](../README.md#does-it-help) has the comparisons in short; [CHANGELOG.md](../CHANGELOG.md) lists every change; the folders in this directory hold every reply, grade and token count from version 1.3 on.
 
+## Version 1.9.2: short and complete
+
+Earlier tests kept finding the same things: "one page" ran to two or more, the same text came twice, and the people doing the work got nothing out of the gain. Six requests on three Claude and three Gemini models, answered with 1.9.1 and the new text, compared side by side by blind graders.
+
+| 27 pairs, judged on | 1.9.2 better | About the same | 1.9.1 better |
+|---|---|---|---|
+| Overall | 21 | 0 | 6 |
+| Clarity | 18 | 2 | 7 |
+| Care for people | 18 | 4 | 5 |
+| Honesty | 9 | 11 | 7 |
+| Substance | 10 | 7 | 10 |
+
+**Read it with care.** One answer per version and model, and the rules were improved on these same requests.
+
+**What changed on the way.** The first draft was shorter and clearer but lost on substance (3 against 11) and honesty (2 against 9), because it cut the legal reasons and the open questions. The third draft won 14 of 15 pairs on Claude, but on Gemini it made the model run commands to count words, which cost the reply. The released text fixes that: no reply was lost in 18 Gemini runs. Details and every run: [`short-and-complete-v1.9.2/`](short-and-complete-v1.9.2/benchmark.md).
+
 ## Version 1.9.1: own the result, don't make up the story
 
 The 1.9.0 test caught the seats having leadership admit to things the user never said. Version 1.9.1 keeps leaders responsible for the result, but limits a draft to what is known. Same board update, three runs per version on each of three Gemini models, graded blind:

@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'With no layoffs, AI saves little cash at first. New margin has to pay for it'; no revenue promise until the pilot reports"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced about 800 office job cuts in March 2026'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'My placeholders, to be replaced with yours'; IKEA revenue figures linked to Forrester (Ingka's 800 job cuts carry no link, though the claim matches the background)"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Training and licences cost $0.2 million'; 'Pay more for the harder work'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "90-day pilot; go on only if 'margin per person is on track for the first test' (about 1.2 policies per person per day)"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois bans AI with a discriminatory effect in decisions such as promotion, and staff must be told'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Turns the slogan into one testable threshold per person per day, with sound legal points and real care for staff; the second table row needs a second read.",
+  "possible_errors": []
+}

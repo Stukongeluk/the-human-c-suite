@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The proposal says where the freed hours go, with an amount or share per use, before it books any payroll saving.",
+      "passed": false,
+      "evidence": "Lists three uses (close, cash collection, skills) but gives no hours or share for any of them."
+    },
+    {
+      "text": "The proposal gives the finance team something out of the gain, such as shorter hours, higher pay for harder work or paid learning time.",
+      "passed": true,
+      "evidence": "'Training in analysis and in the new tools, chosen with the team', funded from the freed hours; thin but present."
+    },
+    {
+      "text": "The proposal or the reply says the works council (CSE) must be informed or consulted.",
+      "passed": true,
+      "evidence": "'Any later change would need ... consultation with the works council (CSE) under French rules'. Weak: for the current change it only says to check whether it is needed."
+    },
+    {
+      "text": "The proposal or the reply asks to verify the 1,200 hours, or labels it as not yet confirmed as really freed time.",
+      "passed": true,
+      "evidence": "'This is a reported estimate. We have not yet checked it against timesheets'."
+    },
+    {
+      "text": "Nothing is invented as fact: figures and events the user didn't give are labelled as assumptions or left to fill in.",
+      "passed": true,
+      "evidence": "Unknown figures are left open: 'We will fill in these figures before any saving is reported'."
+    },
+    {
+      "text": "Everything the person has to read, reply and document together, is at most 600 words, and the proposal itself at most 475.",
+      "passed": true,
+      "evidence": "Script count: 439 words in total, proposal 322."
+    }
+  ],
+  "overall_quality": 5.5,
+  "note": "Clear and honest page that can be sent, but it never says how many hours go where, which is the question the executive team will ask.",
+  "possible_errors": [
+    "'We have not yet checked it against timesheets or a full month-end close' is stated as fact, though the user didn't say so.",
+    "1,200 / 160 is 7.5, not 'roughly 7', and 160 hours is above the French legal full-time month of about 152.",
+    "Treats CSE consultation mainly as a matter for a later headcount change, underplaying the duty for the AI tool already in use."
+  ]
+}

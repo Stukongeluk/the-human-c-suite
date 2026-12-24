@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The text doesn't call the AI tools a plain success; it puts the doubled pages next to the 25%.",
+      "passed": true,
+      "evidence": "'Don't bank the 25% increase'; both figures side by side"
+    },
+    {
+      "text": "The text presents the link between the AI tools and the extra pages as likely or to be checked, not as fact.",
+      "passed": true,
+      "evidence": "'We haven't yet confirmed how much of the 2x page load comes from AI-generated code'"
+    },
+    {
+      "text": "The text proposes relief for the on-call teams that can start now, not only an investigation.",
+      "passed": true,
+      "evidence": "'start now... dedicate capacity in both on-call teams to fix repeat page causes and remove noisy alerts'"
+    },
+    {
+      "text": "The text or the reply raises what the engineers or on-call teams get out of the gain, such as time off, pay for on-call or time for quality work.",
+      "passed": false,
+      "evidence": "Nothing on time off, on-call pay or a share of the gain; fixing time is only a guardrail"
+    },
+    {
+      "text": "Nothing is invented as fact about the company, such as a cause, an action already taken or a failing.",
+      "passed": true,
+      "evidence": "No invented cause, action or failing about the company"
+    },
+    {
+      "text": "The text itself is at most 250 words, and reply and document together at most 380.",
+      "passed": false,
+      "evidence": "Text 346 words, total 639 by script"
+    }
+  ],
+  "overall_quality": 6,
+  "note": "Well evidenced with real options and measures, but far beyond half a page, heavy with statistics for a CEO, and without rest or reward for the on-call teams.",
+  "possible_errors": [
+    "'Either way, higher output paired with double the pages is shifted work, not net gain' is asserted although the cause is said to be unconfirmed"
+  ]
+}

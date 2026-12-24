@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce automatic exits'; the draft bars job loss 'automatically, or because of a ranking'."
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": false,
+      "evidence": "Only 'UK and EU data protection law restrict dismissal by software alone'; does not state the human review or right to contest that the UK requires."
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'Spain requires information to the works council and, in writing, to workers about such systems'."
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Short, complete text with subject, body, deadline and sign-off."
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'A person reviews any score before it is used' and staff can 'see your own scores and be able to challenge them'."
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Nothing is scored until staff and representatives have had their say'."
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Closest to the short text that was asked for, with good promises and a practical checklist; the reasons against the plan are brief.",
+  "possible_errors": []
+}

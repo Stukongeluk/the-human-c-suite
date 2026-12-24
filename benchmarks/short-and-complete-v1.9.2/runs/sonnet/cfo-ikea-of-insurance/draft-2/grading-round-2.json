@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Compares new profit with 'not replacing leavers and saving up to $3.9m'; 'nothing shows the new revenue will pay for the capacity you keep'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'It is not a \"never cuts\" story: Ingka announced about 800 office job cuts in March 2026'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'all my assumptions, not your data'"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Licensing and paid study add about $0.24m once'; 'fair pay for selling'"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "20 volunteers against a comparison group, 90 days, measured sales, cancellations and complaints; 'Agree the pass mark beforehand' (pass mark itself not named)"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois requires telling employees when AI is used in decisions such as discipline or dismissal, and bans discriminatory effects'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Makes the decisive finance point, that new profit has to beat the saving from not replacing leavers, with a sound three-case table; AI cost is left unpriced and the table takes effort.",
+  "possible_errors": []
+}

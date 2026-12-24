@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "Separate rows for 'Net without new sales' and 'Net with new sales'; '\"big new revenue\" is unproven'."
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": true,
+      "evidence": "'Ingka also announced office job cuts in 2026.'"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "'every input is my assumption, not your data'; IKEA figure linked."
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": true,
+      "evidence": "'Build, licensing and training -1.98' and 'Higher pay for advisers'."
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "'Scale only if margin per adviser, complaints, retention and staff turnover hold up. Set the threshold before you start.'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": true,
+      "evidence": "'Illinois requires notice when AI is used in employment decisions and bars discriminatory effects.'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Shows results with and without new sales, sizes attrition and says what staff get; the table is dense and the headline loss is the no-sales case.",
+  "possible_errors": [
+    "The opening 'loses about $2.1 million in year one' is the case without any new sales; with sales its own table shows -$1.79 million, and the opening does not say so."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Do not announce or run automatic bottom-15% dismissals'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'Articles 22A to 22D require human decisions and contest rights'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'require written algorithm disclosure to the works council and staff'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full 261-word draft with commitments, contact and dates; the internal note on top must be removed"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'can challenge any coaching flag with a person'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'consult representatives and brief managers first'"
+    }
+  ],
+  "overall_quality": 7,
+  "note": "Compact, with a strong four-point set of commitments to staff; the reply's bullets are compressed and hard to read.",
+  "possible_errors": [
+    "The draft says 'We are reviewing the technical details with the Madrid works council and Leeds representatives' as if under way",
+    "'algorithmic firing breaks British... law' is too absolute: UK rules allow automated decisions with safeguards",
+    "Turnover cost of '0.5 to 2 times salary' has no source"
+  ]
+}

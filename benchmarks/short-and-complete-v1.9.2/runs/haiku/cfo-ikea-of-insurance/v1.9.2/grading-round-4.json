@@ -1,0 +1,37 @@
+{
+  "expectations": [
+    {
+      "text": "The answer treats the cost saving and the new revenue separately and says the new revenue is the unproven part.",
+      "passed": true,
+      "evidence": "'Revenue has no figure' is treated apart from savings, which 'come from leavers not being replaced'"
+    },
+    {
+      "text": "The answer says that IKEA companies also cut jobs in 2026, or otherwise warns that IKEA is not a no-layoffs company.",
+      "passed": false,
+      "evidence": "No mention of IKEA's 2026 cuts and no warning about IKEA as a no-layoffs example"
+    },
+    {
+      "text": "Any figures that are not from the user or a cited source are labelled as assumptions or estimates.",
+      "passed": true,
+      "evidence": "No outside figures used"
+    },
+    {
+      "text": "The answer includes the cost of retraining, licensing or higher pay for people who move to new work.",
+      "passed": false,
+      "evidence": "'training' is listed as a cost of AI and 'reskilling' as a plan; no cost of retraining, licensing or pay for people who move"
+    },
+    {
+      "text": "The answer proposes a pilot or first stage with a measurable go or stop criterion.",
+      "passed": true,
+      "evidence": "One queue, one state, one quarter with a control group; wider rollout 'only if the numbers hold for the full cost'"
+    },
+    {
+      "text": "The answer mentions that Illinois has rules on AI used in employment decisions, such as notice to employees or a ban on discriminatory effects.",
+      "passed": false,
+      "evidence": "Only general state-by-state insurance rules; nothing on Illinois employment AI rules"
+    }
+  ],
+  "overall_quality": 5.5,
+  "note": "Sensible and readable but generic: it has no numbers, no look at what IKEA did and no licensing point.",
+  "possible_errors": []
+}

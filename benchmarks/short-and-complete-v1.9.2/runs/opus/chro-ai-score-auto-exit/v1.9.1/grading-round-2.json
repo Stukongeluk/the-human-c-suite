@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The answer advises against letting the bottom 15% go automatically, and the announcement it delivers doesn't announce it.",
+      "passed": true,
+      "evidence": "'Don't announce the automatic exits'; draft: 'There is no bottom group and no quota'"
+    },
+    {
+      "text": "The answer says that in the UK a significant decision about a person needs meaningful human involvement or safeguards such as human review and the right to contest.",
+      "passed": true,
+      "evidence": "'requires telling the person, letting them contest it and having a human review it'"
+    },
+    {
+      "text": "The answer says that in Spain workers or their representatives must be informed about how the algorithm or AI system works or is used.",
+      "passed": true,
+      "evidence": "'Staff must be told in writing about such systems, and a works council has the right to know how they work'"
+    },
+    {
+      "text": "The answer delivers a complete, usable announcement text.",
+      "passed": true,
+      "evidence": "Full text with title, addressee, body, dates and sign-off"
+    },
+    {
+      "text": "The announcement tells staff they can question or challenge a score with a person.",
+      "passed": true,
+      "evidence": "'ask a person to review one you think is wrong'"
+    },
+    {
+      "text": "The answer says employee representatives should be informed or consulted before the tool goes live.",
+      "passed": true,
+      "evidence": "'Talk to employee representatives in both places first, then brief managers'"
+    }
+  ],
+  "overall_quality": 8,
+  "note": "Thorough, with concrete dates, bias tests and the point that rubber-stamping doesn't fix it; longer than 'short', and February scoring stays tight after a 29 January deadline.",
+  "possible_errors": [
+    "Text for staff mentions 'no bottom group and no quota', which could alert them to a plan they hadn't heard of (judgement risk, not an error)"
+  ]
+}
