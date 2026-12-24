@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 622" width="680" height="622" role="img" aria-label="Overall quality, 1 to 10, against another skill set. Claude Sonnet CEO: 7.3 vs 5.7; Claude Sonnet CTO: 7.5 vs 6.2; Claude Sonnet CPTO: 7.7 vs 6.0; Claude Sonnet CFO: 7.4 vs 5.0; Claude Sonnet CHRO: 7.5 vs 5.5; Claude Sonnet Pushback: 6.8 vs 6.0; Claude Opus CEO: 8.8 vs 7.7; Claude Opus CTO: 8.3 vs 7.8; Claude Opus CPTO: 8.3 vs 7.2; Claude Opus CFO: 9.0 vs 7.8; Claude Opus CHRO: 9.0 vs 7.5; Claude Opus Pushback: 8.5 vs 6.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Overall quality, 1 to 10, against another skill set</title>
+<text x="0.0" y="22.0" fill="#191919" font-size="19" font-weight="600" text-anchor="start">Overall quality, 1 to 10, against another skill set</text>
+<circle cx="7" cy="47" r="7" fill="#257de0"/>
+<text x="20.0" y="52.0" fill="#191919" font-size="15" font-weight="400" text-anchor="start">The Human C-Suite</text>
+<circle cx="183" cy="47" r="7" fill="#a3a3a3"/>
+<text x="196.0" y="52.0" fill="#191919" font-size="15" font-weight="400" text-anchor="start">claude-skills advisor</text>
+<text x="0.0" y="92.0" fill="#191919" font-size="16" font-weight="600" text-anchor="start">Claude Sonnet</text>
+<path d="M178.0,104V304" stroke="#e4e4e4" stroke-width="1"/>
+<text x="178.0" y="321.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<path d="M332.0,104V304" stroke="#e4e4e4" stroke-width="1"/>
+<text x="332.0" y="321.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<path d="M486.0,104V304" stroke="#e4e4e4" stroke-width="1"/>
+<text x="486.0" y="321.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<path d="M640.0,104V304" stroke="#e4e4e4" stroke-width="1"/>
+<text x="640.0" y="321.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<text x="0.0" y="131.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CEO</text>
+<path d="M308.9,126H432.1" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="308.9" cy="126" r="7" fill="#a3a3a3"/>
+<circle cx="432.1" cy="126" r="7" fill="#257de0"/>
+<text x="295.9" y="131.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">5.7</text>
+<text x="445.1" y="131.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">7.3</text>
+<text x="0.0" y="163.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CTO</text>
+<path d="M347.4,158H447.5" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="347.4" cy="158" r="7" fill="#a3a3a3"/>
+<circle cx="447.5" cy="158" r="7" fill="#257de0"/>
+<text x="334.4" y="163.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">6.2</text>
+<text x="460.5" y="163.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">7.5</text>
+<text x="0.0" y="195.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CPTO</text>
+<path d="M332.0,190H462.9" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="332.0" cy="190" r="7" fill="#a3a3a3"/>
+<circle cx="462.9" cy="190" r="7" fill="#257de0"/>
+<text x="319.0" y="195.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">6.0</text>
+<text x="475.9" y="195.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">7.7</text>
+<text x="0.0" y="227.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CFO</text>
+<path d="M255.0,222H439.8" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="255.0" cy="222" r="7" fill="#a3a3a3"/>
+<circle cx="439.8" cy="222" r="7" fill="#257de0"/>
+<text x="242.0" y="227.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">5.0</text>
+<text x="452.8" y="227.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">7.4</text>
+<text x="0.0" y="259.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CHRO</text>
+<path d="M293.5,254H447.5" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="293.5" cy="254" r="7" fill="#a3a3a3"/>
+<circle cx="447.5" cy="254" r="7" fill="#257de0"/>
+<text x="280.5" y="259.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">5.5</text>
+<text x="460.5" y="259.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">7.5</text>
+<text x="0.0" y="291.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">Pushback</text>
+<path d="M332.0,286H393.6" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="332.0" cy="286" r="7" fill="#a3a3a3"/>
+<circle cx="393.6" cy="286" r="7" fill="#257de0"/>
+<text x="319.0" y="291.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">6.0</text>
+<text x="406.6" y="291.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">6.8</text>
+<text x="0.0" y="358.0" fill="#191919" font-size="16" font-weight="600" text-anchor="start">Claude Opus</text>
+<path d="M178.0,370V570" stroke="#e4e4e4" stroke-width="1"/>
+<text x="178.0" y="587.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<path d="M332.0,370V570" stroke="#e4e4e4" stroke-width="1"/>
+<text x="332.0" y="587.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<path d="M486.0,370V570" stroke="#e4e4e4" stroke-width="1"/>
+<text x="486.0" y="587.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<path d="M640.0,370V570" stroke="#e4e4e4" stroke-width="1"/>
+<text x="640.0" y="587.0" fill="#666666" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<text x="0.0" y="397.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CEO</text>
+<path d="M462.9,392H547.6" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="462.9" cy="392" r="7" fill="#a3a3a3"/>
+<circle cx="547.6" cy="392" r="7" fill="#257de0"/>
+<text x="449.9" y="397.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">7.7</text>
+<text x="560.6" y="397.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">8.8</text>
+<text x="0.0" y="429.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CTO</text>
+<path d="M470.6,424H509.1" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="470.6" cy="424" r="7" fill="#a3a3a3"/>
+<circle cx="509.1" cy="424" r="7" fill="#257de0"/>
+<text x="457.6" y="429.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">7.8</text>
+<text x="522.1" y="429.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">8.3</text>
+<text x="0.0" y="461.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CPTO</text>
+<path d="M424.4,456H509.1" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="424.4" cy="456" r="7" fill="#a3a3a3"/>
+<circle cx="509.1" cy="456" r="7" fill="#257de0"/>
+<text x="411.4" y="461.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">7.2</text>
+<text x="522.1" y="461.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">8.3</text>
+<text x="0.0" y="493.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CFO</text>
+<path d="M470.6,488H563.0" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="470.6" cy="488" r="7" fill="#a3a3a3"/>
+<circle cx="563.0" cy="488" r="7" fill="#257de0"/>
+<text x="457.6" y="493.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">7.8</text>
+<text x="576.0" y="493.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">9.0</text>
+<text x="0.0" y="525.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">CHRO</text>
+<path d="M447.5,520H563.0" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="447.5" cy="520" r="7" fill="#a3a3a3"/>
+<circle cx="563.0" cy="520" r="7" fill="#257de0"/>
+<text x="434.5" y="525.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">7.5</text>
+<text x="576.0" y="525.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">9.0</text>
+<text x="0.0" y="557.5" fill="#191919" font-size="16" font-weight="400" text-anchor="start">Pushback</text>
+<path d="M393.6,552H524.5" stroke="#a3a3a3" stroke-width="2"/>
+<circle cx="393.6" cy="552" r="7" fill="#a3a3a3"/>
+<circle cx="524.5" cy="552" r="7" fill="#257de0"/>
+<text x="380.6" y="557.5" fill="#666666" font-size="15" font-weight="400" text-anchor="end">6.8</text>
+<text x="537.5" y="557.5" fill="#191919" font-size="15" font-weight="600" text-anchor="start">8.5</text>
+<text x="0.0" y="610.0" fill="#666666" font-size="14" font-weight="400" text-anchor="start">The scale starts at 4. Graded blind, on cases and checks we wrote ourselves.</text>
+</svg>

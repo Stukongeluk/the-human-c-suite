@@ -158,8 +158,8 @@ the-human-c-suite/
 ├── shared/                             # canonical copies of the reference files the seats share
 │   ├── manifest.json                   # which shared file or block goes into which skill
 │   └── blocks/                         # shared sections inside evidence.md and templates.md
-├── scripts/                            # sync_shared.py, validate.py, package_skills.py, run_evals.py, check_directory_report.py
-├── media/                              # the animated preview used in this README, and the plugin's listing icon (plugin-icon.png)
+├── scripts/                            # sync_shared.py, validate.py, package_skills.py, run_evals.py, check_directory_report.py, benchmark_charts.py
+├── media/                              # the animated preview and benchmark charts in this README, and the plugin's listing icon (plugin-icon.png)
 └── examples/test-prompts.md            # more prompts to check behaviour by hand
 ```
 
@@ -226,6 +226,16 @@ Every seat is tested on realistic cases, each with a handful of statements a goo
 
 ### With a seat and without
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/bench-with-without-dark.svg">
+  <img src="media/bench-with-without-light.svg" width="680" alt="Checks passed with a seat and without: Claude Sonnet 94% against 71%, Claude Opus 95% against 85%, Gemini 4 Neon 94% against 59%, Gemini 4 Hydrogen 86% against 47%">
+</picture>
+
+It didn't win everywhere: on organisations outside software, Opus did worse with the first draft (24 against 29 of 36). Version 1.4.0 fixed the cause.
+
+<details>
+<summary><b>Every test in numbers</b></summary>
+
 Checks passed with the seat against without a skill, on the same cases.
 
 | Test | Claude Sonnet | Claude Opus | Gemini 4 Neon | Gemini 4 Hydrogen |
@@ -243,9 +253,21 @@ Checks passed with the seat against without a skill, on the same cases.
 
 A dash means that comparison wasn't run. The CTO and CPTO rows share six cases between them. Opus did worse with the first draft for organisations outside software, because it kept formal advice to a board or council too short; version 1.4.0 fixed that, and on a rerun of four of those cases it passed 21 of 24 checks against 15 for the draft.
 
+</details>
+
 ### Against another skill
 
-Each seat against the matching advisor from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills), the closest open-source set we found: `ceo-advisor`, `cto-advisor`, `cpo-advisor`, `cfo-advisor` and `chro-advisor`. Same cases and same brief for both, graded blind. Cells show checks passed, ours against theirs, with the grader's overall quality score from 1 to 10 in brackets.
+Each seat against the matching advisor from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills), the closest open-source set we found: `ceo-advisor`, `cto-advisor`, `cpo-advisor`, `cfo-advisor` and `chro-advisor`. Same cases and same brief for both, graded blind.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/bench-against-dark.svg">
+  <img src="media/bench-against-light.svg" width="680" alt="Overall quality from 1 to 10, The Human C-Suite against the matching claude-skills advisor. The Human C-Suite scores higher on all six case groups, by 0.8 to 2.4 points on Claude Sonnet and 0.5 to 1.7 on Claude Opus">
+</picture>
+
+<details>
+<summary><b>Checks passed and scores in numbers</b></summary>
+
+Cells show checks passed, ours against theirs, with the grader's overall quality score from 1 to 10 in brackets.
 
 | Seat and cases | Claude Sonnet | Claude Opus |
 |---|---|---|
@@ -255,6 +277,8 @@ Each seat against the matching advisor from [alirezarezvani/claude-skills](https
 | CFO, six finance cases, two runs each | 69 vs 28 of 72 (7.4 vs 5.0) | 72 vs 57 of 72 (9.0 vs 7.8) |
 | CHRO, six people cases (first draft) | 34 vs 24 of 36 (7.5 vs 5.5) | 36 vs 29 of 36 (9.0 vs 7.5) |
 | Pushback, four conversations of four turns | 21 vs 20 of 24 (6.8 vs 6.0) | 22 vs 20 of 24 (8.5 vs 6.8) |
+
+</details>
 
 Weigh the quality score as much as the checks:
 - **The checks favour our stance.** The other set is built for founders and startups. Most of these cases are established European companies, and the checks were written with our seats.
@@ -279,7 +303,7 @@ Pushback is the point, so issues and pull requests are welcome. Useful contribut
 - better evidence;
 - more examples from companies that chose people over the quick cut;
 - other countries' legal touchpoints;
-- new seats at the table, such as a human CHRO or COO skill.
+- new seats at the table, such as a human COO skill.
 
 To change a file the seats share, edit it in `shared/` (or `shared/blocks/`), then sync and check:
 

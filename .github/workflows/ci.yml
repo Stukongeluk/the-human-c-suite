@@ -24,6 +24,9 @@ jobs:
       - name: Validate shared references and manifests
         run: python3 scripts/validate.py
 
+      - name: Check the benchmark charts match the README's tables
+        run: python3 scripts/benchmark_charts.py --check
+
       - name: Dry-run skill packaging
         run: python3 scripts/package_skills.py --out dist
 
